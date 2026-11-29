@@ -1,0 +1,89 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-11-29",
+        "au": 1,
+        "ex": "You can call me even if it's late. I hope you know that.",
+        "exru": "Ты можешь мне позвонить, даже если уже поздно. Надеюсь, ты это знаешь.",
+        "id": "i-hope-you-know-that",
+        "note": "В S01E01 «Pilot» Уолт говорит Скайлер, что любит её. That в конце означает «это» и отсылает к его признанию. После hope здесь нужна фраза со своим подлежащим и глаголом (you know). Форма I hope you to know ошибочна.",
+        "reg": "разговорное, тёплое заверение",
+        "ru": "Надеюсь, ты это знаешь.",
+        "sources": [
+          {
+            "episode": "S01E01 Pilot",
+            "locator": "PDF p. 5 of 59, teaser. Walt records his message to Skyler on the camcorder.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Vince Gilligan, Breaking Bad — pilot screenplay, May 27, 2005 (AMC / Sony Pictures Television)",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-101-pilot-2008.pdf#page=5"
+          },
+          {
+            "episode": "S01E01 Pilot",
+            "locator": "English subtitles, cue 16, 00:02:40.410–00:02:42.370. Walt speaks to Skyler in his recorded message.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Pilot subtitles — Breaking Bad Wiki",
+            "url": "https://breakingbad.fandom.com/wiki/Pilot_subtitles"
+          },
+          {
+            "locator": "Reporting verbs + that-clause. The note on informal speech explicitly includes hope.",
+            "title": "Verb patterns: verb + that-clause — Cambridge English Grammar Today",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/that-clause"
+          }
+        ],
+        "term": "I hope you know that.",
+        "who": "Уолтер Уайт"
+      },
+      {
+        "added": "2026-11-29",
+        "au": 1,
+        "ex": "That clock was a gift from my sister, so it's not for sale.",
+        "exru": "Эти часы мне подарила сестра, поэтому я их не продаю.",
+        "id": "its-not-for-sale",
+        "note": "В S05E14 «Ozymandias» Уолт хочет купить пикап, и хозяин отвечает этой фразой. В выражении for sale артикль перед sale не нужен. В американском магазине on sale часто означает «со скидкой».",
+        "reg": "нейтральное, прямой отказ",
+        "ru": "Это не продаётся.",
+        "sources": [
+          {
+            "episode": "S05E14 Ozymandias",
+            "locator": "Internal title and page headers identify #514 Ozymandias. Printed p. 26, scene 20. The owner answers Walt outside the house by the pickup.",
+            "short_excerpt": true,
+            "speaker": "Truck owner (Native American Man in the screenplay)",
+            "title": "Moira Walley-Beckett, Breaking Bad #514 “Ozymandias” — final production script, April 1, 2013",
+            "url": "https://www.scribd.com/document/424312049/Breaking-Bad-Felina-Script"
+          },
+          {
+            "episode": "S05E14 Ozymandias",
+            "locator": "English subtitles, cue 222, 00:22:46.240–00:22:48.197. The owner replies to Walt’s offer.",
+            "short_excerpt": true,
+            "speaker": "Truck owner (Native American Man in the screenplay)",
+            "title": "Ozymandias subtitles — Breaking Bad Wiki",
+            "url": "https://breakingbad.fandom.com/wiki/Ozymandias_subtitles"
+          },
+          {
+            "episode": "S05E14 Ozymandias",
+            "locator": "English subtitles, cue 288, 00:23:12.659–00:23:14.776. The pickup owner replies to Walt; timing is for this subtitle track.",
+            "short_excerpt": true,
+            "speaker": "Truck owner (Native American Man in the screenplay)",
+            "title": "Breaking Bad 05x14 Ozymandias — English subtitle transcript",
+            "url": "https://www.scribd.com/document/168538730/Breaking-Bad-05x14-Ozymandias"
+          },
+          {
+            "locator": "Intermediate English, ACT OF SELLING and GOODS AT LOWER PRICE senses.",
+            "title": "Sale — Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/sale"
+          }
+        ],
+        "term": "It's not for sale.",
+        "who": "Владелец пикапа"
+      }
+    ],
+    "date": "2026-11-29"
+  },
+  "batch_sha256": "65a6f8cb4b7d3d8eed6d5fbcc390a213dab020c78e3a39330818a508e340c5f6",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-11-29T03:24:59.977828Z"
+}
