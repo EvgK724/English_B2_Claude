@@ -1,0 +1,86 @@
+{
+  "batch_sha256": "993359bcd95c29edee21fe66192c3121500125e02d3d9969fb6feee9343f0e54",
+  "cards": [
+    {
+      "added": "2026-11-29",
+      "au": 1,
+      "ex": "Two guests couldn't come, so we crossed their names off the list.",
+      "exru": "Двое гостей не смогли прийти, поэтому мы вычеркнули их имена из списка.",
+      "id": "cross-off",
+      "ipa": "/ˌkrɒs ˈɒf/ · crossed off · crossed off",
+      "note": "Можно сказать cross off a name или cross a name off. С местоимением говорят cross it off. Вариант cross off it — ошибка. Когда зачёркивают неверное слово в тексте, обычно говорят cross it out.",
+      "pos": "phrasal verb · переходный · разделяемый",
+      "ru": "вычеркнуть имя или пункт из списка",
+      "sources": [
+        {
+          "evidence": "The entry covers removing a name or an item from a list and shows the pattern with the list after off.",
+          "title": "cross off phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/cross-off",
+          "verified_on": "2026-11-29"
+        },
+        {
+          "evidence": "The COBUILD entry shows the noun before or after the particle and gives a pattern for naming the list.",
+          "title": "CROSS OFF definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/cross-off",
+          "verified_on": "2026-11-29"
+        },
+        {
+          "evidence": "Collins gives the British vowel in cross and lists crossed for both the past tense and the past participle.",
+          "title": "CROSS definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/cross",
+          "verified_on": "2026-11-29"
+        },
+        {
+          "evidence": "The entry describes striking through written words that need correcting or replacing.",
+          "title": "CROSS OUT definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/cross-out",
+          "verified_on": "2026-11-29"
+        }
+      ],
+      "term": "cross off"
+    }
+  ],
+  "clips": {
+    "cross-off-t": {
+      "duration": 1.032,
+      "key": "cross-off-t",
+      "location": [
+        3859488,
+        6192,
+        0.048
+      ],
+      "packed_sha256": "caea58d5158db5668c2afd4648d83bd389b1b871492aaf82c6b6a3566ad066ca",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "5709d6d4dc37f7d7f676eb1f0428662161d6fb2dbce4c863a741cf70136cd899",
+      "text": "cross off",
+      "text_sha256": "95b46862f47a3cf966efb3b64a3372eac15130b25aa0a24cf7daf58893593e75",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "cross-off-x": {
+      "duration": 3.528,
+      "key": "cross-off-x",
+      "location": [
+        3865680,
+        21168,
+        0.048
+      ],
+      "packed_sha256": "d38e11fe4d448ccb9ab4c05f33fba3a25d5bd9678db77fcc07f0d3532900519a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "74a18dce003bdc69a4639c7039a47dad6f27a0d40745ae5d094685722032b751",
+      "text": "Two guests couldn't come, so we crossed their names off the list.",
+      "text_sha256": "72ba42e1e96daff857f4c1c1e49e9e371ba00bf4594c4ae359bed318aa5ca5fb",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-11-29",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}

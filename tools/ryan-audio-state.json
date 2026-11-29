@@ -44199,6 +44199,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "cross-off-t": {
+          "duration": 1.032,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "95b46862f47a3cf966efb3b64a3372eac15130b25aa0a24cf7daf58893593e75",
+          "packed_sha256": "caea58d5158db5668c2afd4648d83bd389b1b871492aaf82c6b6a3566ad066ca",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "5709d6d4dc37f7d7f676eb1f0428662161d6fb2dbce4c863a741cf70136cd899",
+          "signature": "cdec8ec4abe689c4a30669484258a297cc92e35fa3b945d807191d9ad4718cf2",
+          "source": "Microsoft-Edge-TTS",
+          "text": "cross off",
+          "text_sha256": "95b46862f47a3cf966efb3b64a3372eac15130b25aa0a24cf7daf58893593e75",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "cross-off-x": {
+          "duration": 3.528,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "72ba42e1e96daff857f4c1c1e49e9e371ba00bf4594c4ae359bed318aa5ca5fb",
+          "packed_sha256": "d38e11fe4d448ccb9ab4c05f33fba3a25d5bd9678db77fcc07f0d3532900519a",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "74a18dce003bdc69a4639c7039a47dad6f27a0d40745ae5d094685722032b751",
+          "signature": "3de3bb56c3a750816f0d727fefa48717244fef6bb1501434243279d7cfe7bb51",
+          "source": "Microsoft-Edge-TTS",
+          "text": "Two guests couldn't come, so we crossed their names off the list.",
+          "text_sha256": "72ba42e1e96daff857f4c1c1e49e9e371ba00bf4594c4ae359bed318aa5ca5fb",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "cut-down-on-t": {
           "baseline_parameters_verified": false,
           "normalized_text_sha256": "ef7944dfd3bee5d4df8f5cafd68b8347d8a06a77bb11877b77dc6b7a915a83a2",
