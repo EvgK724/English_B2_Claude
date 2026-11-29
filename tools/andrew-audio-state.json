@@ -1792,6 +1792,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "i-hope-you-know-that-t": {
+      "duration": 1.152,
+      "edge_tts": "7.3.1",
+      "key": "i-hope-you-know-that-t",
+      "ledger": "data/daily/2026-11-29-bbapp.json",
+      "location": [
+        4141008,
+        6912,
+        0.048
+      ],
+      "packed_sha256": "c12fb933eebd3a73a4989fdbb19fa9878ba59cfa8d2961e2d559892df528c1fb",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "a8a04f971fab3203a64ec4b13c1cf0ea2f0ac5c105b987103cb1e5b9d19762e3",
+      "signature": "56723aaffd10a22f5a28ef15a01e53e391b7e727f50219289fb738e80708ed21",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I hope you know that.",
+      "text_sha256": "b4693f0af3511fdb188138b3d509c830bfe8781772d55bdb50e1fdfc30733b5e",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "i-hope-you-know-that-x": {
+      "duration": 3.168,
+      "edge_tts": "7.3.1",
+      "key": "i-hope-you-know-that-x",
+      "ledger": "data/daily/2026-11-29-bbapp.json",
+      "location": [
+        4147920,
+        19008,
+        0.048
+      ],
+      "packed_sha256": "d9001e4518b1686cde7896ffcef47554107615b52a4afa2e6a096e7dda42e4f3",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "f4eb5ba9c63ce6a8d52d33295291fff0ef0c6bc436acbd9fb9eaa04d5d02d989",
+      "signature": "cc79f72e6b823b62eddd4090a74ac66506a395c5a7010ddd5eae16bb80a21b7a",
+      "source": "Microsoft-Edge-TTS",
+      "text": "You can call me even if it's late. I hope you know that.",
+      "text_sha256": "e2a758403abf26157cbf6f5007bba46406330574b2aea7a0c2a746722ed1e9fd",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "i-thought-you-were-t": {
       "baseline_parameters_verified": false,
       "location": [
@@ -2279,6 +2321,48 @@
       "source": "reviewed-existing-Andrew-baseline",
       "text": "You don't have to apologize for the delay — it's all good.",
       "text_sha256": "a2530bfde342ac08eaee3467cd0f83e1e9a6f808ce55100d9241dfffa56fad44",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "its-not-for-sale-t": {
+      "duration": 1.224,
+      "edge_tts": "7.3.1",
+      "key": "its-not-for-sale-t",
+      "ledger": "data/daily/2026-11-29-bbapp.json",
+      "location": [
+        4166928,
+        7344,
+        0.048
+      ],
+      "packed_sha256": "8eeed1daa06f094b37fc706c21aaf32defd2b46d7de52883afdaf413086f640a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "6148d7e085b753e260ab05ae0bc2a6d1a8d6a5d0e3be1ae25aeb492d847c9173",
+      "signature": "50ea022e6c4ad844ae743f038761ee862186b47a65e8a427481fd04822b6f4e4",
+      "source": "Microsoft-Edge-TTS",
+      "text": "It's not for sale.",
+      "text_sha256": "8c7b54cabeb6c01ff44497d82c9a717c16091a2257c97fd8c01afd058b181b17",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "its-not-for-sale-x": {
+      "duration": 3.48,
+      "edge_tts": "7.3.1",
+      "key": "its-not-for-sale-x",
+      "ledger": "data/daily/2026-11-29-bbapp.json",
+      "location": [
+        4174272,
+        20880,
+        0.048
+      ],
+      "packed_sha256": "025f2fd91e75bf8afed6c149877b55babc9b380d2841dc66ce2169d6a1a19268",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "b1167d618e8a4038a75f8e8594f117b0248c332acaafd3f3971c570917271f62",
+      "signature": "b91c1b64d020f9d13c63f4d5cf5ce76eec44d2f458104c8c2159052504d38c3c",
+      "source": "Microsoft-Edge-TTS",
+      "text": "That clock was a gift from my sister, so it's not for sale.",
+      "text_sha256": "bd4aac8005e9a9fb9bed603ed4e51ce550d517731458bb9e9f505565659bd5ec",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
