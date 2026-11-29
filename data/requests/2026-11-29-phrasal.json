@@ -1,0 +1,49 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-11-29",
+        "au": 1,
+        "ex": "Two guests couldn't come, so we crossed their names off the list.",
+        "exru": "Двое гостей не смогли прийти, поэтому мы вычеркнули их имена из списка.",
+        "id": "cross-off",
+        "ipa": "/ˌkrɒs ˈɒf/ · crossed off · crossed off",
+        "note": "Можно сказать cross off a name или cross a name off. С местоимением говорят cross it off. Вариант cross off it — ошибка. Когда зачёркивают неверное слово в тексте, обычно говорят cross it out.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "вычеркнуть имя или пункт из списка",
+        "sources": [
+          {
+            "evidence": "The entry covers removing a name or an item from a list and shows the pattern with the list after off.",
+            "title": "cross off phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/cross-off",
+            "verified_on": "2026-11-29"
+          },
+          {
+            "evidence": "The COBUILD entry shows the noun before or after the particle and gives a pattern for naming the list.",
+            "title": "CROSS OFF definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/cross-off",
+            "verified_on": "2026-11-29"
+          },
+          {
+            "evidence": "Collins gives the British vowel in cross and lists crossed for both the past tense and the past participle.",
+            "title": "CROSS definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/cross",
+            "verified_on": "2026-11-29"
+          },
+          {
+            "evidence": "The entry describes striking through written words that need correcting or replacing.",
+            "title": "CROSS OUT definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/cross-out",
+            "verified_on": "2026-11-29"
+          }
+        ],
+        "term": "cross off"
+      }
+    ],
+    "date": "2026-11-29"
+  },
+  "batch_sha256": "993359bcd95c29edee21fe66192c3121500125e02d3d9969fb6feee9343f0e54",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-11-29T06:45:22.680498Z"
+}
