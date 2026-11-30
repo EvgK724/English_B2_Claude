@@ -119,8 +119,45 @@
 .nobr{white-space:nowrap}
 .nobr-in{min-width:0}
 .snd-info{overflow-wrap:anywhere!important}
+#rule .theory-word{display:inline;font:inherit;color:inherit;margin:0;padding:0}
+
+/* В теории длинным примерам доступна вся ширина строки. Если в строке
+   не помещаются соседние колонки, fitTheory размещает их друг под другом. */
+@media (max-width:30em){
+  .app:has(#rule:not([hidden])) .top{flex-wrap:wrap}
+  .app:has(#rule:not([hidden])) .top .tabs{flex:1 1 auto;min-width:0;flex-wrap:wrap}
+  #rule .t-body{padding-inline-start:2px}
+  #rule .vt-wrap{margin-inline-start:0}
+  #rule .t-chev{display:grid;place-items:center;justify-self:center;width:1em;height:1em;line-height:1}
+  #rule .nw,#rule .g-form i,#rule .algo li b{white-space:normal}
+  #rule .abl-a,#rule .tg-asp b,#rule .ex-w b{display:inline-block}
+  #rule .one-head,#rule .one dd{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #rule .theory-stack{display:flex;flex-direction:column;align-items:flex-start;gap:.25em}
+  #rule .theory-stack > *{max-width:100%}
+  #rule .t-head.theory-stack{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.25em .5em}
+  #rule .t-head.theory-stack > :nth-child(2){grid-column:1 / -1;grid-row:1}
+  #rule .theory-stack .ex-play{order:1}
+  #rule .theory-stack > .arr{transform:rotate(90deg)}
+  #rule :is(.lbl,.algo-h).theory-stack{display:block}
+}
+#rule .tense-list .tg-cols{display:flex;flex-wrap:wrap;justify-content:space-around}
+#rule .tense-list .tg-cells{grid-template-columns:1fr}
+#rule .tense-list .tc{display:block;text-align:start}
+#rule .tense-list .tc .sr{display:block;position:static;width:auto;height:auto;clip:auto;overflow:visible;white-space:normal;color:var(--muted);font-size:.85em}
 
 /* Скрытые подписи для экранного диктора (.sr) — position:absolute без позиционированного предка. Без top/left они
    стояли там же, где в тексте (в длинном списке правил — на тысячи пикселей ниже), и растягивали всю страницу темы:
    iPhone иногда прокручивал её целиком, текст уезжал вверх, а снизу оставалось пусто (25 октября 2026). */
 .sr{top:0;left:0}
+
+#rule .theory-table-auto{table-layout:auto}
+#rule .theory-table-auto col{width:auto}
+#rule .theory-column{display:none}
+#rule .theory-table-list, #rule .theory-table-list :is(thead,tbody,tr,th,td){display:block;width:auto}
+#rule .algo > .theory-table-list{margin-inline:calc(-12px*var(--k))}
+#rule .theory-table-list colgroup{display:none}
+#rule .theory-table-list > thead > tr:first-child{position:absolute;top:0;left:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#rule .theory-table-list tr{padding:.4em 0;border-top:1px solid var(--line)}
+#rule .theory-table-list :is(th,td){padding:.25em 4px;border:0;text-align:start;white-space:normal}
+#rule .theory-table-list td:empty{padding:0}
+#rule .theory-table-list .theory-column{display:block;margin-bottom:.15em;font:600 .82em/1.3 var(--sans);color:var(--muted)}
