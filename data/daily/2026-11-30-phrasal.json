@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "5f4fe6d270269fee820d72c2ff534112a05010a8864f91c33ba86206d7b15463",
+  "cards": [
+    {
+      "added": "2026-11-30",
+      "au": 1,
+      "ex": "Maya put her high score down to the practice tests she'd done at home.",
+      "exru": "Майя объяснила свой высокий балл тем, что дома решала пробные тесты.",
+      "id": "put-down-to",
+      "ipa": "/ˌpʊt ˈdaʊn tə/ · put down to · put down to",
+      "note": "Между put и down назовите результат, а после to — его предполагаемую причину. С местоимением говорят put it down to luck. Порядок put down it to luck ошибочен. Blame it on обычно говорят о неприятности, а put it down to подходит и для объяснения успеха.",
+      "pos": "phrasal verb · переходный · разделяемый",
+      "ru": "объяснять что-либо определённой причиной",
+      "sources": [
+        {
+          "evidence": "The COBUILD entry places the result between put and down and introduces the proposed cause with to.",
+          "title": "PUT DOWN TO definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/put-down-to",
+          "verified_on": "2026-11-30"
+        },
+        {
+          "evidence": "The entry gives the British pronunciation of put, lists put for both past forms, and illustrates the construction with a noun or it.",
+          "title": "PUT SOMETHING DOWN TO SOMETHING - Cambridge English Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/put-down-to",
+          "verified_on": "2026-11-30"
+        },
+        {
+          "evidence": "The verb entry uses blame X on Y for assigning responsibility for something bad.",
+          "title": "BLAME | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/blame",
+          "verified_on": "2026-11-30"
+        }
+      ],
+      "term": "put down to"
+    }
+  ],
+  "clips": {
+    "put-down-to-t": {
+      "duration": 1.056,
+      "key": "put-down-to-t",
+      "location": [
+        3886848,
+        6336,
+        0.048
+      ],
+      "packed_sha256": "96f254129cd0da56b0aba8fa2dc4eed01ec62503b502dad50b07013adc79415f",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "c91eeff152fb0de4ba01f6d374f65159765f264f3d6ad6e4d12dfc3281884ebf",
+      "text": "put down to",
+      "text_sha256": "01d7659dc43c07345864e20f5e56961d183260b7cb798c7652808a5d98069071",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "put-down-to-x": {
+      "duration": 3.84,
+      "key": "put-down-to-x",
+      "location": [
+        3893184,
+        23040,
+        0.048
+      ],
+      "packed_sha256": "5edea808232e8dd8de985e0573e13d61bf965150b3a763775a8568fbd94c060e",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "5fdde7420b3ad62c2ee1c46f8a91a5013777800abf77ab018d1de3e5f00fa3ff",
+      "text": "Maya put her high score down to the practice tests she'd done at home.",
+      "text_sha256": "6440817163321e98cd870f4c197511595383c2ae51f0c69c2d7aaed5ed36ca3d",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-11-30",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}

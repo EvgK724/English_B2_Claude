@@ -45061,6 +45061,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "put-down-to-t": {
+          "duration": 1.056,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "01d7659dc43c07345864e20f5e56961d183260b7cb798c7652808a5d98069071",
+          "packed_sha256": "96f254129cd0da56b0aba8fa2dc4eed01ec62503b502dad50b07013adc79415f",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "c91eeff152fb0de4ba01f6d374f65159765f264f3d6ad6e4d12dfc3281884ebf",
+          "signature": "2a829b8dd8919fceed5606cb3c2a9604081407af9df73119610638e82748fe60",
+          "source": "Microsoft-Edge-TTS",
+          "text": "put down to",
+          "text_sha256": "01d7659dc43c07345864e20f5e56961d183260b7cb798c7652808a5d98069071",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "put-down-to-x": {
+          "duration": 3.84,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "6440817163321e98cd870f4c197511595383c2ae51f0c69c2d7aaed5ed36ca3d",
+          "packed_sha256": "5edea808232e8dd8de985e0573e13d61bf965150b3a763775a8568fbd94c060e",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "5fdde7420b3ad62c2ee1c46f8a91a5013777800abf77ab018d1de3e5f00fa3ff",
+          "signature": "5cf9f6e2b6e7ddb9167cbc223795e50c89161de267d65400bba8d5fcc94f8873",
+          "source": "Microsoft-Edge-TTS",
+          "text": "Maya put her high score down to the practice tests she'd done at home.",
+          "text_sha256": "6440817163321e98cd870f4c197511595383c2ae51f0c69c2d7aaed5ed36ca3d",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "put-forward-t": {
           "duration": 0.984,
           "edge_tts": "7.3.1",
