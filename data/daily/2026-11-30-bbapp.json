@@ -1,0 +1,168 @@
+{
+  "batch_sha256": "91fb7e7055e714992d424d7ea457e65eba7b53cff132ae03aa3865c2d99311e0",
+  "cards": [
+    {
+      "added": "2026-11-30",
+      "au": 1,
+      "ex": "If you can send me the guest list, I'll do the rest.",
+      "exru": "Если сможешь прислать мне список гостей, остальное я сделаю сам.",
+      "id": "ill-do-the-rest",
+      "note": "В «Felina» Уолт сидит в машине и просит лишь помочь ему добраться домой. Словами I’ll do the rest он берёт всё остальное на себя. Сохраните артикль the перед rest. Если сказать просто I’ll rest, получится «я отдохну».",
+      "reg": "нейтральное, обещание взять на себя оставшуюся работу",
+      "ru": "Остальное я сделаю сам.",
+      "sources": [
+        {
+          "episode": "S05E16 Felina",
+          "locator": "Scene 1, printed p. 3. Walt speaks under his breath in the snow-covered Volvo.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Vince Gilligan, Breaking Bad #516 “Felina” — final production draft, April 3, 2013",
+          "url": "https://www.scribd.com/document/406938335/Breaking-Bad-Finale"
+        },
+        {
+          "episode": "S05E16 Felina",
+          "locator": "Opening scene in the car, after Walt asks to get home and before the engine starts.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "5x16 - Felina — Forever Dreaming episode transcript",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?p=121491"
+        },
+        {
+          "episode": "S05E16 Felina",
+          "locator": "English subtitle cue 3, 00:02:13.551–00:02:15.886.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Felina subtitles — Breaking Bad Wiki",
+          "url": "https://breakingbad.fandom.com/wiki/Felina_subtitles"
+        },
+        {
+          "locator": "Noun, the rest (what remains), and the separate verb entry for resting.",
+          "title": "Rest — Cambridge Learner’s Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/rest"
+        }
+      ],
+      "term": "I'll do the rest.",
+      "who": "Уолтер Уайт"
+    },
+    {
+      "added": "2026-11-30",
+      "au": 1,
+      "ex": "Good seeing you again. Let's grab lunch next week.",
+      "exru": "Приятно было снова тебя увидеть. Давай пообедаем вместе на следующей неделе.",
+      "id": "good-seeing-you-again",
+      "note": "В «Felina» Лидия этими словами даёт Уолту понять, что разговор окончен. Так можно попрощаться и по-дружески после встречи со знакомым. Полная форма — It was good seeing you again. В короткой фразе сохраните окончание -ing у seeing.",
+      "reg": "разговорное, вежливое прощание",
+      "ru": "Приятно было снова вас увидеть.",
+      "sources": [
+        {
+          "episode": "S05E16 Felina",
+          "locator": "Scene 23, printed p. 24. Lydia dismisses Walt when the waiter comes to their table at The Grove.",
+          "short_excerpt": true,
+          "speaker": "Lydia Rodarte-Quayle",
+          "title": "Vince Gilligan, Breaking Bad #516 “Felina” — final production draft, April 3, 2013",
+          "url": "https://www.scribd.com/document/406938335/Breaking-Bad-Finale"
+        },
+        {
+          "episode": "S05E16 Felina",
+          "locator": "The Grove, at the end of Lydia and Todd’s meeting with Walt. Lydia says goodbye after the waiter arrives.",
+          "short_excerpt": true,
+          "speaker": "Lydia Rodarte-Quayle",
+          "title": "5x16 - Felina — Forever Dreaming episode transcript",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?p=121491"
+        },
+        {
+          "episode": "S05E16 Felina",
+          "locator": "English subtitle cue 336, 00:24:32.505–00:24:35.024, first sentence.",
+          "short_excerpt": true,
+          "speaker": "Lydia Rodarte-Quayle",
+          "title": "Felina subtitles — Breaking Bad Wiki",
+          "url": "https://breakingbad.fandom.com/wiki/Felina_subtitles"
+        },
+        {
+          "locator": "Item 12, saying goodbye after seeing someone you already know.",
+          "title": "17 Smart Ways to Say Goodbye in English — Oxford Language Club",
+          "url": "https://oxfordlanguageclub.com/page/blog/17-smart-ways-to-say-goodbye-in-english"
+        }
+      ],
+      "term": "Good seeing you again.",
+      "who": "Лидия Родарт-Куэйл"
+    }
+  ],
+  "clips": {
+    "good-seeing-you-again-t": {
+      "duration": 1.248,
+      "key": "good-seeing-you-again-t",
+      "location": [
+        4217904,
+        7488,
+        0.048
+      ],
+      "packed_sha256": "e42824a81dccdd21e2f9e8a14ca0b9b0b521fbaed8374ac107565c3b15664527",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4676a130338b436445b0b3e96d425a587d29d0cf5cc45c81f06b9c0af2b06fe1",
+      "text": "Good seeing you again.",
+      "text_sha256": "023c0968c706d5df852537a9547d0fb0e3614cefb667256c1078711b95167ff2",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "good-seeing-you-again-x": {
+      "duration": 3.072,
+      "key": "good-seeing-you-again-x",
+      "location": [
+        4225392,
+        18432,
+        0.048
+      ],
+      "packed_sha256": "82a7157974b8c1a109ac96135fb93cac8342c9bcf61b56b17f03c09caeb92474",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "94f8512ed260ff8f3d33f5ba7e88e3fbb53f940a4224397ee17dfa797878e011",
+      "text": "Good seeing you again. Let's grab lunch next week.",
+      "text_sha256": "28ec7c41d2c41d560d75eac5cefa279273f62f3aa28ce15e91dc0a92c1d1b71a",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "ill-do-the-rest-t": {
+      "duration": 1.032,
+      "key": "ill-do-the-rest-t",
+      "location": [
+        4195152,
+        6192,
+        0.048
+      ],
+      "packed_sha256": "9a92e53f473d47db96782ece3baba2a50b126f528a47d48cb9d14eee7a97b92d",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "ee350bf54b5ae036e705be0eb5198c6b3c87a528e8acab0d8aaddd46cae9a94c",
+      "text": "I'll do the rest.",
+      "text_sha256": "9cc531f7a0d2442c5e592a0286643f0ebb3de2b21cf45e24a445016f00a6c401",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "ill-do-the-rest-x": {
+      "duration": 2.76,
+      "key": "ill-do-the-rest-x",
+      "location": [
+        4201344,
+        16560,
+        0.048
+      ],
+      "packed_sha256": "81bebe0c7305b24f59bda6fd2beff353aa2542f09b3c47ce422a5118930d98d3",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "1ddb4cd571c139ec7541d2bdc2f789a3e8a5303afb4efeaadfe0a9175126d824",
+      "text": "If you can send me the guest list, I'll do the rest.",
+      "text_sha256": "7be215c9006d0860003a58e66ecb199378624bbeabfaab39553056ac49185e85",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-11-30",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}
