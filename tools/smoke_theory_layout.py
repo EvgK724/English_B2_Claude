@@ -16,7 +16,7 @@ def check_width(rule, label):
         await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
         const nodes = [document.documentElement, rule, ...rule.querySelectorAll(
             '.mx-wrap, .vt-wrap, .r-title, tbody td, tbody th, .theory-column')];
-        return nodes.filter(node => node.clientWidth && node.scrollWidth > node.clientWidth + 1)
+        return nodes.filter(node => node.clientWidth && node.scrollWidth > node.clientWidth)
             .map(node => [node.id || node.className || node.tagName,
                 node.clientWidth, node.scrollWidth]);
     }""")
@@ -32,7 +32,7 @@ def check_theory(browser, phone, url, width):
         page.goto(url)
         frame = page.frame_locator("#frame.ready")
         rule = frame.locator("#rule")
-        for course in ("irreg", "stative", "adjprep", "tenses"):
+        for course in ("irreg", "stative", "adjprep", "tenses", "q"):
             page.locator(f'.tile[data-k="{course}"]').click()
             frame.locator("#tabRule").click()
             if course == "irreg":
@@ -50,12 +50,16 @@ def check_theory(browser, phone, url, width):
                 expect(rule.locator(".t-body")).to_contain_text("the window can be extended")
             elif course == "adjprep":
                 expect(rule.locator(".r-title")).to_contain_text("Прилагательное")
-            else:
+            elif course == "tenses":
                 rule.locator('.tc[data-id="fut-pc"]').click()
                 expect(rule.locator(".td-name")).to_have_text("Future Perfect Continuous")
                 expect(rule.locator(".td-form")).to_contain_text("will have been")
                 rule.locator(".t-head").last.click()
                 expect(rule.locator(".t-body")).to_be_visible()
+            else:
+                # At 320px the enlarged Questions heading allowed a one-pixel pan.
+                rule.locator(".r-title").evaluate("title => title.style.fontSize = '60px'")
+                rule.locator(".t-head").first.click()
             check_width(rule, f"{course} at {width}px")
             page.locator("#back").click()
             expect(page.locator("#course")).to_have_attribute("aria-hidden", "true")

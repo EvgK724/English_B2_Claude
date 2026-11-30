@@ -697,7 +697,7 @@ function fitTheory(doc){
   rule.querySelectorAll(".theory-stack").forEach(row => row.classList.remove("theory-stack"));
   if (!doc.defaultView.matchMedia("(max-width:30em)").matches) return;
   const rows = rule.querySelectorAll(".ex,.err,.t-head,.algo ol li,.kv,.grp-row,.mk,.ot,.fm,.bw-row,.md,.w,.abl-row,.steps li,.ck,.np-grid,.pv-row,.mb-list li,.mm-grid,.mm-pair,.lbl,.algo-h");
-  const overflows = e => !e.classList.contains("sr") && e.clientWidth && e.scrollWidth > e.clientWidth + 1;
+  const overflows = e => !e.classList.contains("sr") && e.clientWidth && e.scrollWidth > e.clientWidth;
   const stacked = [...rows].filter(row => overflows(row) || Array.from(row.children).some(overflows));
   stacked.forEach(row => row.classList.add("theory-stack"));
   if (overflows(rule) || [...rule.querySelectorAll(".mx-wrap,.one dd > *")].some(overflows)) fitTheoryWords(rule);
@@ -719,7 +719,7 @@ function fitTheoryWords(rule){
     while (box !== rule && !box.clientWidth) box = box.parentElement;
     if (!widths.has(box)){
       const css = doc.defaultView.getComputedStyle(box);
-      widths.set(box, box.scrollWidth > box.clientWidth + 1 ?
+      widths.set(box, box.scrollWidth > box.clientWidth ?
         box.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight) : 0);
     }
     const width = widths.get(box);
