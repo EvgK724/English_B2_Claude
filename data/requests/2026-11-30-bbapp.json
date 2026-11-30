@@ -1,0 +1,97 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-11-30",
+        "au": 1,
+        "ex": "If you can send me the guest list, I'll do the rest.",
+        "exru": "Если сможешь прислать мне список гостей, остальное я сделаю сам.",
+        "id": "ill-do-the-rest",
+        "note": "В «Felina» Уолт сидит в машине и просит лишь помочь ему добраться домой. Словами I’ll do the rest он берёт всё остальное на себя. Сохраните артикль the перед rest. Если сказать просто I’ll rest, получится «я отдохну».",
+        "reg": "нейтральное, обещание взять на себя оставшуюся работу",
+        "ru": "Остальное я сделаю сам.",
+        "sources": [
+          {
+            "episode": "S05E16 Felina",
+            "locator": "Scene 1, printed p. 3. Walt speaks under his breath in the snow-covered Volvo.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Vince Gilligan, Breaking Bad #516 “Felina” — final production draft, April 3, 2013",
+            "url": "https://www.scribd.com/document/406938335/Breaking-Bad-Finale"
+          },
+          {
+            "episode": "S05E16 Felina",
+            "locator": "Opening scene in the car, after Walt asks to get home and before the engine starts.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "5x16 - Felina — Forever Dreaming episode transcript",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?p=121491"
+          },
+          {
+            "episode": "S05E16 Felina",
+            "locator": "English subtitle cue 3, 00:02:13.551–00:02:15.886.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Felina subtitles — Breaking Bad Wiki",
+            "url": "https://breakingbad.fandom.com/wiki/Felina_subtitles"
+          },
+          {
+            "locator": "Noun, the rest (what remains), and the separate verb entry for resting.",
+            "title": "Rest — Cambridge Learner’s Dictionary",
+            "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/rest"
+          }
+        ],
+        "term": "I'll do the rest.",
+        "who": "Уолтер Уайт"
+      },
+      {
+        "added": "2026-11-30",
+        "au": 1,
+        "ex": "Good seeing you again. Let's grab lunch next week.",
+        "exru": "Приятно было снова тебя увидеть. Давай пообедаем вместе на следующей неделе.",
+        "id": "good-seeing-you-again",
+        "note": "В «Felina» Лидия этими словами даёт Уолту понять, что разговор окончен. Так можно попрощаться и по-дружески после встречи со знакомым. Полная форма — It was good seeing you again. В короткой фразе сохраните окончание -ing у seeing.",
+        "reg": "разговорное, вежливое прощание",
+        "ru": "Приятно было снова вас увидеть.",
+        "sources": [
+          {
+            "episode": "S05E16 Felina",
+            "locator": "Scene 23, printed p. 24. Lydia dismisses Walt when the waiter comes to their table at The Grove.",
+            "short_excerpt": true,
+            "speaker": "Lydia Rodarte-Quayle",
+            "title": "Vince Gilligan, Breaking Bad #516 “Felina” — final production draft, April 3, 2013",
+            "url": "https://www.scribd.com/document/406938335/Breaking-Bad-Finale"
+          },
+          {
+            "episode": "S05E16 Felina",
+            "locator": "The Grove, at the end of Lydia and Todd’s meeting with Walt. Lydia says goodbye after the waiter arrives.",
+            "short_excerpt": true,
+            "speaker": "Lydia Rodarte-Quayle",
+            "title": "5x16 - Felina — Forever Dreaming episode transcript",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?p=121491"
+          },
+          {
+            "episode": "S05E16 Felina",
+            "locator": "English subtitle cue 336, 00:24:32.505–00:24:35.024, first sentence.",
+            "short_excerpt": true,
+            "speaker": "Lydia Rodarte-Quayle",
+            "title": "Felina subtitles — Breaking Bad Wiki",
+            "url": "https://breakingbad.fandom.com/wiki/Felina_subtitles"
+          },
+          {
+            "locator": "Item 12, saying goodbye after seeing someone you already know.",
+            "title": "17 Smart Ways to Say Goodbye in English — Oxford Language Club",
+            "url": "https://oxfordlanguageclub.com/page/blog/17-smart-ways-to-say-goodbye-in-english"
+          }
+        ],
+        "term": "Good seeing you again.",
+        "who": "Лидия Родарт-Куэйл"
+      }
+    ],
+    "date": "2026-11-30"
+  },
+  "batch_sha256": "91fb7e7055e714992d424d7ea457e65eba7b53cff132ae03aa3865c2d99311e0",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-11-30T03:10:32.426903Z"
+}
