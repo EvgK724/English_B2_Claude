@@ -1,0 +1,97 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-01",
+        "au": 1,
+        "ex": "Now that we live on the same street, we should hang out more often.",
+        "exru": "Теперь, когда мы живём на одной улице, нам бы почаще видеться.",
+        "id": "we-should-hang-out-more-often",
+        "note": "В «Cancer Man» Джесси предлагает младшему брату чаще проводить время вместе. We should здесь звучит как приглашение. После should глагол идёт без to. Если называете человека, с которым проводите время, используйте hang out with.",
+        "reg": "разговорное, дружеское предложение",
+        "ru": "Нам бы почаще видеться.",
+        "sources": [
+          {
+            "episode": "S01E04 Cancer Man",
+            "locator": "Scene 37, printed p. 34. Jesse speaks to Jake as he looks at his trophies.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman",
+            "title": "Vince Gilligan, Breaking Bad “Cancer Man” — final draft, October 19, 2007",
+            "url": "https://www.scribd.com/document/510484628/1x04-CANCER-MAN-Vince-Gilligan-10-19-2007"
+          },
+          {
+            "episode": "S01E04 Cancer Man",
+            "locator": "Cue 364, 00:31:19.656–00:31:22.117. Complete sentence after Jesse's false start.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman",
+            "title": "Subtitle Cat — Breaking Bad 1x04, Cancer Man, English DVD subtitles (ORPHEUS)",
+            "url": "https://subtitlecat.com/subs/73/Breaking%20Bad%20-%201x04%20-%20Cancer%20Man.DVDRip.ORPHEUS.en.html"
+          },
+          {
+            "episode": "S01E04 Cancer Man",
+            "locator": "Jesse and Jake at the Pinkman home, after Jake talks about his school newspaper article.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman",
+            "title": "Breaking Bad Wiki — Transcript: Cancer Man",
+            "url": "https://breakingbad.fandom.com/wiki/Transcript:_Cancer_Man"
+          },
+          {
+            "locator": "B1 informal sense, spending time in a place or with someone.",
+            "title": "Cambridge Dictionary — hang out",
+            "url": "https://dictionary.cambridge.org/dictionary/english/hang-out"
+          }
+        ],
+        "term": "We should hang out more often.",
+        "who": "Джесси Пинкман"
+      },
+      {
+        "added": "2026-12-01",
+        "au": 1,
+        "ex": "The hotel asks every guest for ID. It's standard procedure.",
+        "exru": "В гостинице у каждого гостя просят удостоверение личности. Таков обычный порядок.",
+        "id": "its-standard-procedure",
+        "note": "В «I See You» Меркерт объясняет Мари, что поступил по правилам службы. Так можно сказать о привычном порядке действий в гостинице, банке или на работе. Когда речь об общей практике, standard procedure употребляется без артикля.",
+        "reg": "нейтрально-деловое, объяснение правила",
+        "ru": "Таков обычный порядок.",
+        "sources": [
+          {
+            "episode": "S03E08 I See You",
+            "locator": "Scene 10, printed p. 13. Merkert, identified as ASAC in the draft, answers Marie at the hospital.",
+            "short_excerpt": true,
+            "speaker": "George Merkert",
+            "title": "Gennifer Hutchison, Breaking Bad #308 “I See You” — writer's draft, October 23, 2009",
+            "url": "https://www.scribd.com/document/639151535/Untitled"
+          },
+          {
+            "episode": "S03E08 I See You",
+            "locator": "English cue 136, 00:10:25.040–00:10:27.793, first sentence.",
+            "short_excerpt": true,
+            "speaker": "George Merkert",
+            "title": "Breaking Bad Wiki — I See You subtitles",
+            "url": "https://breakingbad.fandom.com/wiki/I_See_You_subtitles"
+          },
+          {
+            "episode": "S03E08 I See You",
+            "locator": "Hospital waiting area. The line is labeled MERKERT, immediately after Marie repeats his explanation.",
+            "short_excerpt": true,
+            "speaker": "George Merkert",
+            "title": "SimpleRemix Transcripts — Breaking Bad, season 3 episode 8, I See You",
+            "url": "https://transcripts.simpleremix.com/script.php/breaking-bad-2008-3n6Z/s3/e8"
+          },
+          {
+            "locator": "Collocation for the usual way of doing something, with an example of impersonal it is standard procedure.",
+            "title": "Cambridge Dictionary — standard procedure",
+            "url": "https://dictionary.cambridge.org/dictionary/english/standard-procedure?topic=ways-of-achieving-things"
+          }
+        ],
+        "term": "It's standard procedure.",
+        "who": "Джордж Меркерт"
+      }
+    ],
+    "date": "2026-12-01"
+  },
+  "batch_sha256": "0165a12824ce508fb7f0962a470955931ab8e78ebdc3240a7e76a05d994dfa54",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-01T03:15:53.277389Z"
+}
