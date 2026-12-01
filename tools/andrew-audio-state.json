@@ -2450,6 +2450,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "its-standard-procedure-t": {
+      "duration": 1.536,
+      "edge_tts": "7.3.1",
+      "key": "its-standard-procedure-t",
+      "ledger": "data/daily/2026-12-01-bbapp.json",
+      "location": [
+        4274064,
+        9216,
+        0.048
+      ],
+      "packed_sha256": "8d5adcf8496760775858bcdc2da71b82ead6b726c4be5e829a964af013617ff9",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "74e81a7a2027c6d6c5cb1ede5d6421ecc960d31801dc381560dfb51ac536843f",
+      "signature": "26b6405118f925d70c21562ecf010b3cbdfcf92e2505838ce2c8ca6db9118663",
+      "source": "Microsoft-Edge-TTS",
+      "text": "It's standard procedure.",
+      "text_sha256": "769a068d69a8e7f7cf0c8d2d276003bcc287d0878ae2821c917b6357cdd7ffc9",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "its-standard-procedure-x": {
+      "duration": 4.104,
+      "edge_tts": "7.3.1",
+      "key": "its-standard-procedure-x",
+      "ledger": "data/daily/2026-12-01-bbapp.json",
+      "location": [
+        4283280,
+        24624,
+        0.048
+      ],
+      "packed_sha256": "c62212afbb5d9ced4d61bb62ed29dc26f618ba68d486725c9ec6d69faa555232",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9367c61dc9f2abbe2c53234d99b0b871431c751cb04a5675016050132a8cc109",
+      "signature": "93b9aa5efe50a57be4d6ee2cdba19153d1fe9e89d0124de3f98ebe16274df1f4",
+      "source": "Microsoft-Edge-TTS",
+      "text": "The hotel asks every guest for ID. It's standard procedure.",
+      "text_sha256": "0a3836d87fd4852434b146a6f9b37b7ab53c55d1a9b1f194109282c56815e188",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "judge-for-yourself-t": {
       "duration": 1.248,
       "edge_tts": "7.3.1",
@@ -4491,6 +4533,48 @@
       "source": "reviewed-existing-Andrew-baseline",
       "text": "I heard my neighbour slam the door at two in the morning.",
       "text_sha256": "15a139a5a1196ac3e2a0f95c7cfff747b338bd6b2eb3d6de433e06bd5e72eee3",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "we-should-hang-out-more-often-t": {
+      "duration": 1.56,
+      "edge_tts": "7.3.1",
+      "key": "we-should-hang-out-more-often-t",
+      "ledger": "data/daily/2026-12-01-bbapp.json",
+      "location": [
+        4243824,
+        9360,
+        0.048
+      ],
+      "packed_sha256": "3787eabf66896ae361fab21a0601a9a2b99b89cbc2e7dd952a84f1423a99a7a3",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "c49c8146e6972f867a10324fada5e548b14989adf40dfd9d69803b2fa75cc043",
+      "signature": "b9c4b50a14c54263afa217ffc90549aa47bf4fb9397b3484bee149f2fff12b7c",
+      "source": "Microsoft-Edge-TTS",
+      "text": "We should hang out more often.",
+      "text_sha256": "53c2e8fc7d694483420b74b59c096bdaccfb80f973df47d040b2dc0f1d025d68",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "we-should-hang-out-more-often-x": {
+      "duration": 3.48,
+      "edge_tts": "7.3.1",
+      "key": "we-should-hang-out-more-often-x",
+      "ledger": "data/daily/2026-12-01-bbapp.json",
+      "location": [
+        4253184,
+        20880,
+        0.048
+      ],
+      "packed_sha256": "018334b05ee8ed0c034f2e1f25be550de21ca596f75154af9fa88ec5f794b1fc",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "cc6e738356c32d0b262f327412b401f70b815fa25807617a96a75df03ab1b803",
+      "signature": "072f28980c8065814ea0a57e7d59609dd7e6b8258c4ed2b7cbf5c7a97b06c9bc",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Now that we live on the same street, we should hang out more often.",
+      "text_sha256": "6c0fb0e7af3f9b58a7658c11bb8c8b59d8ef3e1bb547e50cdbf1dd4e496db265",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
