@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-01",
+        "au": 1,
+        "ex": "The bus company is phasing out paper tickets, but mine is still valid until June.",
+        "exru": "Автобусная компания постепенно отказывается от бумажных билетов, но мой билет ещё действует до июня.",
+        "id": "phase-out",
+        "ipa": "/ˌfeɪz ˈaʊt/ · phased out · phased out",
+        "note": "С существительным возможны оба порядка слов — phase out paper tickets и phase paper tickets out. С местоимением говорят phase them out. Порядок phase out them ошибочен. Cut down on означает «использовать меньше», а phase out предполагает полный отказ в несколько этапов.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "постепенно отказываться от чего-либо, выводить что-либо из употребления",
+        "sources": [
+          {
+            "evidence": "The British entry identifies a transitive verb for a gradual withdrawal. COBUILD shows both noun-object positions.",
+            "title": "PHASE OUT definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/phase-out",
+            "verified_on": "2026-12-01"
+          },
+          {
+            "evidence": "The entry gives British /feɪz/, phasing as the -ing form, and phased for both past forms.",
+            "title": "PHASE definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/phase",
+            "verified_on": "2026-12-01"
+          },
+          {
+            "evidence": "The entry explains that cut down on something means using or doing less of it.",
+            "title": "CUT DOWN definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/cut-down",
+            "verified_on": "2026-12-01"
+          }
+        ],
+        "term": "phase out"
+      }
+    ],
+    "date": "2026-12-01"
+  },
+  "batch_sha256": "4b72e8d87205621da1ef7357bf7d01181289b563dc93767ce630dc5cdd3655e2",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-01T06:24:00.753719Z"
+}
