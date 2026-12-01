@@ -44979,6 +44979,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "phase-out-t": {
+          "duration": 0.96,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "60d25ddfa0ef6cf3506c26269752c920860d4d545115f527aff6e4a76cfd6eba",
+          "packed_sha256": "9d54f6fb1f1573fe84c56d240305e925c9f7ce32a9ae111cc66732b1d92da35f",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "c9383e71c8668f21a33fe9e111a8cd3515e98aa5f7f28aa277931bbfeafa9da5",
+          "signature": "e5e707df879c980da579f45b9ffe1134646ac80a293515f471d41b297685c26c",
+          "source": "Microsoft-Edge-TTS",
+          "text": "phase out",
+          "text_sha256": "60d25ddfa0ef6cf3506c26269752c920860d4d545115f527aff6e4a76cfd6eba",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "phase-out-x": {
+          "duration": 5.088,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "80061f9c20e8826ff9359f3a943da0341f9d3223281ec1e3574628b63d6faa6a",
+          "packed_sha256": "6b6d911b77c59932840d3b98ca6eae28677fdc4283758ca3f7782ad5724049ba",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "29ace0bdeaf2fe4973571e4b2652c3a9ff24a240b99c884848a182449b0461da",
+          "signature": "2aacc1cd57ca1d983f260e53d0a4c433df7d0de7c3569ae8497a708bfa8b26ac",
+          "source": "Microsoft-Edge-TTS",
+          "text": "The bus company is phasing out paper tickets, but mine is still valid until June.",
+          "text_sha256": "80061f9c20e8826ff9359f3a943da0341f9d3223281ec1e3574628b63d6faa6a",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "pick-up-t": {
           "baseline_parameters_verified": false,
           "normalized_text_sha256": "b771b19589eb64f86b6ed7730c0ac97f59da89be67b7c35695afaf3a06fc8cf2",

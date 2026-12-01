@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "4b72e8d87205621da1ef7357bf7d01181289b563dc93767ce630dc5cdd3655e2",
+  "cards": [
+    {
+      "added": "2026-12-01",
+      "au": 1,
+      "ex": "The bus company is phasing out paper tickets, but mine is still valid until June.",
+      "exru": "Автобусная компания постепенно отказывается от бумажных билетов, но мой билет ещё действует до июня.",
+      "id": "phase-out",
+      "ipa": "/ˌfeɪz ˈaʊt/ · phased out · phased out",
+      "note": "С существительным возможны оба порядка слов — phase out paper tickets и phase paper tickets out. С местоимением говорят phase them out. Порядок phase out them ошибочен. Cut down on означает «использовать меньше», а phase out предполагает полный отказ в несколько этапов.",
+      "pos": "phrasal verb · переходный · разделяемый",
+      "ru": "постепенно отказываться от чего-либо, выводить что-либо из употребления",
+      "sources": [
+        {
+          "evidence": "The British entry identifies a transitive verb for a gradual withdrawal. COBUILD shows both noun-object positions.",
+          "title": "PHASE OUT definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/phase-out",
+          "verified_on": "2026-12-01"
+        },
+        {
+          "evidence": "The entry gives British /feɪz/, phasing as the -ing form, and phased for both past forms.",
+          "title": "PHASE definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/phase",
+          "verified_on": "2026-12-01"
+        },
+        {
+          "evidence": "The entry explains that cut down on something means using or doing less of it.",
+          "title": "CUT DOWN definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/cut-down",
+          "verified_on": "2026-12-01"
+        }
+      ],
+      "term": "phase out"
+    }
+  ],
+  "clips": {
+    "phase-out-t": {
+      "duration": 0.96,
+      "key": "phase-out-t",
+      "location": [
+        3916224,
+        5760,
+        0.048
+      ],
+      "packed_sha256": "9d54f6fb1f1573fe84c56d240305e925c9f7ce32a9ae111cc66732b1d92da35f",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "c9383e71c8668f21a33fe9e111a8cd3515e98aa5f7f28aa277931bbfeafa9da5",
+      "text": "phase out",
+      "text_sha256": "60d25ddfa0ef6cf3506c26269752c920860d4d545115f527aff6e4a76cfd6eba",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "phase-out-x": {
+      "duration": 5.088,
+      "key": "phase-out-x",
+      "location": [
+        3921984,
+        30528,
+        0.048
+      ],
+      "packed_sha256": "6b6d911b77c59932840d3b98ca6eae28677fdc4283758ca3f7782ad5724049ba",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "29ace0bdeaf2fe4973571e4b2652c3a9ff24a240b99c884848a182449b0461da",
+      "text": "The bus company is phasing out paper tickets, but mine is still valid until June.",
+      "text_sha256": "80061f9c20e8826ff9359f3a943da0341f9d3223281ec1e3574628b63d6faa6a",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-01",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
