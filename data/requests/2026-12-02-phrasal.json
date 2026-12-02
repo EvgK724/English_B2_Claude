@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-02",
+        "au": 1,
+        "ex": "I weighed up both job offers before I decided which one to accept.",
+        "exru": "Я взвесил оба предложения о работе, прежде чем решить, какое из них принять.",
+        "id": "weigh-up",
+        "ipa": "/ˌweɪ ˈʌp/ · weighed up · weighed up",
+        "note": "С существительным возможны оба порядка слов — weigh up the options и weigh the options up. С местоимением говорят weigh them up. Порядок weigh up them ошибочен. Weigh up an option — взвесить вариант, rule out an option — исключить его из рассмотрения.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "взвесить варианты, оценить их плюсы и минусы перед решением",
+        "sources": [
+          {
+            "evidence": "Sense 3 marks weigh up as mainly British and B2 and gives both positions for a noun object. The entry lists British /weɪ/ and weighed for both past forms.",
+            "title": "WEIGH definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/weigh",
+            "verified_on": "2026-12-02"
+          },
+          {
+            "evidence": "For separable verbs, a personal pronoun goes between the verb and the particle.",
+            "title": "Word order in phrasal verbs | LearnEnglish",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs",
+            "verified_on": "2026-12-02"
+          },
+          {
+            "evidence": "The British entry describes removing an option from consideration.",
+            "title": "RULE OUT definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/rule-out",
+            "verified_on": "2026-12-02"
+          }
+        ],
+        "term": "weigh up"
+      }
+    ],
+    "date": "2026-12-02"
+  },
+  "batch_sha256": "cb21e42f594f78549d51aae4e0c06919f3ef431e2b7235f123c7dbf4dcb3b78e",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-02T06:58:47.379939Z"
+}
