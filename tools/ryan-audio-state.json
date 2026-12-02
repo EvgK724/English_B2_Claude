@@ -45766,6 +45766,36 @@
           "text_sha256": "fcf08d9f06837a2b542bc7985e81c4465471480c7ae4813c27a01ef2dcf4c9f6",
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
+        },
+        "weigh-up-t": {
+          "duration": 0.888,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "7f190ae3e0576e22d6ef6839fddde34e78edde0dcd7174aaa935566b3180b3ca",
+          "packed_sha256": "d6515890948f98ddc2218641742f409384412985a39cdd0205033aece49df791",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "b3702857c4017524e993779e12cebb6d7936748b4d499140649d9139f37897c7",
+          "signature": "5de74587170247f7645212df2071b3f0df5ff77a22523c204230264366456c74",
+          "source": "Microsoft-Edge-TTS",
+          "text": "weigh up",
+          "text_sha256": "7f190ae3e0576e22d6ef6839fddde34e78edde0dcd7174aaa935566b3180b3ca",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "weigh-up-x": {
+          "duration": 3.84,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "c9b4eafa64e2bbec32ed371e7d13352d0ab88578d986aaa28cd9ff6332b052fb",
+          "packed_sha256": "aee7d404fd081ebc5559469703caea019f472e28d827b18f136af3c7ef5bdc1b",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "4b0ec83e62c62c0a18883bf6badfba90ef8c92666fc6f52b58441b54922172ce",
+          "signature": "aeacf22950566e718e0ff4ee8269d670e3dbc7a239ec970175c8a72d4d48d9ef",
+          "source": "Microsoft-Edge-TTS",
+          "text": "I weighed up both job offers before I decided which one to accept.",
+          "text_sha256": "c9b4eafa64e2bbec32ed371e7d13352d0ab88578d986aaa28cd9ff6332b052fb",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
         }
       }
     },
