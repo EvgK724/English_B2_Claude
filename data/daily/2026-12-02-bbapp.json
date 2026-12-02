@@ -1,0 +1,155 @@
+{
+  "batch_sha256": "1c54e1c2503acc7f5b94fa68a0b4e535e9e4ade1bbb84061059f44d0d888e15e",
+  "cards": [
+    {
+      "added": "2026-12-02",
+      "au": 1,
+      "ex": "Walk home alone in this weather? You will do no such thing. I'll drive you.",
+      "exru": "Идти домой одному в такую погоду? И не вздумай. Я тебя подвезу.",
+      "id": "you-will-do-no-such-thing",
+      "note": "Джесси собирается начать без Уолта, и Уолт резко его останавливает. Так отвечают на уже озвученный план. Здесь will выражает приказ, а no such thing отсылает к тому, что собеседник задумал. Отрицание уже есть в слове no, поэтому don’t добавлять не нужно.",
+      "reg": "разговорное, категоричный запрет",
+      "ru": "И не вздумай!",
+      "sources": [
+        {
+          "episode": "S03E08 I See You",
+          "locator": "Scene 17, printed p. 19. Walt is on the hospital phone with Jesse, who proposes starting on his own. The draft ends the line with an exclamation mark.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Gennifer Hutchison, Breaking Bad #308 “I See You” — writer’s draft, October 23, 2009",
+          "url": "https://www.scribd.com/document/639151535/Untitled"
+        },
+        {
+          "episode": "S03E08 I See You",
+          "locator": "English cue 197, 00:16:45.280–00:16:47.919, first speaker. The second speaker is Jesse.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Breaking Bad Wiki — I See You subtitles",
+          "url": "https://breakingbad.fandom.com/wiki/I_See_You_subtitles"
+        },
+        {
+          "episode": "S03E08 I See You",
+          "locator": "Hospital phone call, immediately after Jesse proposes working alone and before he asks why.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Subtitle Cat — Breaking Bad 3x08, I See You, English HDTV subtitles",
+          "url": "https://www.subtitlecat.com/subs/188/Breaking%20Bad%20-%203x08%20-%20I%20See%20You.HDTV.en.html"
+        }
+      ],
+      "term": "You will do no such thing.",
+      "who": "Уолтер Уайт"
+    },
+    {
+      "added": "2026-12-02",
+      "au": 1,
+      "ex": "You still owe me twelve dollars for the tickets.",
+      "exru": "Ты всё ещё должен мне двенадцать долларов за билеты.",
+      "id": "you-still-owe-me",
+      "note": "Уолт напоминает Джеку о невыполненной договорённости. Так говорят и об обещанной услуге, и о деньгах. После owe сразу называют того, кому должны, без предлога. Сумму можно добавить после me. Слово still перед owe показывает, что долг остаётся в силе.",
+      "reg": "разговорное, прямое напоминание о долге",
+      "ru": "Ты мне ещё должен.",
+      "sources": [
+        {
+          "episode": "S05E14 Ozymandias",
+          "locator": "Scene 13, printed p. 20. Walt calls Jack back after their handshake. The script’s title page and page headers identify episode 514 despite the upload label.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Moira Walley-Beckett, Breaking Bad #514 “Ozymandias” — final production script, April 1, 2013",
+          "url": "https://www.scribd.com/document/424312049/Breaking-Bad-Felina-Script"
+        },
+        {
+          "episode": "S05E14 Ozymandias",
+          "locator": "English cue 251, 00:15:52.567–00:15:55.315 in this subtitle file. Walt addresses Jack after repeating Jesse’s surname.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Breaking Bad 05x14 Ozymandias — English timed subtitles",
+          "url": "https://www.scribd.com/document/168538730/Breaking-Bad-05x14-Ozymandias"
+        },
+        {
+          "locator": "The senses for owing money and owing someone a favour; the examples illustrate owe + person + thing owed.",
+          "title": "Cambridge Dictionary — owe",
+          "url": "https://dictionary.cambridge.org/dictionary/english/owe"
+        }
+      ],
+      "term": "You still owe me.",
+      "who": "Уолтер Уайт"
+    }
+  ],
+  "clips": {
+    "you-still-owe-me-t": {
+      "duration": 1.08,
+      "key": "you-still-owe-me-t",
+      "location": [
+        4342608,
+        6480,
+        0.048
+      ],
+      "packed_sha256": "b4b916ca65135672b62c0ea15db87c0fdc35f12af2d187c3f90490a2aad1a3b8",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "512e031045b06f101ae89a183eaadf4cb4c7dceade94f6cfbb6cd84aaf8a4f36",
+      "text": "You still owe me.",
+      "text_sha256": "dda25adadf03bd60a8aceb90f755b5416d44ce421c11636d9f8b043f208e4807",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-still-owe-me-x": {
+      "duration": 2.448,
+      "key": "you-still-owe-me-x",
+      "location": [
+        4349088,
+        14688,
+        0.048
+      ],
+      "packed_sha256": "97f4eaff76ca7fa82833a5e4c2283ec611b19669c57c241f07703a2d7af72e1e",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "7da4a83fc8b1130daf3156a529bfd9e4e8732fe05be06df798a3c49b6f91d78f",
+      "text": "You still owe me twelve dollars for the tickets.",
+      "text_sha256": "2b79f0aec1572a9d859240637a52d4031a4d782f7d2f20824742a392cc88e3ef",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-will-do-no-such-thing-t": {
+      "duration": 1.464,
+      "key": "you-will-do-no-such-thing-t",
+      "location": [
+        4307904,
+        8784,
+        0.048
+      ],
+      "packed_sha256": "bdac93435dd65fed13d1b6f242ba089d6dce0483c9b035540809a645350c24b7",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "f14b0a7efbb5b6747d8c527c3e4d6116610c72277e4415c4099d238838eb1b8e",
+      "text": "You will do no such thing.",
+      "text_sha256": "faf4076ac291b47fce4abe8f0e42a5b513157e8b4058498ba5f7b2adca5e60a6",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-will-do-no-such-thing-x": {
+      "duration": 4.32,
+      "key": "you-will-do-no-such-thing-x",
+      "location": [
+        4316688,
+        25920,
+        0.048
+      ],
+      "packed_sha256": "81a4d6fffa7302f32fc23af02cbb3176ada630429f5d830b04e66eadf65439dc",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "041b7f7ae0d51af43bac100531d82a3b85c0cd1a4608dba3a7bbc2203a62af34",
+      "text": "Walk home alone in this weather? You will do no such thing. I'll drive you.",
+      "text_sha256": "c92da2dcc4385de3d14431dd6e0219a03dfbad4a654784475ca5f4005250481a",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-02",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}
