@@ -1,0 +1,84 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-02",
+        "au": 1,
+        "ex": "Walk home alone in this weather? You will do no such thing. I'll drive you.",
+        "exru": "Идти домой одному в такую погоду? И не вздумай. Я тебя подвезу.",
+        "id": "you-will-do-no-such-thing",
+        "note": "Джесси собирается начать без Уолта, и Уолт резко его останавливает. Так отвечают на уже озвученный план. Здесь will выражает приказ, а no such thing отсылает к тому, что собеседник задумал. Отрицание уже есть в слове no, поэтому don’t добавлять не нужно.",
+        "reg": "разговорное, категоричный запрет",
+        "ru": "И не вздумай!",
+        "sources": [
+          {
+            "episode": "S03E08 I See You",
+            "locator": "Scene 17, printed p. 19. Walt is on the hospital phone with Jesse, who proposes starting on his own. The draft ends the line with an exclamation mark.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Gennifer Hutchison, Breaking Bad #308 “I See You” — writer’s draft, October 23, 2009",
+            "url": "https://www.scribd.com/document/639151535/Untitled"
+          },
+          {
+            "episode": "S03E08 I See You",
+            "locator": "English cue 197, 00:16:45.280–00:16:47.919, first speaker. The second speaker is Jesse.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Breaking Bad Wiki — I See You subtitles",
+            "url": "https://breakingbad.fandom.com/wiki/I_See_You_subtitles"
+          },
+          {
+            "episode": "S03E08 I See You",
+            "locator": "Hospital phone call, immediately after Jesse proposes working alone and before he asks why.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Subtitle Cat — Breaking Bad 3x08, I See You, English HDTV subtitles",
+            "url": "https://www.subtitlecat.com/subs/188/Breaking%20Bad%20-%203x08%20-%20I%20See%20You.HDTV.en.html"
+          }
+        ],
+        "term": "You will do no such thing.",
+        "who": "Уолтер Уайт"
+      },
+      {
+        "added": "2026-12-02",
+        "au": 1,
+        "ex": "You still owe me twelve dollars for the tickets.",
+        "exru": "Ты всё ещё должен мне двенадцать долларов за билеты.",
+        "id": "you-still-owe-me",
+        "note": "Уолт напоминает Джеку о невыполненной договорённости. Так говорят и об обещанной услуге, и о деньгах. После owe сразу называют того, кому должны, без предлога. Сумму можно добавить после me. Слово still перед owe показывает, что долг остаётся в силе.",
+        "reg": "разговорное, прямое напоминание о долге",
+        "ru": "Ты мне ещё должен.",
+        "sources": [
+          {
+            "episode": "S05E14 Ozymandias",
+            "locator": "Scene 13, printed p. 20. Walt calls Jack back after their handshake. The script’s title page and page headers identify episode 514 despite the upload label.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Moira Walley-Beckett, Breaking Bad #514 “Ozymandias” — final production script, April 1, 2013",
+            "url": "https://www.scribd.com/document/424312049/Breaking-Bad-Felina-Script"
+          },
+          {
+            "episode": "S05E14 Ozymandias",
+            "locator": "English cue 251, 00:15:52.567–00:15:55.315 in this subtitle file. Walt addresses Jack after repeating Jesse’s surname.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Breaking Bad 05x14 Ozymandias — English timed subtitles",
+            "url": "https://www.scribd.com/document/168538730/Breaking-Bad-05x14-Ozymandias"
+          },
+          {
+            "locator": "The senses for owing money and owing someone a favour; the examples illustrate owe + person + thing owed.",
+            "title": "Cambridge Dictionary — owe",
+            "url": "https://dictionary.cambridge.org/dictionary/english/owe"
+          }
+        ],
+        "term": "You still owe me.",
+        "who": "Уолтер Уайт"
+      }
+    ],
+    "date": "2026-12-02"
+  },
+  "batch_sha256": "1c54e1c2503acc7f5b94fa68a0b4e535e9e4ade1bbb84061059f44d0d888e15e",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-02T03:13:44.000911Z"
+}
