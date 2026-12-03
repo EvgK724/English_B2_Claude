@@ -382,6 +382,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "can-you-just-give-me-a-ride-to-school-t": {
+      "duration": 1.848,
+      "edge_tts": "7.3.1",
+      "key": "can-you-just-give-me-a-ride-to-school-t",
+      "ledger": "data/daily/2026-12-03-bbapp.json",
+      "location": [
+        4392144,
+        11088,
+        0.048
+      ],
+      "packed_sha256": "8bf342d46099f5179d78e27168a1cff43bb12769cf83fbc08bfbc7866041762a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4e66898b198a8b72e96f4907d4d4fa6cff0626b76a162b54f7fadade339a3d45",
+      "signature": "7ec87571eaeb046355077d2bf06c1e4843d1253dbe11d28f24c952d1970fc1a4",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Can you just give me a ride to school?",
+      "text_sha256": "ed99b1aa27e5570878b513873e4bc15c201b5b3173b9099a37fa972b22fd02f6",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "can-you-just-give-me-a-ride-to-school-x": {
+      "duration": 2.424,
+      "edge_tts": "7.3.1",
+      "key": "can-you-just-give-me-a-ride-to-school-x",
+      "ledger": "data/daily/2026-12-03-bbapp.json",
+      "location": [
+        4403232,
+        14544,
+        0.048
+      ],
+      "packed_sha256": "5b5ca46ff60628b17bb9359439cbca5da2f39de67131edc2bc55b5fba5c959db",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "174a5a37d9e13c614deed7676dffa6074ec78dfc4babfccbe033855b39827b72",
+      "signature": "9f3714b830046c581e750540e75d7359e11dbdb45a184435212422a190705580",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Could you give me a ride to the station after work?",
+      "text_sha256": "7b9c9983c251bdf3960ea217f471e8965db799511f135e60e19431a9aa7c2f57",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "cant-afford-to-do-this-t": {
       "baseline_parameters_verified": false,
       "location": [
@@ -5265,6 +5307,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "Walk home alone in this weather? You will do no such thing. I'll drive you.",
       "text_sha256": "c92da2dcc4385de3d14431dd6e0219a03dfbad4a654784475ca5f4005250481a",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "youd-fit-right-in-t": {
+      "duration": 1.2,
+      "edge_tts": "7.3.1",
+      "key": "youd-fit-right-in-t",
+      "ledger": "data/daily/2026-12-03-bbapp.json",
+      "location": [
+        4363776,
+        7200,
+        0.048
+      ],
+      "packed_sha256": "d43e3b7d62519656e6559e2d6a2d00831673d2cc5e238c615e8b65e8021e02ca",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "ffee4510c6eb2f30ce28d1e7729765461ae8fdd3b0398aa6ab391b9e58eae3ba",
+      "signature": "1297c971b707edf8b33434e03f26cdbeb282bc7e7af0daddb30d68d470fbd60a",
+      "source": "Microsoft-Edge-TTS",
+      "text": "You'd fit right in.",
+      "text_sha256": "d626eaf134006cea7dd29704d4066d995982e704b0d93f9e94bef13fbcae131f",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "youd-fit-right-in-x": {
+      "duration": 3.528,
+      "edge_tts": "7.3.1",
+      "key": "youd-fit-right-in-x",
+      "ledger": "data/daily/2026-12-03-bbapp.json",
+      "location": [
+        4370976,
+        21168,
+        0.048
+      ],
+      "packed_sha256": "2337f1d958eb800aa52f81a6d3a9c825c8447f9ab7510fb5ff56824390a70bfc",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "bf5b5a8c8e51e4e491cd105ece0201e4da7c193006f4bb4b3851f1fb6508d781",
+      "signature": "194d08621fde972327387f18244fcce8589a88065b8881d28bcf0e6bf04fa3ec",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Come to our choir practice on Thursday. You'd fit right in.",
+      "text_sha256": "b3fb8f143bd02aa3b6f8dcedc343092470aaeb8bab2c32ef057ef5c0418c88a8",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },

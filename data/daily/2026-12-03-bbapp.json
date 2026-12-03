@@ -1,0 +1,160 @@
+{
+  "batch_sha256": "05f9c53fb80facc53e791dc8199172dc82c26a53bde438f2ee15385ecb8888eb",
+  "cards": [
+    {
+      "added": "2026-12-03",
+      "au": 1,
+      "ex": "Come to our choir practice on Thursday. You'd fit right in.",
+      "exru": "Приходи к нам на репетицию хора в четверг. Ты бы отлично вписался.",
+      "id": "youd-fit-right-in",
+      "note": "Эллиотт предлагает Уолту работу и даёт понять, что в команде тот был бы своим. You’d здесь означает you would. Слово right усиливает fit in. Если называешь группу, добавь with перед её названием.",
+      "reg": "разговорное, дружеское ободрение",
+      "ru": "Ты бы отлично вписался.",
+      "sources": [
+        {
+          "episode": "S01E05 Gray Matter",
+          "locator": "The draft is numbered #104. During Elliott’s birthday party, Walt asks whether Elliott wants him to work for Gray Matter. Elliott says the line in his reply.",
+          "short_excerpt": true,
+          "speaker": "Elliott Schwartz",
+          "title": "Patty Lin, Breaking Bad “Gray Matter” — writer’s draft, October 9, 2007",
+          "url": "https://www.yumpu.com/en/document/view/31911748/breaking-bad-1x04-grey-matterpdf"
+        },
+        {
+          "episode": "S01E05 Gray Matter",
+          "locator": "Cue 210, 00:12:21.283–00:12:23.285, second sentence. Walt has just asked about working for Elliott.",
+          "short_excerpt": true,
+          "speaker": "Elliott Schwartz",
+          "title": "Breaking Bad 1x05 “Gray Matter” — English timed subtitles",
+          "url": "https://www.scribd.com/document/204243046/Breaking-Bad-1x05-Gray-Matter"
+        },
+        {
+          "locator": "The sense of belonging to a group and the construction fit in with someone.",
+          "title": "Cambridge Dictionary — fit in",
+          "url": "https://dictionary.cambridge.org/dictionary/english/fit-in"
+        }
+      ],
+      "term": "You'd fit right in.",
+      "who": "Эллиотт Шварц"
+    },
+    {
+      "added": "2026-12-03",
+      "au": 1,
+      "ex": "Could you give me a ride to the station after work?",
+      "exru": "Можешь подвезти меня до вокзала после работы?",
+      "id": "can-you-just-give-me-a-ride-to-school",
+      "note": "Уолтер-младший просит отца подвезти его. Слово just здесь выдаёт нетерпение. В спокойной просьбе его можно опустить. В выражении give me a ride нужен артикль a. С местом назначения обычно ставят to, а про дорогу домой говорят give me a ride home.",
+      "reg": "разговорное, американский английский",
+      "ru": "Можешь просто подвезти меня до школы?",
+      "sources": [
+        {
+          "episode": "S03E01 No Más",
+          "locator": "Scene 17, printed p. 18. At breakfast Junior picks up the phone and asks his father for a ride. Skyler offers to take him.",
+          "short_excerpt": true,
+          "speaker": "Walter White Jr.",
+          "title": "Vince Gilligan, Breaking Bad #301 “No Mas” — production draft, August 3, 2009",
+          "url": "https://www.scribd.com/document/237246676/Breaking-Bad-Script-3x01-No-mas"
+        },
+        {
+          "episode": "S03E01 No Más",
+          "locator": "Breakfast phone call, immediately before Skyler offers to drive him to school.",
+          "short_excerpt": true,
+          "speaker": "Walter White Jr.",
+          "title": "Subtitle Cat — Breaking Bad S03E01, English Blu-ray subtitles",
+          "url": "https://www.subtitlecat.com/subs/85/breaking%20bad%20s03e01%20720p%20brrip%20sujaidr.html"
+        },
+        {
+          "episode": "S03E01 No Más",
+          "locator": "Episode 3.01, cue 138, around 00:15:09, before Skyler’s reply.",
+          "short_excerpt": true,
+          "speaker": "Walter White Jr.",
+          "title": "8FLiX — Breaking Bad season 3, timed dialogue transcript",
+          "url": "https://raw.githubusercontent.com/acheamponge/Breaking-Bad-Script-Dataset/master/Season%203/Breaking-Bad-Season-3.txt"
+        },
+        {
+          "locator": "Taking another person somewhere by car. The entry illustrates a ride to a destination.",
+          "title": "Cambridge Thesaurus — give someone a ride",
+          "url": "https://dictionary.cambridge.org/us/thesaurus/give-someone-a-ride"
+        }
+      ],
+      "term": "Can you just give me a ride to school?",
+      "who": "Уолтер Уайт-младший"
+    }
+  ],
+  "clips": {
+    "can-you-just-give-me-a-ride-to-school-t": {
+      "duration": 1.848,
+      "key": "can-you-just-give-me-a-ride-to-school-t",
+      "location": [
+        4392144,
+        11088,
+        0.048
+      ],
+      "packed_sha256": "8bf342d46099f5179d78e27168a1cff43bb12769cf83fbc08bfbc7866041762a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4e66898b198a8b72e96f4907d4d4fa6cff0626b76a162b54f7fadade339a3d45",
+      "text": "Can you just give me a ride to school?",
+      "text_sha256": "ed99b1aa27e5570878b513873e4bc15c201b5b3173b9099a37fa972b22fd02f6",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "can-you-just-give-me-a-ride-to-school-x": {
+      "duration": 2.424,
+      "key": "can-you-just-give-me-a-ride-to-school-x",
+      "location": [
+        4403232,
+        14544,
+        0.048
+      ],
+      "packed_sha256": "5b5ca46ff60628b17bb9359439cbca5da2f39de67131edc2bc55b5fba5c959db",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "174a5a37d9e13c614deed7676dffa6074ec78dfc4babfccbe033855b39827b72",
+      "text": "Could you give me a ride to the station after work?",
+      "text_sha256": "7b9c9983c251bdf3960ea217f471e8965db799511f135e60e19431a9aa7c2f57",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "youd-fit-right-in-t": {
+      "duration": 1.2,
+      "key": "youd-fit-right-in-t",
+      "location": [
+        4363776,
+        7200,
+        0.048
+      ],
+      "packed_sha256": "d43e3b7d62519656e6559e2d6a2d00831673d2cc5e238c615e8b65e8021e02ca",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "ffee4510c6eb2f30ce28d1e7729765461ae8fdd3b0398aa6ab391b9e58eae3ba",
+      "text": "You'd fit right in.",
+      "text_sha256": "d626eaf134006cea7dd29704d4066d995982e704b0d93f9e94bef13fbcae131f",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "youd-fit-right-in-x": {
+      "duration": 3.528,
+      "key": "youd-fit-right-in-x",
+      "location": [
+        4370976,
+        21168,
+        0.048
+      ],
+      "packed_sha256": "2337f1d958eb800aa52f81a6d3a9c825c8447f9ab7510fb5ff56824390a70bfc",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "bf5b5a8c8e51e4e491cd105ece0201e4da7c193006f4bb4b3851f1fb6508d781",
+      "text": "Come to our choir practice on Thursday. You'd fit right in.",
+      "text_sha256": "b3fb8f143bd02aa3b6f8dcedc343092470aaeb8bab2c32ef057ef5c0418c88a8",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-03",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}
