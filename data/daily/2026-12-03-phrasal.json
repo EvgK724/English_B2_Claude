@@ -1,0 +1,86 @@
+{
+  "batch_sha256": "7a8200a4629cfef5540700f374223e20b9e9a31bb23d82fd503a88c9863d31a9",
+  "cards": [
+    {
+      "added": "2026-12-03",
+      "au": 1,
+      "ex": "Maya drew a sketch to get her idea across to the rest of the team.",
+      "exru": "Майя сделала набросок, чтобы донести свою идею до остальных участников команды.",
+      "id": "get-across",
+      "ipa": "/ˌɡet əˈkrɒs/ · got across · got across",
+      "note": "Адресата указывают с to, как в get an idea across to the team. Местоимение ставят перед across — get it across. Порядок get across it в этом значении ошибочен. Bring up a topic — поднять тему разговора, get a point across — донести свою мысль.",
+      "pos": "phrasal verb · переходный · разделяемый",
+      "ru": "донести мысль до собеседника, объяснить так, чтобы тебя поняли",
+      "sources": [
+        {
+          "evidence": "The B2 entry covers making an idea clear to someone. It gives get your point across, the recipient introduced by to, UK /ɡet/ and the British past forms got and got.",
+          "title": "GET SOMETHING ACROSS - Cambridge English Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/get-across",
+          "verified_on": "2026-12-03"
+        },
+        {
+          "evidence": "The UK pronunciation of across is /əˈkrɒs/.",
+          "title": "ACROSS | Pronunciation in English - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/across",
+          "verified_on": "2026-12-03"
+        },
+        {
+          "evidence": "A personal pronoun goes between the verb and the particle in a separable phrasal verb.",
+          "title": "Phrasal verbs | LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+          "verified_on": "2026-12-03"
+        },
+        {
+          "evidence": "Bring something up means introducing a subject into a conversation.",
+          "title": "BRING SOMETHING UP - Cambridge Essential British",
+          "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/bring-something-up",
+          "verified_on": "2026-12-03"
+        }
+      ],
+      "term": "get across"
+    }
+  ],
+  "clips": {
+    "get-across-t": {
+      "duration": 1.008,
+      "key": "get-across-t",
+      "location": [
+        3980880,
+        6048,
+        0.048
+      ],
+      "packed_sha256": "bceab8e31131b3095ca9478f1cc9ee4b072d89a5119e2448f8d126e62bb5aee6",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "50a77f63b013480893e6dd97a1ee398b4f64528d8793555d7d833c5818875963",
+      "text": "get across",
+      "text_sha256": "ab2f4c6b74c1efd94b7b3c9f9c9c08ff1e335d69d1282efb88979b074e3671af",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "get-across-x": {
+      "duration": 3.768,
+      "key": "get-across-x",
+      "location": [
+        3986928,
+        22608,
+        0.048
+      ],
+      "packed_sha256": "832b6e6d5e89a6284d6339a6f89f5e97d56e8e987991821cf1b2547087bfb8e0",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "6d472f6183d59dae7cff15ee24f9b0518a197a4ae9ba0a801e5b486b24ba6251",
+      "text": "Maya drew a sketch to get her idea across to the rest of the team.",
+      "text_sha256": "5105c444e7142edea9a460cc2e6e3b00fee3c3c8dd45fb5daeafe6bcd6b4a598",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-03",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}

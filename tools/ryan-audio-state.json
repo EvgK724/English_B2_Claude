@@ -44531,6 +44531,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "get-across-t": {
+          "duration": 1.008,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "ab2f4c6b74c1efd94b7b3c9f9c9c08ff1e335d69d1282efb88979b074e3671af",
+          "packed_sha256": "bceab8e31131b3095ca9478f1cc9ee4b072d89a5119e2448f8d126e62bb5aee6",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "50a77f63b013480893e6dd97a1ee398b4f64528d8793555d7d833c5818875963",
+          "signature": "57c00b4c0a47d20252d37d6020d405dd066be84e2bc8b087f1e6c985a3bedc8c",
+          "source": "Microsoft-Edge-TTS",
+          "text": "get across",
+          "text_sha256": "ab2f4c6b74c1efd94b7b3c9f9c9c08ff1e335d69d1282efb88979b074e3671af",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "get-across-x": {
+          "duration": 3.768,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "5105c444e7142edea9a460cc2e6e3b00fee3c3c8dd45fb5daeafe6bcd6b4a598",
+          "packed_sha256": "832b6e6d5e89a6284d6339a6f89f5e97d56e8e987991821cf1b2547087bfb8e0",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "6d472f6183d59dae7cff15ee24f9b0518a197a4ae9ba0a801e5b486b24ba6251",
+          "signature": "5ccab375970c559357b56414098698e54cea76ae2aaf0c2426726d21778c65e4",
+          "source": "Microsoft-Edge-TTS",
+          "text": "Maya drew a sketch to get her idea across to the rest of the team.",
+          "text_sha256": "5105c444e7142edea9a460cc2e6e3b00fee3c3c8dd45fb5daeafe6bcd6b4a598",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "get-over-t": {
           "baseline_parameters_verified": false,
           "normalized_text_sha256": "2e2347ac534b88e94b57e71d1b2bbc223b0792d34b3bf4e9b7ada02d6cbbe4ba",
