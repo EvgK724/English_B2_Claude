@@ -1,0 +1,49 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-03",
+        "au": 1,
+        "ex": "Maya drew a sketch to get her idea across to the rest of the team.",
+        "exru": "Майя сделала набросок, чтобы донести свою идею до остальных участников команды.",
+        "id": "get-across",
+        "ipa": "/ˌɡet əˈkrɒs/ · got across · got across",
+        "note": "Адресата указывают с to, как в get an idea across to the team. Местоимение ставят перед across — get it across. Порядок get across it в этом значении ошибочен. Bring up a topic — поднять тему разговора, get a point across — донести свою мысль.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "донести мысль до собеседника, объяснить так, чтобы тебя поняли",
+        "sources": [
+          {
+            "evidence": "The B2 entry covers making an idea clear to someone. It gives get your point across, the recipient introduced by to, UK /ɡet/ and the British past forms got and got.",
+            "title": "GET SOMETHING ACROSS - Cambridge English Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/get-across",
+            "verified_on": "2026-12-03"
+          },
+          {
+            "evidence": "The UK pronunciation of across is /əˈkrɒs/.",
+            "title": "ACROSS | Pronunciation in English - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/across",
+            "verified_on": "2026-12-03"
+          },
+          {
+            "evidence": "A personal pronoun goes between the verb and the particle in a separable phrasal verb.",
+            "title": "Phrasal verbs | LearnEnglish",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+            "verified_on": "2026-12-03"
+          },
+          {
+            "evidence": "Bring something up means introducing a subject into a conversation.",
+            "title": "BRING SOMETHING UP - Cambridge Essential British",
+            "url": "https://dictionary.cambridge.org/dictionary/essential-british-english/bring-something-up",
+            "verified_on": "2026-12-03"
+          }
+        ],
+        "term": "get across"
+      }
+    ],
+    "date": "2026-12-03"
+  },
+  "batch_sha256": "7a8200a4629cfef5540700f374223e20b9e9a31bb23d82fd503a88c9863d31a9",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-03T06:40:30.137091Z"
+}
