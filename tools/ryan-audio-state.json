@@ -44953,6 +44953,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "make-up-for-t": {
+          "duration": 1.176,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "6f32991459027637931979645a4eeb650be0e55a2cde088bf22e88e2ecc9fcae",
+          "packed_sha256": "add867b2ec5841332cdd7b8e2d802fe029630efde42d81899cf1de0b8e1d4938",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "82f7fa552863c0da884fbbd53f68508707a27cd64e3205be14cc0c31412a0fe9",
+          "signature": "1dae5ddb794d69ad77b33120c72df1a7be20c6b580843858560bfc5cdefaf610",
+          "source": "Microsoft-Edge-TTS",
+          "text": "make up for",
+          "text_sha256": "6f32991459027637931979645a4eeb650be0e55a2cde088bf22e88e2ecc9fcae",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "make-up-for-x": {
+          "duration": 3.432,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "80d524df45d26dfc114bb4a661dc1e6feac5d642cacb148ceb9790edb60d5d34",
+          "packed_sha256": "15fc0719888c36ee099d02c3f0947ab7260bf0d64fcde9a66853d9a2a91760f6",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "666e8f53374441e53452836b7acbd4d78e1026da1ca408b36c35743ce8686959",
+          "signature": "b435c9996265036112fcced284bef9b2ef2366f45209a3846a94231f8f41fb5b",
+          "source": "Microsoft-Edge-TTS",
+          "text": "The hotel offered us a free breakfast to make up for the long wait.",
+          "text_sha256": "80d524df45d26dfc114bb4a661dc1e6feac5d642cacb148ceb9790edb60d5d34",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "narrow-down-t": {
           "duration": 1.176,
           "edge_tts": "7.3.1",
