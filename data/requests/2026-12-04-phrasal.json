@@ -1,0 +1,55 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-04",
+        "au": 1,
+        "ex": "The hotel offered us a free breakfast to make up for the long wait.",
+        "exru": "Чтобы компенсировать долгое ожидание, в отеле нам предложили бесплатный завтрак.",
+        "id": "make-up-for",
+        "ipa": "/ˌmeɪk ˈʌp fə(r)/ · made up for · made up for",
+        "note": "После for ставят существительное, местоимение или форму на -ing. Говорят make up for it и make up for being late. Форма make up for be late ошибочна. Apologise for the delay — извиниться за задержку. Make up for the delay — компенсировать её.",
+        "pos": "phrasal verb · переходный · неразделяемый",
+        "ru": "компенсировать потерю или неудобство, загладить промах",
+        "sources": [
+          {
+            "evidence": "The B2 entry gives the compensation sense, UK /meɪk/, both past forms made, and the pattern with an -ing form after for.",
+            "title": "MAKE UP FOR SOMETHING - Cambridge English Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/make-up-for",
+            "verified_on": "2026-12-04"
+          },
+          {
+            "evidence": "Lists make up for among three-word verbs that keep their particles together before the object.",
+            "title": "Something to look forward to: three-word phrasal verbs - About Words - Cambridge Dictionary blog",
+            "url": "https://dictionaryblog.cambridge.org/2015/01/14/something-to-look-forward-to-three-word-phrasal-verbs/",
+            "verified_on": "2026-12-04"
+          },
+          {
+            "evidence": "The British spelling is usually apologise. Apologise for means expressing regret for something.",
+            "title": "APOLOGIZE | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/apologize",
+            "verified_on": "2026-12-04"
+          },
+          {
+            "evidence": "Gives the British pronunciation /ʌp/.",
+            "title": "UP | Pronunciation in English",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/up",
+            "verified_on": "2026-12-04"
+          },
+          {
+            "evidence": "Documents the weak and strong British pronunciations of for. The card uses the weak form before an object.",
+            "title": "FOR | Pronunciation in English",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/for",
+            "verified_on": "2026-12-04"
+          }
+        ],
+        "term": "make up for"
+      }
+    ],
+    "date": "2026-12-04"
+  },
+  "batch_sha256": "1abd9e72fc17657da7cdb67a892e13e4676826659dbfcf05ca41a3987a6d2ff6",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-04T06:13:14.506276Z"
+}
