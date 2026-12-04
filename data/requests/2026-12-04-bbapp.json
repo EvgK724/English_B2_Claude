@@ -1,0 +1,81 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-04",
+        "au": 1,
+        "ex": "Let's get something straight. I said you could borrow the bike for one day.",
+        "exru": "Давай кое-что проясним. Я сказал, что ты можешь взять велосипед на один день.",
+        "id": "lets-get-something-straight",
+        "note": "Уолт даёт Джесси понять, кто за что отвечает. Этой фразой можно обозначить границу или исправить недоразумение. В get something straight слово straight стоит после того, что проясняют. После let's ставят get без to.",
+        "reg": "разговорное, твёрдый тон",
+        "ru": "Давай кое-что проясним.",
+        "sources": [
+          {
+            "episode": "S01E06 Crazy Handful of Nothin'",
+            "locator": "The draft is numbered #105. In the teaser, inside the RV, Walt turns to Jesse and opens their conversation about their roles.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "George Mastras, Breaking Bad “Crazy Handful of Nothin’” — revised production draft",
+            "url": "https://www.scribd.com/document/510484619/1x06-Crazy-Handful-of-Nothin-George-Mastras-11-12-2007"
+          },
+          {
+            "episode": "S01E06 Crazy Handful of Nothin'",
+            "locator": "First spoken subtitle in the opening RV scene, immediately before Walt explains his role.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Subtitle Cat — Breaking Bad S01E06, English Blu-ray subtitles",
+            "url": "https://www.subtitlecat.com/subs/140/Breaking.Bad.S01E06.720p.BluRay.x264-REWARD.html"
+          },
+          {
+            "locator": "The sense “clear” and the conversational construction get this straight.",
+            "title": "Cambridge Dictionary — straight",
+            "url": "https://dictionary.cambridge.org/dictionary/english/straight"
+          }
+        ],
+        "term": "Let's get something straight.",
+        "who": "Уолтер Уайт"
+      },
+      {
+        "added": "2026-12-04",
+        "au": 1,
+        "ex": "Ten percent off? Is that the best you can do?",
+        "exru": "Скидка десять процентов? Больше уступить не можете?",
+        "id": "is-that-the-best-you-can-do",
+        "note": "Джесси вспоминает, как учитель посмотрел на его первую деревянную шкатулку и задал этот вопрос. Так можно подтолкнуть человека постараться ещё, но вопрос легко звучит как упрёк. При торге речь уже о цене. В сочетании the best you can do артикль the нужен, а после can глагол do ставят без to.",
+        "reg": "разговорное, с вызовом",
+        "ru": "Это всё, на что ты способен?",
+        "sources": [
+          {
+            "episode": "S03E09 Kafkaesque",
+            "locator": "Printed p. 33. During the group meeting Jesse recalls showing Mr. Pike his first wooden box and quotes the teacher's question.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman, quoting Mr. Pike",
+            "title": "Peter Gould and George Mastras, Breaking Bad #309 “Kafkaesque” — as-broadcast teleplay",
+            "url": "https://www.scribd.com/doc/190090721/Kafkaesque"
+          },
+          {
+            "episode": "S03E09 Kafkaesque",
+            "locator": "Cue 489, 00:29:34.535–00:29:37.670 in this edition. Jesse quotes his shop teacher during the group meeting.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman, quoting Mr. Pike",
+            "title": "Subtitle Cat — Breaking Bad 3x09 “Kafkaesque”, English timed subtitles",
+            "url": "https://www.subtitlecat.com/subs/188/Breaking%20Bad%20-%203x09%20-%20Kafkaesque.en.html"
+          },
+          {
+            "locator": "Noun entry, senses for the highest degree of excellence and a person's maximum effort.",
+            "title": "Merriam-Webster — best",
+            "url": "https://www.merriam-webster.com/dictionary/best"
+          }
+        ],
+        "term": "Is that the best you can do?",
+        "who": "Джесси Пинкман, цитирует учителя мистера Пайка"
+      }
+    ],
+    "date": "2026-12-04"
+  },
+  "batch_sha256": "dec41feadb93d9ffd0f052f58c80215b12bf344fb497eb90195ecef3d36288ec",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-04T03:36:29.687550Z"
+}
