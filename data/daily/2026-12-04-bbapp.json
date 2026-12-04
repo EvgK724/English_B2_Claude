@@ -1,0 +1,152 @@
+{
+  "batch_sha256": "dec41feadb93d9ffd0f052f58c80215b12bf344fb497eb90195ecef3d36288ec",
+  "cards": [
+    {
+      "added": "2026-12-04",
+      "au": 1,
+      "ex": "Let's get something straight. I said you could borrow the bike for one day.",
+      "exru": "Давай кое-что проясним. Я сказал, что ты можешь взять велосипед на один день.",
+      "id": "lets-get-something-straight",
+      "note": "Уолт даёт Джесси понять, кто за что отвечает. Этой фразой можно обозначить границу или исправить недоразумение. В get something straight слово straight стоит после того, что проясняют. После let's ставят get без to.",
+      "reg": "разговорное, твёрдый тон",
+      "ru": "Давай кое-что проясним.",
+      "sources": [
+        {
+          "episode": "S01E06 Crazy Handful of Nothin'",
+          "locator": "The draft is numbered #105. In the teaser, inside the RV, Walt turns to Jesse and opens their conversation about their roles.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "George Mastras, Breaking Bad “Crazy Handful of Nothin’” — revised production draft",
+          "url": "https://www.scribd.com/document/510484619/1x06-Crazy-Handful-of-Nothin-George-Mastras-11-12-2007"
+        },
+        {
+          "episode": "S01E06 Crazy Handful of Nothin'",
+          "locator": "First spoken subtitle in the opening RV scene, immediately before Walt explains his role.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Subtitle Cat — Breaking Bad S01E06, English Blu-ray subtitles",
+          "url": "https://www.subtitlecat.com/subs/140/Breaking.Bad.S01E06.720p.BluRay.x264-REWARD.html"
+        },
+        {
+          "locator": "The sense “clear” and the conversational construction get this straight.",
+          "title": "Cambridge Dictionary — straight",
+          "url": "https://dictionary.cambridge.org/dictionary/english/straight"
+        }
+      ],
+      "term": "Let's get something straight.",
+      "who": "Уолтер Уайт"
+    },
+    {
+      "added": "2026-12-04",
+      "au": 1,
+      "ex": "Ten percent off? Is that the best you can do?",
+      "exru": "Скидка десять процентов? Больше уступить не можете?",
+      "id": "is-that-the-best-you-can-do",
+      "note": "Джесси вспоминает, как учитель посмотрел на его первую деревянную шкатулку и задал этот вопрос. Так можно подтолкнуть человека постараться ещё, но вопрос легко звучит как упрёк. При торге речь уже о цене. В сочетании the best you can do артикль the нужен, а после can глагол do ставят без to.",
+      "reg": "разговорное, с вызовом",
+      "ru": "Это всё, на что ты способен?",
+      "sources": [
+        {
+          "episode": "S03E09 Kafkaesque",
+          "locator": "Printed p. 33. During the group meeting Jesse recalls showing Mr. Pike his first wooden box and quotes the teacher's question.",
+          "short_excerpt": true,
+          "speaker": "Jesse Pinkman, quoting Mr. Pike",
+          "title": "Peter Gould and George Mastras, Breaking Bad #309 “Kafkaesque” — as-broadcast teleplay",
+          "url": "https://www.scribd.com/doc/190090721/Kafkaesque"
+        },
+        {
+          "episode": "S03E09 Kafkaesque",
+          "locator": "Cue 489, 00:29:34.535–00:29:37.670 in this edition. Jesse quotes his shop teacher during the group meeting.",
+          "short_excerpt": true,
+          "speaker": "Jesse Pinkman, quoting Mr. Pike",
+          "title": "Subtitle Cat — Breaking Bad 3x09 “Kafkaesque”, English timed subtitles",
+          "url": "https://www.subtitlecat.com/subs/188/Breaking%20Bad%20-%203x09%20-%20Kafkaesque.en.html"
+        },
+        {
+          "locator": "Noun entry, senses for the highest degree of excellence and a person's maximum effort.",
+          "title": "Merriam-Webster — best",
+          "url": "https://www.merriam-webster.com/dictionary/best"
+        }
+      ],
+      "term": "Is that the best you can do?",
+      "who": "Джесси Пинкман, цитирует учителя мистера Пайка"
+    }
+  ],
+  "clips": {
+    "is-that-the-best-you-can-do-t": {
+      "duration": 1.392,
+      "key": "is-that-the-best-you-can-do-t",
+      "location": [
+        4450032,
+        8352,
+        0.048
+      ],
+      "packed_sha256": "8abf6c4aec61dec5f734528aabbc9ae3a7d67994be0d65503a8f06a6fdd1db4c",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "b02ffe0fa7f04775e8e3ef659a05b501dda05925130a39f7ffdb9650cea36b22",
+      "text": "Is that the best you can do?",
+      "text_sha256": "2daf9bcb9628cc2663e116472bb33f8ec0dd4539ddc4715d0ae5dc8ccae6f0a2",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "is-that-the-best-you-can-do-x": {
+      "duration": 2.76,
+      "key": "is-that-the-best-you-can-do-x",
+      "location": [
+        4458384,
+        16560,
+        0.048
+      ],
+      "packed_sha256": "50c07867205a4d895d2b01bfc1b859099120c895c161739cfe5543ab8db2c643",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "34a01207029f5587f7792fa57c6aa13d21b1417531f97073232798f070e9e99b",
+      "text": "Ten percent off? Is that the best you can do?",
+      "text_sha256": "39a64dcf88ef01b42d44f0d611c5577e8a9d4f4684ec146b77ba5b9ac927b96c",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "lets-get-something-straight-t": {
+      "duration": 1.44,
+      "key": "lets-get-something-straight-t",
+      "location": [
+        4417776,
+        8640,
+        0.048
+      ],
+      "packed_sha256": "2adb76505aeaab448372c32c361ed065a789938e7f2e16bb55b1997a1cf18bb5",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "a47e0d99f9343f372a8798f6ca3b5ab3da1e43fa5035167eb995bac04b8de438",
+      "text": "Let's get something straight.",
+      "text_sha256": "5dc1a7a75847d295cd9a0f9a6fdb8851cd663429b18713c08d54415f893f9af2",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "lets-get-something-straight-x": {
+      "duration": 3.936,
+      "key": "lets-get-something-straight-x",
+      "location": [
+        4426416,
+        23616,
+        0.048
+      ],
+      "packed_sha256": "bfe26babea32be16b587699aab1360ea5465edf2a9a2c673de69d771ae4ddd0f",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "078dbb26c93a2a78988e7d8e3e7c52d3a8b69e06323d41281a22959cf9aba0eb",
+      "text": "Let's get something straight. I said you could borrow the bike for one day.",
+      "text_sha256": "363faf6dfbca27b936d62ce14b306a937eaad03fffafcf6819b2e8e9f86b472e",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-04",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}

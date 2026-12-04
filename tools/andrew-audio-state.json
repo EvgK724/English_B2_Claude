@@ -2332,6 +2332,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "is-that-the-best-you-can-do-t": {
+      "duration": 1.392,
+      "edge_tts": "7.3.1",
+      "key": "is-that-the-best-you-can-do-t",
+      "ledger": "data/daily/2026-12-04-bbapp.json",
+      "location": [
+        4450032,
+        8352,
+        0.048
+      ],
+      "packed_sha256": "8abf6c4aec61dec5f734528aabbc9ae3a7d67994be0d65503a8f06a6fdd1db4c",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "b02ffe0fa7f04775e8e3ef659a05b501dda05925130a39f7ffdb9650cea36b22",
+      "signature": "13d18a5c1b2d9b4bfcf414725d14b4eb6da0a9929e0d1b510cd5069254a32191",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Is that the best you can do?",
+      "text_sha256": "2daf9bcb9628cc2663e116472bb33f8ec0dd4539ddc4715d0ae5dc8ccae6f0a2",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "is-that-the-best-you-can-do-x": {
+      "duration": 2.76,
+      "edge_tts": "7.3.1",
+      "key": "is-that-the-best-you-can-do-x",
+      "ledger": "data/daily/2026-12-04-bbapp.json",
+      "location": [
+        4458384,
+        16560,
+        0.048
+      ],
+      "packed_sha256": "50c07867205a4d895d2b01bfc1b859099120c895c161739cfe5543ab8db2c643",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "34a01207029f5587f7792fa57c6aa13d21b1417531f97073232798f070e9e99b",
+      "signature": "d8e5f911e68e446b89ab0c6a4e64f7340d2fbcddf7addceba604db9eb1df51f0",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Ten percent off? Is that the best you can do?",
+      "text_sha256": "39a64dcf88ef01b42d44f0d611c5577e8a9d4f4684ec146b77ba5b9ac927b96c",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "it-aint-broke-so-why-fix-it-t": {
       "duration": 1.848,
       "edge_tts": "7.3.1",
@@ -2911,6 +2953,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "Let me look into the booking problem, and I'll call you back this afternoon.",
       "text_sha256": "044d75986e50f605dcfe7916cd48e09bda88eb488895ce501ece42f69f1365ff",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "lets-get-something-straight-t": {
+      "duration": 1.44,
+      "edge_tts": "7.3.1",
+      "key": "lets-get-something-straight-t",
+      "ledger": "data/daily/2026-12-04-bbapp.json",
+      "location": [
+        4417776,
+        8640,
+        0.048
+      ],
+      "packed_sha256": "2adb76505aeaab448372c32c361ed065a789938e7f2e16bb55b1997a1cf18bb5",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "a47e0d99f9343f372a8798f6ca3b5ab3da1e43fa5035167eb995bac04b8de438",
+      "signature": "f92bf0661490f6f606ce26987b46d70567e2d3e6756a6dcf1c368aef22b79a43",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Let's get something straight.",
+      "text_sha256": "5dc1a7a75847d295cd9a0f9a6fdb8851cd663429b18713c08d54415f893f9af2",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "lets-get-something-straight-x": {
+      "duration": 3.936,
+      "edge_tts": "7.3.1",
+      "key": "lets-get-something-straight-x",
+      "ledger": "data/daily/2026-12-04-bbapp.json",
+      "location": [
+        4426416,
+        23616,
+        0.048
+      ],
+      "packed_sha256": "bfe26babea32be16b587699aab1360ea5465edf2a9a2c673de69d771ae4ddd0f",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "078dbb26c93a2a78988e7d8e3e7c52d3a8b69e06323d41281a22959cf9aba0eb",
+      "signature": "154b3d6076d3aabc79cd55d8faaad8a7d835498c444d90bc7d48f5b42a4eb500",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Let's get something straight. I said you could borrow the bike for one day.",
+      "text_sha256": "363faf6dfbca27b936d62ce14b306a937eaad03fffafcf6819b2e8e9f86b472e",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
