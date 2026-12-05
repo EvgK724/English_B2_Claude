@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "80eae298a2ec43b1168d13d60bba01d8906039d58a0783c820acfc035884d8d8",
+  "cards": [
+    {
+      "added": "2026-12-05",
+      "au": 1,
+      "ex": "We were putting the chairs away when three more guests turned up.",
+      "exru": "Мы убирали стулья, когда пришли ещё трое гостей.",
+      "id": "turn-up",
+      "ipa": "/ˌtɜːn ˈʌp/ · turned up · turned up",
+      "note": "В разговоре turn up часто передаёт удивление, а arrive просто сообщает о прибытии. О вечеринке говорят turn up at the party. В этом значении пропуск at в сочетании turn up the party — ошибка.",
+      "pos": "phrasal verb · непереходный · неразделяемый",
+      "ru": "прийти, появиться, часто неожиданно",
+      "sources": [
+        {
+          "evidence": "The B2 informal arrival sense takes no direct object. The entry illustrates turn up at a place, describes the often unexpected arrival and gives British /tɜːn/.",
+          "title": "TURN UP | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/turn-up",
+          "verified_on": "2026-12-05"
+        },
+        {
+          "evidence": "Lists the arrival sense for a person under turn up, gives the past form turned up, and treats turn something up as a separate pattern.",
+          "title": "turn up phrasal verb - Oxford Advanced Learner's Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/turn-up_1",
+          "verified_on": "2026-12-05"
+        },
+        {
+          "evidence": "Gives the British pronunciation /ʌp/.",
+          "title": "UP | Pronunciation in English",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/up",
+          "verified_on": "2026-12-05"
+        }
+      ],
+      "term": "turn up"
+    }
+  ],
+  "clips": {
+    "turn-up-t": {
+      "duration": 0.864,
+      "key": "turn-up-t",
+      "location": [
+        4037184,
+        5184,
+        0.048
+      ],
+      "packed_sha256": "b757ebf040ed86938dfbdc2b83b9dc9b1693c2fb60f37190ae9c2aba0d74ca16",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "1a7fcd06fe4c4c2790a5f5bfd0ddafeb602d7ff22167978df5447e19ab45b57c",
+      "text": "turn up",
+      "text_sha256": "e4cf77dd85e1f5d0f1afbdd6cac831b91b54c6d9e78ba37f2d707eeb8d7dbb5e",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "turn-up-x": {
+      "duration": 3.36,
+      "key": "turn-up-x",
+      "location": [
+        4042368,
+        20160,
+        0.048
+      ],
+      "packed_sha256": "5a8f7eea9d5b665edb160c66fcae8917f4a64fca9685ede8a944ceb4885ee801",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "1df8fb710f637e321495520d374c536e2439f35ee43a78075ea476c8aa206575",
+      "text": "We were putting the chairs away when three more guests turned up.",
+      "text_sha256": "539a1103bd61db416b01bf478cf1653b9b73bd39a1840420cab0a1418f7a6500",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-05",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}

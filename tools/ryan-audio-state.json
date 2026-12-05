@@ -45801,6 +45801,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "turn-up-t": {
+          "duration": 0.864,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "e4cf77dd85e1f5d0f1afbdd6cac831b91b54c6d9e78ba37f2d707eeb8d7dbb5e",
+          "packed_sha256": "b757ebf040ed86938dfbdc2b83b9dc9b1693c2fb60f37190ae9c2aba0d74ca16",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "1a7fcd06fe4c4c2790a5f5bfd0ddafeb602d7ff22167978df5447e19ab45b57c",
+          "signature": "01f0b64fbca3c6d2fa091fa9194f9be9b28cd62d202a33ffb33d210d8cc46305",
+          "source": "Microsoft-Edge-TTS",
+          "text": "turn up",
+          "text_sha256": "e4cf77dd85e1f5d0f1afbdd6cac831b91b54c6d9e78ba37f2d707eeb8d7dbb5e",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "turn-up-x": {
+          "duration": 3.36,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "539a1103bd61db416b01bf478cf1653b9b73bd39a1840420cab0a1418f7a6500",
+          "packed_sha256": "5a8f7eea9d5b665edb160c66fcae8917f4a64fca9685ede8a944ceb4885ee801",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "1df8fb710f637e321495520d374c536e2439f35ee43a78075ea476c8aa206575",
+          "signature": "693aa1c899be62c740c12cbb36b7ca78845e5c3fc44648db14d0de29f0cec460",
+          "source": "Microsoft-Edge-TTS",
+          "text": "We were putting the chairs away when three more guests turned up.",
+          "text_sha256": "539a1103bd61db416b01bf478cf1653b9b73bd39a1840420cab0a1418f7a6500",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "wear-off-t": {
           "baseline_parameters_verified": false,
           "normalized_text_sha256": "2aed482e9c67d6ec8e0604b38cd2c4ea45134616b71575f07979e5b4235aa464",
