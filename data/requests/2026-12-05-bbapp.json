@@ -1,0 +1,97 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-05",
+        "au": 1,
+        "ex": "He says he forgot all three meetings, but I'm just not buying it.",
+        "exru": "Он говорит, что забыл обо всех трёх встречах, но я ему не верю.",
+        "id": "im-just-not-buying-it",
+        "note": "Уолта не убеждает объяснение Скайлер. Так отвечают и на сомнительное оправдание. В buy it местоимение it заменяет всю версию собеседника. Можно назвать её прямо: I don’t buy his story. После buy предлог не нужен.",
+        "reg": "разговорное, с недоверием",
+        "ru": "Что-то я в это не верю.",
+        "sources": [
+          {
+            "episode": "S03E12 Half Measures",
+            "locator": "Printed p. 10 (PDF p. 13). Walt responds to Skyler’s explanation of why an estranged husband would help his family.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Sam Catlin and Peter Gould, Breaking Bad #312 “Half Measures” — as-broadcast teleplay",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-312-half-measures-2010.pdf?v=1745342669"
+          },
+          {
+            "episode": "S03E12 Half Measures",
+            "locator": "Walt’s reply immediately after Skyler says he wants a reconciliation.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Forever Dreaming — Breaking Bad 3x12, “Half Measures”, speaker-labelled transcript",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10076"
+          },
+          {
+            "episode": "S03E12 Half Measures",
+            "locator": "In the conversation at the White house, between Skyler’s explanation and Walt’s suggestion of moving back in.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Subtitle Cat — Breaking Bad 3x12, English subtitles",
+            "url": "https://www.subtitlecat.com/subs/45/Breaking%20Bad%20-%203x12.en.html"
+          },
+          {
+            "locator": "Verb entry, informal sense meaning to believe something is true.",
+            "title": "Cambridge Dictionary — buy",
+            "url": "https://dictionary.cambridge.org/dictionary/english/buy"
+          }
+        ],
+        "term": "I'm just not buying it.",
+        "who": "Уолтер Уайт"
+      },
+      {
+        "added": "2026-12-05",
+        "au": 1,
+        "ex": "You can borrow my car for the weekend. A whole month? Don't push it.",
+        "exru": "Можешь взять мою машину на выходные. На целый месяц? Не наглей.",
+        "id": "dont-push-it",
+        "note": "Скайлер соглашается на четыре семейных ужина в неделю и останавливает торг. Don’t push it говорят, когда уже пошли навстречу, а собеседник пробует выпросить ещё. It входит в выражение. Если сказать don’t push me, речь пойдёт о давлении на самого говорящего.",
+        "reg": "разговорное, твёрдое предупреждение",
+        "ru": "Не проси большего.",
+        "sources": [
+          {
+            "episode": "S03E12 Half Measures",
+            "locator": "Printed p. 11 (PDF p. 14). Skyler settles on four family dinners per week and cuts Walt off before he can counter again.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Sam Catlin and Peter Gould, Breaking Bad #312 “Half Measures” — as-broadcast teleplay",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-312-half-measures-2010.pdf?v=1745342669"
+          },
+          {
+            "episode": "S03E12 Half Measures",
+            "locator": "Skyler’s line immediately after she offers four nights, before Walt asks for his own house key.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Forever Dreaming — Breaking Bad 3x12, “Half Measures”, speaker-labelled transcript",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10076"
+          },
+          {
+            "episode": "S03E12 Half Measures",
+            "locator": "End of the bargaining over family dinners, between the offer of four nights and Walt’s request for a key.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Subtitle Cat — Breaking Bad 3x12, English subtitles",
+            "url": "https://www.subtitlecat.com/subs/45/Breaking%20Bad%20-%203x12.en.html"
+          },
+          {
+            "locator": "Idiom entry lists push it as an alternative when someone tries to get more after an advantage or success.",
+            "title": "Cambridge Dictionary — push your luck",
+            "url": "https://dictionary.cambridge.org/dictionary/english/push-luck"
+          }
+        ],
+        "term": "Don't push it.",
+        "who": "Скайлер Уайт"
+      }
+    ],
+    "date": "2026-12-05"
+  },
+  "batch_sha256": "a29adf1e7dc1a0cb0f67a5d86ff9c3c512b41b5a95390b37f29769efcb1e9e3a",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-05T03:49:04.748545Z"
+}
