@@ -904,6 +904,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "dont-push-it-t": {
+      "duration": 0.888,
+      "edge_tts": "7.3.1",
+      "key": "dont-push-it-t",
+      "ledger": "data/daily/2026-12-05-bbapp.json",
+      "location": [
+        4503456,
+        5328,
+        0.048
+      ],
+      "packed_sha256": "08c7b64d04a4bafeb27f7b0e6ec50e3470760ffe29ed7de78885719da001aaee",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "019d0d0dafee5b8542ee7159f469b25f4f97e0c3c74ed47d6473480d9302a330",
+      "signature": "8b82c25def4bf33a7802e1c98685b516680e1ff788ed7406571150d7e91645ac",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Don't push it.",
+      "text_sha256": "260b8709c29aa2b10e1729590de50c267ae7f4be4824fe93cef8734494add9e1",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "dont-push-it-x": {
+      "duration": 4.272,
+      "edge_tts": "7.3.1",
+      "key": "dont-push-it-x",
+      "ledger": "data/daily/2026-12-05-bbapp.json",
+      "location": [
+        4508784,
+        25632,
+        0.048
+      ],
+      "packed_sha256": "77bce09923b4796d08921037d38d9018685125d4b77e4fd11f929f41a93334e0",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9c03452cb902355010b1e853e1f87c2271fbc0a522dc6e4b77f998aaf7a8d011",
+      "signature": "805dc9a883eca96d5da1aeb92da09914dee9af37ef19157f9ab1fa610184c620",
+      "source": "Microsoft-Edge-TTS",
+      "text": "You can borrow my car for the weekend. A whole month? Don't push it.",
+      "text_sha256": "9ed16e7d4bb62452ebd6cf87a9138dc773733c5cf2621e041332fc914fd410ca",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "either-or-t": {
       "baseline_parameters_verified": false,
       "location": [
@@ -2151,6 +2193,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "You said you had an idea for our next project. I'm all ears.",
       "text_sha256": "dd4740724d4a72620d6909ca3189bdcb1abc28c79c1e67a3a14c9a2ca0026b4b",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "im-just-not-buying-it-t": {
+      "duration": 1.224,
+      "edge_tts": "7.3.1",
+      "key": "im-just-not-buying-it-t",
+      "ledger": "data/daily/2026-12-05-bbapp.json",
+      "location": [
+        4474944,
+        7344,
+        0.048
+      ],
+      "packed_sha256": "c1256ac3e2cc7014042ae05d10edb6546e0e8c5553fcb5044a1be7388ae5cd90",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "70a30c9e03214457b0102eb968a25d9663e9ba26323e301ecacd8b1cf4cf59a0",
+      "signature": "31d7d7b1245117873123b59deaf9367eed7593db8f350bc09b50a901c2d9f5a8",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I'm just not buying it.",
+      "text_sha256": "ae3bec29f5e941d53b096f1b5fd0bd686917f1743a57d63a552dd3d2f6130867",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "im-just-not-buying-it-x": {
+      "duration": 3.528,
+      "edge_tts": "7.3.1",
+      "key": "im-just-not-buying-it-x",
+      "ledger": "data/daily/2026-12-05-bbapp.json",
+      "location": [
+        4482288,
+        21168,
+        0.048
+      ],
+      "packed_sha256": "cf976eb3abdb5d7e656308f731c0bc108a0f3f08b8962c81bdf12652fd0cbacb",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "d69bfc607538f12ad5e092f28ed51fb3b7a362bcad0294b12464b345a03d0dcd",
+      "signature": "d70c475c6fc8fbead07e7939ee2ad0345fc5fed220dd273245b645487ca4cc5b",
+      "source": "Microsoft-Edge-TTS",
+      "text": "He says he forgot all three meetings, but I'm just not buying it.",
+      "text_sha256": "ab6086ae016ae172f4eac0bb7e2a69ce26ffbb718a531da0801d026e189573b9",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },

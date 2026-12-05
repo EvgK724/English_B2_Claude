@@ -1,0 +1,168 @@
+{
+  "batch_sha256": "a29adf1e7dc1a0cb0f67a5d86ff9c3c512b41b5a95390b37f29769efcb1e9e3a",
+  "cards": [
+    {
+      "added": "2026-12-05",
+      "au": 1,
+      "ex": "He says he forgot all three meetings, but I'm just not buying it.",
+      "exru": "Он говорит, что забыл обо всех трёх встречах, но я ему не верю.",
+      "id": "im-just-not-buying-it",
+      "note": "Уолта не убеждает объяснение Скайлер. Так отвечают и на сомнительное оправдание. В buy it местоимение it заменяет всю версию собеседника. Можно назвать её прямо: I don’t buy his story. После buy предлог не нужен.",
+      "reg": "разговорное, с недоверием",
+      "ru": "Что-то я в это не верю.",
+      "sources": [
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "Printed p. 10 (PDF p. 13). Walt responds to Skyler’s explanation of why an estranged husband would help his family.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Sam Catlin and Peter Gould, Breaking Bad #312 “Half Measures” — as-broadcast teleplay",
+          "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-312-half-measures-2010.pdf?v=1745342669"
+        },
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "Walt’s reply immediately after Skyler says he wants a reconciliation.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Forever Dreaming — Breaking Bad 3x12, “Half Measures”, speaker-labelled transcript",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10076"
+        },
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "In the conversation at the White house, between Skyler’s explanation and Walt’s suggestion of moving back in.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Subtitle Cat — Breaking Bad 3x12, English subtitles",
+          "url": "https://www.subtitlecat.com/subs/45/Breaking%20Bad%20-%203x12.en.html"
+        },
+        {
+          "locator": "Verb entry, informal sense meaning to believe something is true.",
+          "title": "Cambridge Dictionary — buy",
+          "url": "https://dictionary.cambridge.org/dictionary/english/buy"
+        }
+      ],
+      "term": "I'm just not buying it.",
+      "who": "Уолтер Уайт"
+    },
+    {
+      "added": "2026-12-05",
+      "au": 1,
+      "ex": "You can borrow my car for the weekend. A whole month? Don't push it.",
+      "exru": "Можешь взять мою машину на выходные. На целый месяц? Не наглей.",
+      "id": "dont-push-it",
+      "note": "Скайлер соглашается на четыре семейных ужина в неделю и останавливает торг. Don’t push it говорят, когда уже пошли навстречу, а собеседник пробует выпросить ещё. It входит в выражение. Если сказать don’t push me, речь пойдёт о давлении на самого говорящего.",
+      "reg": "разговорное, твёрдое предупреждение",
+      "ru": "Не проси большего.",
+      "sources": [
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "Printed p. 11 (PDF p. 14). Skyler settles on four family dinners per week and cuts Walt off before he can counter again.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Sam Catlin and Peter Gould, Breaking Bad #312 “Half Measures” — as-broadcast teleplay",
+          "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-312-half-measures-2010.pdf?v=1745342669"
+        },
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "Skyler’s line immediately after she offers four nights, before Walt asks for his own house key.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Forever Dreaming — Breaking Bad 3x12, “Half Measures”, speaker-labelled transcript",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10076"
+        },
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "End of the bargaining over family dinners, between the offer of four nights and Walt’s request for a key.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Subtitle Cat — Breaking Bad 3x12, English subtitles",
+          "url": "https://www.subtitlecat.com/subs/45/Breaking%20Bad%20-%203x12.en.html"
+        },
+        {
+          "locator": "Idiom entry lists push it as an alternative when someone tries to get more after an advantage or success.",
+          "title": "Cambridge Dictionary — push your luck",
+          "url": "https://dictionary.cambridge.org/dictionary/english/push-luck"
+        }
+      ],
+      "term": "Don't push it.",
+      "who": "Скайлер Уайт"
+    }
+  ],
+  "clips": {
+    "dont-push-it-t": {
+      "duration": 0.888,
+      "key": "dont-push-it-t",
+      "location": [
+        4503456,
+        5328,
+        0.048
+      ],
+      "packed_sha256": "08c7b64d04a4bafeb27f7b0e6ec50e3470760ffe29ed7de78885719da001aaee",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "019d0d0dafee5b8542ee7159f469b25f4f97e0c3c74ed47d6473480d9302a330",
+      "text": "Don't push it.",
+      "text_sha256": "260b8709c29aa2b10e1729590de50c267ae7f4be4824fe93cef8734494add9e1",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "dont-push-it-x": {
+      "duration": 4.272,
+      "key": "dont-push-it-x",
+      "location": [
+        4508784,
+        25632,
+        0.048
+      ],
+      "packed_sha256": "77bce09923b4796d08921037d38d9018685125d4b77e4fd11f929f41a93334e0",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9c03452cb902355010b1e853e1f87c2271fbc0a522dc6e4b77f998aaf7a8d011",
+      "text": "You can borrow my car for the weekend. A whole month? Don't push it.",
+      "text_sha256": "9ed16e7d4bb62452ebd6cf87a9138dc773733c5cf2621e041332fc914fd410ca",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "im-just-not-buying-it-t": {
+      "duration": 1.224,
+      "key": "im-just-not-buying-it-t",
+      "location": [
+        4474944,
+        7344,
+        0.048
+      ],
+      "packed_sha256": "c1256ac3e2cc7014042ae05d10edb6546e0e8c5553fcb5044a1be7388ae5cd90",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "70a30c9e03214457b0102eb968a25d9663e9ba26323e301ecacd8b1cf4cf59a0",
+      "text": "I'm just not buying it.",
+      "text_sha256": "ae3bec29f5e941d53b096f1b5fd0bd686917f1743a57d63a552dd3d2f6130867",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "im-just-not-buying-it-x": {
+      "duration": 3.528,
+      "key": "im-just-not-buying-it-x",
+      "location": [
+        4482288,
+        21168,
+        0.048
+      ],
+      "packed_sha256": "cf976eb3abdb5d7e656308f731c0bc108a0f3f08b8962c81bdf12652fd0cbacb",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "d69bfc607538f12ad5e092f28ed51fb3b7a362bcad0294b12464b345a03d0dcd",
+      "text": "He says he forgot all three meetings, but I'm just not buying it.",
+      "text_sha256": "ab6086ae016ae172f4eac0bb7e2a69ce26ffbb718a531da0801d026e189573b9",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-05",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}
