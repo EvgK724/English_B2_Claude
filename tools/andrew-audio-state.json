@@ -4458,6 +4458,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "thats-the-spirit-t": {
+      "duration": 1.176,
+      "edge_tts": "7.3.1",
+      "key": "thats-the-spirit-t",
+      "ledger": "data/daily/2026-12-06-bbapp.json",
+      "location": [
+        4534416,
+        7056,
+        0.048
+      ],
+      "packed_sha256": "1ed902892230d4e03f842f2ab542656c8f58441e2c535d87388c5843eace2fa3",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "a53a79b70a5197d87933e8de471f19f0a95bc273eb89d558d9c9834992e60f5f",
+      "signature": "ccb292de0e55962d6c400c2fc8b2a58d03e79c6f5ca04cb078e4d6e1b15ff7e0",
+      "source": "Microsoft-Edge-TTS",
+      "text": "That's the spirit.",
+      "text_sha256": "2cea0e0e8f1dbb73c09f78ff96ae2f89d37b92b2b99b845924d7a60ddbab06f8",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "thats-the-spirit-x": {
+      "duration": 2.568,
+      "edge_tts": "7.3.1",
+      "key": "thats-the-spirit-x",
+      "ledger": "data/daily/2026-12-06-bbapp.json",
+      "location": [
+        4541472,
+        15408,
+        0.048
+      ],
+      "packed_sha256": "c2587b90a0cdab5956eae27e7f4ef44e6096763f769fb3e009938d4d26b5f308",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4411dfeafb6e55f3389444fa4275f740bf05b67f19c53ec5277b98a498d2e644",
+      "signature": "b90c32de2ebd854cb005e6ddd458b8c029831f6729c4a3651a9edc7b443892d4",
+      "source": "Microsoft-Edge-TTS",
+      "text": "You'll try again tomorrow? That's the spirit!",
+      "text_sha256": "23e62ff43ee08f24d6190e00e6df7e33b63dbb4714c9ca4498297c13d687a8fe",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "the-one-who-knocks-t": {
       "baseline_parameters_verified": false,
       "location": [
@@ -4785,6 +4827,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "Now that we live on the same street, we should hang out more often.",
       "text_sha256": "6c0fb0e7af3f9b58a7658c11bb8c8b59d8ef3e1bb547e50cdbf1dd4e496db265",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "well-just-pick-up-where-we-left-off-t": {
+      "duration": 1.872,
+      "edge_tts": "7.3.1",
+      "key": "well-just-pick-up-where-we-left-off-t",
+      "ledger": "data/daily/2026-12-06-bbapp.json",
+      "location": [
+        4556880,
+        11232,
+        0.048
+      ],
+      "packed_sha256": "14e0e294723a1c4d7fa393bb6aacc2adfd8beb43c07461e6ea167a6bd983a2a1",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "ed8c28220e713998140e116fed31ed63677b17f5ed1b41251a4c773bb1647a03",
+      "signature": "e43be173dbbaeb1b4b3c0a85358f5ae4da10db189884be5af9a64c71e707bd00",
+      "source": "Microsoft-Edge-TTS",
+      "text": "We'll just pick up where we left off.",
+      "text_sha256": "ad0fed3ad4e6862503bb48b3c4ee2a714630475e09d5ffe1f8eb7ac1bf745d22",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "well-just-pick-up-where-we-left-off-x": {
+      "duration": 3.48,
+      "edge_tts": "7.3.1",
+      "key": "well-just-pick-up-where-we-left-off-x",
+      "ledger": "data/daily/2026-12-06-bbapp.json",
+      "location": [
+        4568112,
+        20880,
+        0.048
+      ],
+      "packed_sha256": "29e020c86b60c6c97632f5f77b59a36577eb69ce78159eb7fd51c82eeaa9075d",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "58366cff8b29091da4cc7f2d775dac93e9ee4175553281d4c806842d6361d0f2",
+      "signature": "4c59b279ee791d3a50743b49c9391e9780655914c181e2966851b19950860e7a",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Save your game. We can pick up where we left off after dinner.",
+      "text_sha256": "69198d2d3f870f3db4f5b04f01ecb28d08c0e4eef3008cc9ad365ecb9ab3aadd",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
