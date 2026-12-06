@@ -1,0 +1,49 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-06",
+        "au": 1,
+        "ex": "We finally got round to hanging the mirror we bought last winter.",
+        "exru": "Мы наконец повесили зеркало, которое купили прошлой зимой.",
+        "id": "get-round-to",
+        "ipa": "/ɡet ˈraʊnd tə/ · got round to · got round to",
+        "note": "В британской речи так говорят о деле, до которого долго не доходили руки. После to ставят существительное, местоимение (get round to it) или глагол на -ing (get round to reading). Форма get round to read ошибочна. Put off означает отложить дело на потом.",
+        "pos": "phrasal verb · переходный · неразделяемый · дополнение после to",
+        "ru": "наконец найти время на то, что давно собирался сделать",
+        "sources": [
+          {
+            "evidence": "The British headword covers finding time for a task. The entry shows a pronoun or an -ing complement after to.",
+            "title": "get round to phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/get-round-to",
+            "verified_on": "2026-12-06"
+          },
+          {
+            "evidence": "Marks the meaning B2, lists the UK variant get round to and gives got as the British past tense and past participle.",
+            "title": "GET AROUND TO SOMETHING - Cambridge English Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/get-around-to",
+            "verified_on": "2026-12-06"
+          },
+          {
+            "evidence": "Illustrates get round to followed by an -ing form and explains why the three words stay together.",
+            "title": "Something to look forward to: three-word phrasal verbs",
+            "url": "https://dictionaryblog.cambridge.org/2015/01/14/something-to-look-forward-to-three-word-phrasal-verbs/",
+            "verified_on": "2026-12-06"
+          },
+          {
+            "evidence": "Gives the delay sense used for the comparison.",
+            "title": "PUT SOMETHING OFF | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/put-off",
+            "verified_on": "2026-12-06"
+          }
+        ],
+        "term": "get round to"
+      }
+    ],
+    "date": "2026-12-06"
+  },
+  "batch_sha256": "acb8e2e9de897c03bdf67677fce4f0dbd9e64691699686b3a519919c84bdac82",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-06T06:58:36.241017Z"
+}
