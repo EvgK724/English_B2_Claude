@@ -1,0 +1,89 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-06",
+        "au": 1,
+        "ex": "You'll try again tomorrow? That's the spirit!",
+        "exru": "Завтра попробуешь ещё раз? Вот это настрой!",
+        "id": "thats-the-spirit",
+        "note": "Хэнк принимает слова Уолта за шутку и радуется, что тот не пал духом. Так же можно поддержать человека, который решил попробовать ещё раз. Spirit здесь означает «настрой». В этом выражении нужен артикль the: That's the spirit!",
+        "reg": "разговорное, с одобрением",
+        "ru": "Вот это настрой!",
+        "sources": [
+          {
+            "episode": "S03E01 No Más",
+            "locator": "Act One, scene 13, printed p. 15. Hank lifts the heavy duffel and laughs at what he takes to be Walt’s joke.",
+            "short_excerpt": true,
+            "speaker": "Hank Schrader",
+            "title": "Vince Gilligan, Breaking Bad #301 “No Mas” — production draft, 3 August 2009",
+            "url": "https://www.scribd.com/document/237246676/Breaking-Bad-Script-3x01-No-mas"
+          },
+          {
+            "episode": "S03E01 No Más",
+            "locator": "English subtitle 112, 00:13:15.003–00:13:17.005, Hank’s answer about the contents of Walt’s bag.",
+            "short_excerpt": true,
+            "speaker": "Hank Schrader",
+            "title": "Breaking Bad Wiki — No Más subtitles",
+            "url": "https://breakingbad.fandom.com/wiki/No_M%C3%A1s_subtitles"
+          },
+          {
+            "episode": "S03E01 No Más",
+            "locator": "Hank’s reply, 00:08.925–00:10.969 in the clip.",
+            "short_excerpt": true,
+            "speaker": "Hank Schrader",
+            "title": "Clip.Cafe — Breaking Bad, “Half a million in cash”",
+            "url": "https://clip.cafe/breaking-bad-2008/half-a-million-in-cash/"
+          },
+          {
+            "locator": "Phrase entry under spirit, for approving or encouraging a positive attitude.",
+            "title": "Cambridge Dictionary — that's the spirit",
+            "url": "https://dictionary.cambridge.org/dictionary/english/that-s-the-spirit"
+          }
+        ],
+        "term": "That's the spirit.",
+        "who": "Хэнк Шрейдер"
+      },
+      {
+        "added": "2026-12-06",
+        "au": 1,
+        "ex": "Save your game. We can pick up where we left off after dinner.",
+        "exru": "Сохрани игру. После ужина сможем продолжить с того места, где остановились.",
+        "id": "well-just-pick-up-where-we-left-off",
+        "note": "Физиотерапевт предлагает Хэнку передохнуть. Pick up здесь значит «продолжить после перерыва», а where we left off указывает, с какого места. Left — прошедшая форма leave. После where порядок слов прямой: we left off.",
+        "reg": "нейтральное, ободряющее",
+        "ru": "Просто продолжим с того места, где остановились.",
+        "sources": [
+          {
+            "episode": "S03E11 Abiquiú",
+            "locator": "Act One, printed p. 6. In the hospital therapy room, the therapist reassures Hank after Hank asks to stop.",
+            "short_excerpt": true,
+            "speaker": "Physical Therapist",
+            "title": "Breaking Bad #311 “Abiquiu” — as-broadcast teleplay",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-311-abiquiu-2010.pdf?v=1745342670"
+          },
+          {
+            "episode": "S03E11 Abiquiú",
+            "locator": "English subtitle 58, 00:04:28.000–00:04:30.798, first line, just before Walter Jr. encourages Hank.",
+            "short_excerpt": true,
+            "speaker": "Physical Therapist",
+            "title": "Breaking Bad Wiki — Abiquiú subtitles",
+            "url": "https://breakingbad.fandom.com/wiki/Abiqui%C3%BA_subtitles"
+          },
+          {
+            "locator": "Phrasal verb, sense of starting again after an interruption, with the pattern pick up where someone left off.",
+            "title": "Cambridge Dictionary — pick up",
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/pick-up"
+          }
+        ],
+        "term": "We'll just pick up where we left off.",
+        "who": "Физиотерапевт Хэнка"
+      }
+    ],
+    "date": "2026-12-06"
+  },
+  "batch_sha256": "0a187d134035719e83939dad42a37114122dc7203cd2b8426549149dadf58466",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-06T03:50:42.257143Z"
+}
