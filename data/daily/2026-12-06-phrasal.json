@@ -1,0 +1,86 @@
+{
+  "batch_sha256": "acb8e2e9de897c03bdf67677fce4f0dbd9e64691699686b3a519919c84bdac82",
+  "cards": [
+    {
+      "added": "2026-12-06",
+      "au": 1,
+      "ex": "We finally got round to hanging the mirror we bought last winter.",
+      "exru": "Мы наконец повесили зеркало, которое купили прошлой зимой.",
+      "id": "get-round-to",
+      "ipa": "/ɡet ˈraʊnd tə/ · got round to · got round to",
+      "note": "В британской речи так говорят о деле, до которого долго не доходили руки. После to ставят существительное, местоимение (get round to it) или глагол на -ing (get round to reading). Форма get round to read ошибочна. Put off означает отложить дело на потом.",
+      "pos": "phrasal verb · переходный · неразделяемый · дополнение после to",
+      "ru": "наконец найти время на то, что давно собирался сделать",
+      "sources": [
+        {
+          "evidence": "The British headword covers finding time for a task. The entry shows a pronoun or an -ing complement after to.",
+          "title": "get round to phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/get-round-to",
+          "verified_on": "2026-12-06"
+        },
+        {
+          "evidence": "Marks the meaning B2, lists the UK variant get round to and gives got as the British past tense and past participle.",
+          "title": "GET AROUND TO SOMETHING - Cambridge English Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/get-around-to",
+          "verified_on": "2026-12-06"
+        },
+        {
+          "evidence": "Illustrates get round to followed by an -ing form and explains why the three words stay together.",
+          "title": "Something to look forward to: three-word phrasal verbs",
+          "url": "https://dictionaryblog.cambridge.org/2015/01/14/something-to-look-forward-to-three-word-phrasal-verbs/",
+          "verified_on": "2026-12-06"
+        },
+        {
+          "evidence": "Gives the delay sense used for the comparison.",
+          "title": "PUT SOMETHING OFF | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/put-off",
+          "verified_on": "2026-12-06"
+        }
+      ],
+      "term": "get round to"
+    }
+  ],
+  "clips": {
+    "get-round-to-t": {
+      "duration": 1.08,
+      "key": "get-round-to-t",
+      "location": [
+        4062528,
+        6480,
+        0.048
+      ],
+      "packed_sha256": "004ed5706dd27d98b5b7fccce618b698ac6aa51cfbd3353250858c179f4662c8",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "a33f4bedc4dbf6e5e73dccbbea2d7a330b023a8b889967faa7f410403449a73b",
+      "text": "get round to",
+      "text_sha256": "d2763cf2bbe8b5a1446ad312accfa4b60f969d7ea335faac040d878c73eecb83",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "get-round-to-x": {
+      "duration": 3.408,
+      "key": "get-round-to-x",
+      "location": [
+        4069008,
+        20448,
+        0.048
+      ],
+      "packed_sha256": "8cc71cf42829a32493c7847d904447d8e3dc6a80ef2011a1ed80dcc8a7a33f5f",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "e28f1d40678acb8f828d5f20782b4d58c30b8c7e96ef4c35354ac3a36a2bcf13",
+      "text": "We finally got round to hanging the mirror we bought last winter.",
+      "text_sha256": "feeadb93c0773b999a31062d96c660527b7185cf63a7f34d694558b1c9fd8d0e",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-06",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}

@@ -44587,6 +44587,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "get-round-to-t": {
+          "duration": 1.08,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "d2763cf2bbe8b5a1446ad312accfa4b60f969d7ea335faac040d878c73eecb83",
+          "packed_sha256": "004ed5706dd27d98b5b7fccce618b698ac6aa51cfbd3353250858c179f4662c8",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "a33f4bedc4dbf6e5e73dccbbea2d7a330b023a8b889967faa7f410403449a73b",
+          "signature": "e3cd258174d6fa139de3c0874fd568b1ee2fb130c537135b6513721597e0f9aa",
+          "source": "Microsoft-Edge-TTS",
+          "text": "get round to",
+          "text_sha256": "d2763cf2bbe8b5a1446ad312accfa4b60f969d7ea335faac040d878c73eecb83",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "get-round-to-x": {
+          "duration": 3.408,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "feeadb93c0773b999a31062d96c660527b7185cf63a7f34d694558b1c9fd8d0e",
+          "packed_sha256": "8cc71cf42829a32493c7847d904447d8e3dc6a80ef2011a1ed80dcc8a7a33f5f",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "e28f1d40678acb8f828d5f20782b4d58c30b8c7e96ef4c35354ac3a36a2bcf13",
+          "signature": "7e1c812b9f133d2773977d9cb18a70002bc1fe5c48a20126b4d7e97ba188dfd5",
+          "source": "Microsoft-Edge-TTS",
+          "text": "We finally got round to hanging the mirror we bought last winter.",
+          "text_sha256": "feeadb93c0773b999a31062d96c660527b7185cf63a7f34d694558b1c9fd8d0e",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "give-up-t": {
           "baseline_parameters_verified": false,
           "normalized_text_sha256": "bcfea9f848bc62a0d99600b0b3da3d05016ec0be55ff64c294eb19371fda6521",
