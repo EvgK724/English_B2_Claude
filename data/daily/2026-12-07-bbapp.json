@@ -1,0 +1,160 @@
+{
+  "batch_sha256": "5c98d324dbcf37a3e4dfb9d9eabd39b9387ea7c22170ad4c9b105556f5eda20e",
+  "cards": [
+    {
+      "added": "2026-12-07",
+      "au": 1,
+      "ex": "We can't thank you enough for watching the kids while we moved.",
+      "exru": "Даже не знаем, как тебя отблагодарить за то, что ты посидела с детьми, пока мы переезжали.",
+      "id": "we-cant-thank-you-enough",
+      "note": "Уолт благодарит водителя, который вытащил их фургон из канавы. Can't thank you enough говорят, когда простого «спасибо» мало. После thank сразу назовите человека. Чтобы уточнить, за что вы благодарны, добавьте for и существительное или глагол на -ing.",
+      "reg": "тёплая, вежливая благодарность",
+      "ru": "Даже не знаем, как вас отблагодарить.",
+      "sources": [
+        {
+          "episode": "S01E02 Cat's in the Bag...",
+          "locator": "Scene 7, pastureland, first exchange with the backhoe operator after he pulls the RV free.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Vince Gilligan, Breaking Bad “Cat’s in the Bag...” — final production draft, 9 October 2007",
+          "url": "https://www.scribd.com/document/997578373/Breaking-Bad-1x02-Cats-in-the-Bag"
+        },
+        {
+          "episode": "S01E02 Cat's in the Bag...",
+          "locator": "English cue 3, 00:01:56.408–00:01:59.077, first line before Jesse chimes in.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "8FLiX — Breaking Bad 1.02 “Cat’s in the Bag...” episode transcript with time codes",
+          "url": "https://www.scribd.com/document/534302191/Breaking-Bad-episode-script-transcript-season-1-02-The-Cats-in-the-Bag"
+        },
+        {
+          "episode": "S01E02 Cat's in the Bag...",
+          "locator": "Opening desert flashback, Walter’s second turn after the driver helps with the RV.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Forever Dreaming — Breaking Bad 1x02, Cat’s in the Bag",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10046"
+        },
+        {
+          "locator": "First transitive sense and the usage box on thanking someone, including the pattern with enough and for.",
+          "title": "Larousse English–French Dictionary — thank",
+          "url": "https://www.larousse.fr/dictionnaires/anglais-francais/thank/617895"
+        }
+      ],
+      "term": "We can't thank you enough.",
+      "who": "Уолтер Уайт"
+    },
+    {
+      "added": "2026-12-07",
+      "au": 1,
+      "ex": "Take as much time as you want to look through the photos.",
+      "exru": "Посмотри фотографии без спешки, времени у тебя сколько угодно.",
+      "id": "take-as-much-time-as-you-want",
+      "note": "Скайлер обещает через день-два вернуться в офис. Тед даёт ей понять, что она может сама выбрать, когда вернуться. В обороте as much time as you want нужны оба as. Для продолжительности берите much time, а many times означает «много раз».",
+      "reg": "нейтральное, без нажима",
+      "ru": "Не торопись, у тебя столько времени, сколько захочешь.",
+      "sources": [
+        {
+          "episode": "S03E09 Kafkaesque",
+          "locator": "Printed p. 40, PDF p. 43. Ted’s last line before leaving Skyler’s house, after she mentions returning to the office.",
+          "short_excerpt": true,
+          "speaker": "Ted Beneke",
+          "title": "Peter Gould and George Mastras, Breaking Bad #309 “Kafkaesque” — as-broadcast teleplay",
+          "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-309-kafkaesque-2010.pdf?v=1745342670"
+        },
+        {
+          "episode": "S03E09 Kafkaesque",
+          "locator": "Cue 614, 00:34:59.226–00:35:01.493, Ted’s reply to Skyler before the scene changes.",
+          "short_excerpt": true,
+          "speaker": "Ted Beneke",
+          "title": "Subtitle Cat — Breaking Bad 3x09 “Kafkaesque”, English subtitles",
+          "url": "https://www.subtitlecat.com/subs/188/Breaking%20Bad%20-%203x09%20-%20Kafkaesque.en.html"
+        },
+        {
+          "locator": "Quantity sense and the as much something as pattern, illustrated with time.",
+          "title": "Cambridge Dictionary — much",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/much?topic=general-words-for-size-and-amount"
+        }
+      ],
+      "term": "Take as much time as you want.",
+      "who": "Тед Бенеке"
+    }
+  ],
+  "clips": {
+    "take-as-much-time-as-you-want-t": {
+      "duration": 1.632,
+      "key": "take-as-much-time-as-you-want-t",
+      "location": [
+        4615200,
+        9792,
+        0.048
+      ],
+      "packed_sha256": "1965f5d14d1ae46f9f4b72c28e1a4190b5bc41d64bac0384220956e592c5c255",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "b2e0899672814faa5a2b27440341ae0ec7a6c0a2d9c2096d0e4481e66b2c8ca5",
+      "text": "Take as much time as you want.",
+      "text_sha256": "93dc110054739275612c422e5acec053b220b259a9bd0f860b92207561837473",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "take-as-much-time-as-you-want-x": {
+      "duration": 2.544,
+      "key": "take-as-much-time-as-you-want-x",
+      "location": [
+        4624992,
+        15264,
+        0.048
+      ],
+      "packed_sha256": "b136af55109f3b7e0c7960c4da68a3074f041ed1e166d7e6836bd5befe0e0f70",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "ece0e3380252645228156577b865706bc5ba891ac7760f84046c3f3bec92f5fc",
+      "text": "Take as much time as you want to look through the photos.",
+      "text_sha256": "60e31ab66dc60a6ec6421b893b17c982cc544856fa1bff78793a1ca879dbde07",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "we-cant-thank-you-enough-t": {
+      "duration": 1.416,
+      "key": "we-cant-thank-you-enough-t",
+      "location": [
+        4588992,
+        8496,
+        0.048
+      ],
+      "packed_sha256": "7879f5df1128b594092d0ecffa840bb11f239b710d297dc1a3d67ba41c579939",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "d61d562dda17344d5c853001e8fd7ea54a6b9b65ba575eead8f7032e6bdfb2f8",
+      "text": "We can't thank you enough.",
+      "text_sha256": "17970535d2f59339f61fa33894d66574887c1ba0915bd94eec3aae10740c44b2",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "we-cant-thank-you-enough-x": {
+      "duration": 2.952,
+      "key": "we-cant-thank-you-enough-x",
+      "location": [
+        4597488,
+        17712,
+        0.048
+      ],
+      "packed_sha256": "174dd461439d9c5708d419297e23c25136a4ce8a62325be196c1f99938fca0de",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "f5757771bcd0ae337176b54773da488e3ac0ddc917391feab35ec798c20eeef8",
+      "text": "We can't thank you enough for watching the kids while we moved.",
+      "text_sha256": "dcf4b8042d05a3285f466b1de6e1788ca5a02e5696ede96d224b44a4f92e4b5f",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-07",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}

@@ -4272,6 +4272,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "take-as-much-time-as-you-want-t": {
+      "duration": 1.632,
+      "edge_tts": "7.3.1",
+      "key": "take-as-much-time-as-you-want-t",
+      "ledger": "data/daily/2026-12-07-bbapp.json",
+      "location": [
+        4615200,
+        9792,
+        0.048
+      ],
+      "packed_sha256": "1965f5d14d1ae46f9f4b72c28e1a4190b5bc41d64bac0384220956e592c5c255",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "b2e0899672814faa5a2b27440341ae0ec7a6c0a2d9c2096d0e4481e66b2c8ca5",
+      "signature": "edae9b5ca297331a15af6085b88d54aadd60731f09869dfaa7321ff6956d161b",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Take as much time as you want.",
+      "text_sha256": "93dc110054739275612c422e5acec053b220b259a9bd0f860b92207561837473",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "take-as-much-time-as-you-want-x": {
+      "duration": 2.544,
+      "edge_tts": "7.3.1",
+      "key": "take-as-much-time-as-you-want-x",
+      "ledger": "data/daily/2026-12-07-bbapp.json",
+      "location": [
+        4624992,
+        15264,
+        0.048
+      ],
+      "packed_sha256": "b136af55109f3b7e0c7960c4da68a3074f041ed1e166d7e6836bd5befe0e0f70",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "ece0e3380252645228156577b865706bc5ba891ac7760f84046c3f3bec92f5fc",
+      "signature": "377c0f5f122d94c05bf01889dfb46f52c49133c455e774d0f7d192dab109d941",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Take as much time as you want to look through the photos.",
+      "text_sha256": "60e31ab66dc60a6ec6421b893b17c982cc544856fa1bff78793a1ca879dbde07",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "take-care-of-it-t": {
       "baseline_parameters_verified": false,
       "location": [
@@ -4785,6 +4827,48 @@
       "source": "reviewed-existing-Andrew-baseline",
       "text": "I heard my neighbour slam the door at two in the morning.",
       "text_sha256": "15a139a5a1196ac3e2a0f95c7cfff747b338bd6b2eb3d6de433e06bd5e72eee3",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "we-cant-thank-you-enough-t": {
+      "duration": 1.416,
+      "edge_tts": "7.3.1",
+      "key": "we-cant-thank-you-enough-t",
+      "ledger": "data/daily/2026-12-07-bbapp.json",
+      "location": [
+        4588992,
+        8496,
+        0.048
+      ],
+      "packed_sha256": "7879f5df1128b594092d0ecffa840bb11f239b710d297dc1a3d67ba41c579939",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "d61d562dda17344d5c853001e8fd7ea54a6b9b65ba575eead8f7032e6bdfb2f8",
+      "signature": "c1ad0d52195b9cfd0a67fdc3bce29accbb11e57fd725b9339ac2912f696abb08",
+      "source": "Microsoft-Edge-TTS",
+      "text": "We can't thank you enough.",
+      "text_sha256": "17970535d2f59339f61fa33894d66574887c1ba0915bd94eec3aae10740c44b2",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "we-cant-thank-you-enough-x": {
+      "duration": 2.952,
+      "edge_tts": "7.3.1",
+      "key": "we-cant-thank-you-enough-x",
+      "ledger": "data/daily/2026-12-07-bbapp.json",
+      "location": [
+        4597488,
+        17712,
+        0.048
+      ],
+      "packed_sha256": "174dd461439d9c5708d419297e23c25136a4ce8a62325be196c1f99938fca0de",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "f5757771bcd0ae337176b54773da488e3ac0ddc917391feab35ec798c20eeef8",
+      "signature": "45ccf0b67494139caa1131e97a18184e144aa8967e7c46866aca69dcf122abf3",
+      "source": "Microsoft-Edge-TTS",
+      "text": "We can't thank you enough for watching the kids while we moved.",
+      "text_sha256": "dcf4b8042d05a3285f466b1de6e1788ca5a02e5696ede96d224b44a4f92e4b5f",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
