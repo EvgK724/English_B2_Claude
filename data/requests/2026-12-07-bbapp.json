@@ -1,0 +1,89 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-07",
+        "au": 1,
+        "ex": "We can't thank you enough for watching the kids while we moved.",
+        "exru": "Даже не знаем, как тебя отблагодарить за то, что ты посидела с детьми, пока мы переезжали.",
+        "id": "we-cant-thank-you-enough",
+        "note": "Уолт благодарит водителя, который вытащил их фургон из канавы. Can't thank you enough говорят, когда простого «спасибо» мало. После thank сразу назовите человека. Чтобы уточнить, за что вы благодарны, добавьте for и существительное или глагол на -ing.",
+        "reg": "тёплая, вежливая благодарность",
+        "ru": "Даже не знаем, как вас отблагодарить.",
+        "sources": [
+          {
+            "episode": "S01E02 Cat's in the Bag...",
+            "locator": "Scene 7, pastureland, first exchange with the backhoe operator after he pulls the RV free.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Vince Gilligan, Breaking Bad “Cat’s in the Bag...” — final production draft, 9 October 2007",
+            "url": "https://www.scribd.com/document/997578373/Breaking-Bad-1x02-Cats-in-the-Bag"
+          },
+          {
+            "episode": "S01E02 Cat's in the Bag...",
+            "locator": "English cue 3, 00:01:56.408–00:01:59.077, first line before Jesse chimes in.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "8FLiX — Breaking Bad 1.02 “Cat’s in the Bag...” episode transcript with time codes",
+            "url": "https://www.scribd.com/document/534302191/Breaking-Bad-episode-script-transcript-season-1-02-The-Cats-in-the-Bag"
+          },
+          {
+            "episode": "S01E02 Cat's in the Bag...",
+            "locator": "Opening desert flashback, Walter’s second turn after the driver helps with the RV.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Forever Dreaming — Breaking Bad 1x02, Cat’s in the Bag",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10046"
+          },
+          {
+            "locator": "First transitive sense and the usage box on thanking someone, including the pattern with enough and for.",
+            "title": "Larousse English–French Dictionary — thank",
+            "url": "https://www.larousse.fr/dictionnaires/anglais-francais/thank/617895"
+          }
+        ],
+        "term": "We can't thank you enough.",
+        "who": "Уолтер Уайт"
+      },
+      {
+        "added": "2026-12-07",
+        "au": 1,
+        "ex": "Take as much time as you want to look through the photos.",
+        "exru": "Посмотри фотографии без спешки, времени у тебя сколько угодно.",
+        "id": "take-as-much-time-as-you-want",
+        "note": "Скайлер обещает через день-два вернуться в офис. Тед даёт ей понять, что она может сама выбрать, когда вернуться. В обороте as much time as you want нужны оба as. Для продолжительности берите much time, а many times означает «много раз».",
+        "reg": "нейтральное, без нажима",
+        "ru": "Не торопись, у тебя столько времени, сколько захочешь.",
+        "sources": [
+          {
+            "episode": "S03E09 Kafkaesque",
+            "locator": "Printed p. 40, PDF p. 43. Ted’s last line before leaving Skyler’s house, after she mentions returning to the office.",
+            "short_excerpt": true,
+            "speaker": "Ted Beneke",
+            "title": "Peter Gould and George Mastras, Breaking Bad #309 “Kafkaesque” — as-broadcast teleplay",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-309-kafkaesque-2010.pdf?v=1745342670"
+          },
+          {
+            "episode": "S03E09 Kafkaesque",
+            "locator": "Cue 614, 00:34:59.226–00:35:01.493, Ted’s reply to Skyler before the scene changes.",
+            "short_excerpt": true,
+            "speaker": "Ted Beneke",
+            "title": "Subtitle Cat — Breaking Bad 3x09 “Kafkaesque”, English subtitles",
+            "url": "https://www.subtitlecat.com/subs/188/Breaking%20Bad%20-%203x09%20-%20Kafkaesque.en.html"
+          },
+          {
+            "locator": "Quantity sense and the as much something as pattern, illustrated with time.",
+            "title": "Cambridge Dictionary — much",
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/much?topic=general-words-for-size-and-amount"
+          }
+        ],
+        "term": "Take as much time as you want.",
+        "who": "Тед Бенеке"
+      }
+    ],
+    "date": "2026-12-07"
+  },
+  "batch_sha256": "5c98d324dbcf37a3e4dfb9d9eabd39b9387ea7c22170ad4c9b105556f5eda20e",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-07T03:18:24.467161Z"
+}
