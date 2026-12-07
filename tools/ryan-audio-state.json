@@ -45603,6 +45603,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "take-on-t": {
+          "duration": 0.84,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "ad5be9b13338de0494793613de512a5dfc7320f9fd31164a4897bd43f2f7af5a",
+          "packed_sha256": "87e92506e9990fa81a0020ea2b9d441980a0e937ac3fbc5b34cb3784c765e9c7",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "b25f8c4819f2c4eaab2ce3705aba468b6b656cf7e1130fc678a5eb6bba542850",
+          "signature": "e7efe912929846847bbfbb566c092ed2891e7dcfc544194ae52c3b97c81a7e89",
+          "source": "Microsoft-Edge-TTS",
+          "text": "take on",
+          "text_sha256": "ad5be9b13338de0494793613de512a5dfc7320f9fd31164a4897bd43f2f7af5a",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "take-on-x": {
+          "duration": 4.368,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "d3409f8b204c9039c83ca4c8759f891746547ebd9cf619fbeef58467d8fb0b9a",
+          "packed_sha256": "39cd9372e0cf3f910f0bd24877a41f5116f910c5ac06d7f8a0a73244cb7df714",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "e52e02244a5ce7ee224d6bf72ce29712fa95dc9ddbb32c6217dda6d8d1d7c701",
+          "signature": "e5959800b85c982566aac7ddc61ce95c453fb2c92e732bf4713228e6bae895dc",
+          "source": "Microsoft-Edge-TTS",
+          "text": "When two new nurses joined the clinic, Maya took on the job of training them.",
+          "text_sha256": "d3409f8b204c9039c83ca4c8759f891746547ebd9cf619fbeef58467d8fb0b9a",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "take-over-t": {
           "baseline_parameters_verified": false,
           "normalized_text_sha256": "a38f91217547d213b0ff8c8d337847ec59d4b4e55369302f8f4e6f331f11ad76",

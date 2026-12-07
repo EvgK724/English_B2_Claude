@@ -1,0 +1,86 @@
+{
+  "batch_sha256": "e3754b8f53dfae20329293215df6aa75ab80ef6f1aca0fc1fec3895c40424d29",
+  "cards": [
+    {
+      "added": "2026-12-07",
+      "au": 1,
+      "ex": "When two new nurses joined the clinic, Maya took on the job of training them.",
+      "exru": "Когда в клинику пришли две новые медсестры, Майя взялась их обучать.",
+      "id": "take-on",
+      "ipa": "/teɪk ˈɒn/ · took on · taken on",
+      "note": "О проекте можно сказать take on a project или take a project on. Местоимение ставят между глаголом и частицей: take it on. Порядок take on it ошибочен. Take over a project означает принять проект у того, кто им уже занимался.",
+      "pos": "phrasal verb · переходный · разделяемый",
+      "ru": "взяться за работу, взять на себя ответственность",
+      "sources": [
+        {
+          "evidence": "Marks the responsibility sense B2 and lists took and taken as the past forms.",
+          "title": "TAKE STH ON | meaning - Cambridge Learner's Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/take-sth-on",
+          "verified_on": "2026-12-07"
+        },
+        {
+          "evidence": "The job or responsibility sense allows a noun before or after on.",
+          "title": "TAKE ON definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/take-on",
+          "verified_on": "2026-12-07"
+        },
+        {
+          "evidence": "Explains why a personal pronoun goes between the verb and the particle in a separable phrasal verb.",
+          "title": "Phrasal verbs | LearnEnglish",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+          "verified_on": "2026-12-07"
+        },
+        {
+          "evidence": "The job or role sense describes succeeding a previous holder.",
+          "title": "TAKE OVER definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/take-over",
+          "verified_on": "2026-12-07"
+        }
+      ],
+      "term": "take on"
+    }
+  ],
+  "clips": {
+    "take-on-t": {
+      "duration": 0.84,
+      "key": "take-on-t",
+      "location": [
+        4089456,
+        5040,
+        0.048
+      ],
+      "packed_sha256": "87e92506e9990fa81a0020ea2b9d441980a0e937ac3fbc5b34cb3784c765e9c7",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "b25f8c4819f2c4eaab2ce3705aba468b6b656cf7e1130fc678a5eb6bba542850",
+      "text": "take on",
+      "text_sha256": "ad5be9b13338de0494793613de512a5dfc7320f9fd31164a4897bd43f2f7af5a",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "take-on-x": {
+      "duration": 4.368,
+      "key": "take-on-x",
+      "location": [
+        4094496,
+        26208,
+        0.048
+      ],
+      "packed_sha256": "39cd9372e0cf3f910f0bd24877a41f5116f910c5ac06d7f8a0a73244cb7df714",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "e52e02244a5ce7ee224d6bf72ce29712fa95dc9ddbb32c6217dda6d8d1d7c701",
+      "text": "When two new nurses joined the clinic, Maya took on the job of training them.",
+      "text_sha256": "d3409f8b204c9039c83ca4c8759f891746547ebd9cf619fbeef58467d8fb0b9a",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-07",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
