@@ -1,0 +1,49 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-07",
+        "au": 1,
+        "ex": "When two new nurses joined the clinic, Maya took on the job of training them.",
+        "exru": "Когда в клинику пришли две новые медсестры, Майя взялась их обучать.",
+        "id": "take-on",
+        "ipa": "/teɪk ˈɒn/ · took on · taken on",
+        "note": "О проекте можно сказать take on a project или take a project on. Местоимение ставят между глаголом и частицей: take it on. Порядок take on it ошибочен. Take over a project означает принять проект у того, кто им уже занимался.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "взяться за работу, взять на себя ответственность",
+        "sources": [
+          {
+            "evidence": "Marks the responsibility sense B2 and lists took and taken as the past forms.",
+            "title": "TAKE STH ON | meaning - Cambridge Learner's Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/learner-english/take-sth-on",
+            "verified_on": "2026-12-07"
+          },
+          {
+            "evidence": "The job or responsibility sense allows a noun before or after on.",
+            "title": "TAKE ON definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/take-on",
+            "verified_on": "2026-12-07"
+          },
+          {
+            "evidence": "Explains why a personal pronoun goes between the verb and the particle in a separable phrasal verb.",
+            "title": "Phrasal verbs | LearnEnglish",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+            "verified_on": "2026-12-07"
+          },
+          {
+            "evidence": "The job or role sense describes succeeding a previous holder.",
+            "title": "TAKE OVER definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/take-over",
+            "verified_on": "2026-12-07"
+          }
+        ],
+        "term": "take on"
+      }
+    ],
+    "date": "2026-12-07"
+  },
+  "batch_sha256": "e3754b8f53dfae20329293215df6aa75ab80ef6f1aca0fc1fec3895c40424d29",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-07T06:52:17.524397Z"
+}
