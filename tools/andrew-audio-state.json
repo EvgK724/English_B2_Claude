@@ -2154,6 +2154,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "ill-walk-you-through-the-process-t": {
+      "duration": 1.728,
+      "edge_tts": "7.3.1",
+      "key": "ill-walk-you-through-the-process-t",
+      "ledger": "data/daily/2026-12-08-bbapp.json",
+      "location": [
+        4663440,
+        10368,
+        0.048
+      ],
+      "packed_sha256": "57a72e2f7a2baba6b7d9f2b889e8090ab2c6ee976c8839230fbe779170ae738c",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "00a2fc720f10c175493300d4b1cf794902982cb1cb55ee56aa989f8c7c7e6e1c",
+      "signature": "5b7f45e7bdada7f2d61f3f8c30c560e50b429a64d85ac693955645cf6818e92a",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I'll walk you through the process.",
+      "text_sha256": "04e086bb87c9d6d770580097e97946d2e6c59dee3c960bce47699b6ff2f78d59",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "ill-walk-you-through-the-process-x": {
+      "duration": 1.968,
+      "edge_tts": "7.3.1",
+      "key": "ill-walk-you-through-the-process-x",
+      "ledger": "data/daily/2026-12-08-bbapp.json",
+      "location": [
+        4673808,
+        11808,
+        0.048
+      ],
+      "packed_sha256": "409c6f47f3d7948826c234e802a268b6a09d6240a9b99c25aa9be8d85a6691f1",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "6aa4aa4b6538a9ea033a62a4d10af029563d615fb3fd5884074d83cc641d55bf",
+      "signature": "5eeac8d9dfc110ee958e6252f8b4d6a632118f130586848ce5f1c01e2b2eb6a6",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Could you walk me through setting up the printer?",
+      "text_sha256": "51b78ee41efd5ab777f3b0aa1ee68a8bb79c5be4dd5417b36d63225d8b00d8ce",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "im-all-ears-t": {
       "duration": 0.96,
       "edge_tts": "7.3.1",
@@ -3985,6 +4027,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "I thought a violin had six strings. Shows what I know about music.",
       "text_sha256": "3c567c1cff870d797f33b21085a3f7cea720ac610f20b57ea1c29e168ac991f4",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "small-world-t": {
+      "duration": 1.008,
+      "edge_tts": "7.3.1",
+      "key": "small-world-t",
+      "ledger": "data/daily/2026-12-08-bbapp.json",
+      "location": [
+        4640256,
+        6048,
+        0.048
+      ],
+      "packed_sha256": "634422c313919c2844c009b2b7acb3de916745a8800b1fce81a18f90904e4ad4",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "15af69597e6a6ef074e0016c7c7fd660cbed0e6cedb67447adfb614d3c062274",
+      "signature": "dd985a758ab57fb31988f75216e478707c5ae514e55dc59f9657665f94add550",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Small world.",
+      "text_sha256": "2b9caa839c90534e0364015c0ff855955f79e6691d11fb4a10e55fb2679003e7",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "small-world-x": {
+      "duration": 2.856,
+      "edge_tts": "7.3.1",
+      "key": "small-world-x",
+      "ledger": "data/daily/2026-12-08-bbapp.json",
+      "location": [
+        4646304,
+        17136,
+        0.048
+      ],
+      "packed_sha256": "9e6c2f0d7e3464f90626c6ac4192e49b5c0465af4d1c91bf4d98d08ad9cccff1",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "ea29143f36e8760e15a4a163aa8ddc4574da918021e0355a901172b21fc8cdd3",
+      "signature": "39b454ca6a8dd6eb80528b14297eafdc7aecaacd0e7ccb780fd43d4a4a5347c0",
+      "source": "Microsoft-Edge-TTS",
+      "text": "You used to work with my sister? Small world!",
+      "text_sha256": "50c0a58a215c673c3704723507c71304600621158bceeb662d354a8dd0277175",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
