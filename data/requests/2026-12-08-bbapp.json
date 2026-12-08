@@ -1,0 +1,81 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-08",
+        "au": 1,
+        "ex": "You used to work with my sister? Small world!",
+        "exru": "Ты раньше работал с моей сестрой? Мир тесен!",
+        "id": "small-world",
+        "note": "Уолт узнаёт, что много лет назад Доминго мог продать ему детскую кроватку. Так говорят, когда случайно находят общего знакомого или узнают, что их пути уже пересекались. В полной фразе It's a small world нужен артикль a. В короткой реплике остаётся просто Small world.",
+        "reg": "разговорное, с удивлением",
+        "ru": "Мир тесен!",
+        "sources": [
+          {
+            "episode": "S01E03 ...And the Bag's in the River",
+            "locator": "Scene 29, printed p. 32. Walt responds to Domingo’s suggestion that he might have sold him the crib.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Vince Gilligan, Breaking Bad “...And the Bag’s in the River” — final production draft, 9 October 2007",
+            "url": "https://www.scribd.com/document/804401936/BB-103-And-the-Bag-s-in-the-River"
+          },
+          {
+            "episode": "S01E03 ...And the Bag's in the River",
+            "locator": "Basement conversation about the furniture store. Immediately after Domingo mentions the crib’s extended warranty and before Walt reflects on the paths they took.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Subtitle Cat — Breaking Bad S01E03, English Blu-ray subtitles",
+            "url": "https://www.subtitlecat.com/subs/1027/Breaking.Bad.S01E03.1080p.BluRay.x265-RARBG.html"
+          },
+          {
+            "locator": "Idiom for expressing surprise at a shared connection.",
+            "title": "Cambridge Dictionary — it’s a small world",
+            "url": "https://dictionary.cambridge.org/dictionary/english/it-s-a-small-world"
+          }
+        ],
+        "term": "Small world.",
+        "who": "Уолтер Уайт"
+      },
+      {
+        "added": "2026-12-08",
+        "au": 1,
+        "ex": "Could you walk me through setting up the printer?",
+        "exru": "Можешь показать мне по шагам, как настроить принтер?",
+        "id": "ill-walk-you-through-the-process",
+        "note": "Сол предлагает Скайлер объяснить, как всё будет устроено. В обороте walk someone through something сразу после walk называют человека, а после through — то, что ему объясняют. Если тема уже известна, можно сказать walk me through it. Предлог to перед me здесь лишний.",
+        "reg": "нейтральное, уместно и на работе",
+        "ru": "Я объясню вам всё по шагам.",
+        "sources": [
+          {
+            "episode": "S03E11 Abiquiu",
+            "locator": "Printed p. 19, PDF p. 22. In Saul’s office, he answers Skyler’s request for assurances, just before he brings out the jelly beans.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "Thomas Schnauz and John Shiban, Breaking Bad #311 “Abiquiu” — as-broadcast teleplay",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-311-abiquiu-2010.pdf?v=1745342670"
+          },
+          {
+            "episode": "S03E11 Abiquiu",
+            "locator": "Saul’s Office, Saul’s reply to Skyler immediately after “Fair enough.” and before his jelly-bean example.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "Forever Dreaming — Breaking Bad 3x11, Abiquiu",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10075"
+          },
+          {
+            "locator": "Entry for walk someone through something, explaining or showing a procedure step by step.",
+            "title": "Cambridge Dictionary — walk through something",
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/walk-through"
+          }
+        ],
+        "term": "I'll walk you through the process.",
+        "who": "Сол Гудман"
+      }
+    ],
+    "date": "2026-12-08"
+  },
+  "batch_sha256": "7e140079a1d6cb0ff367b6cea5ba561fad6995d9357387953ada6c154737e1a0",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-08T03:23:33.225589Z"
+}
