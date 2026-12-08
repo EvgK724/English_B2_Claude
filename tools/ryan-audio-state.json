@@ -43703,6 +43703,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "back-out-t": {
+          "duration": 0.936,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "cfe478b9088a97386df055eb65c996c771b03a29fbdb261ddc1f97d48d0280db",
+          "packed_sha256": "cdc6a0a90dcae4cb2e09a2898acb70fdaf995017698f82566a412b3d4f11bf39",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "9ea33d2ec2c01dc307efe53eed93096f1921592ffeb8fa6300f00281a41ac543",
+          "signature": "a63243f6112afdc560bd1de5c98b83774eb6cb8addd769400656b342c654b2d1",
+          "source": "Microsoft-Edge-TTS",
+          "text": "back out",
+          "text_sha256": "cfe478b9088a97386df055eb65c996c771b03a29fbdb261ddc1f97d48d0280db",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "back-out-x": {
+          "duration": 4.248,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "c41adaff4e50e48e2987860635bd57167fee7f1922c54297cb64654fc28ba6ce",
+          "packed_sha256": "ff490d295e2d140a563c323cbea45c77b70bf486f5b284fa057204fc53e252ef",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "07652653d7021847fe72d27d4b255fe633d8ca1b985ff0c222d5f77ac6d0410d",
+          "signature": "2901cc51bf1a0435eff3b7402497fdcfc5339455a4be5a7e8ef4bb736e193fe9",
+          "source": "Microsoft-Edge-TTS",
+          "text": "When one team backed out of the tournament, we gave their place to a local club.",
+          "text_sha256": "c41adaff4e50e48e2987860635bd57167fee7f1922c54297cb64654fc28ba6ce",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "back-up-t": {
           "duration": 0.84,
           "edge_tts": "7.3.1",

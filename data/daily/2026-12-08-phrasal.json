@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "e2892daa3321da7e06e870f377f4d57a11aa0185858ead3ddc4aee94d196408c",
+  "cards": [
+    {
+      "added": "2026-12-08",
+      "au": 1,
+      "ex": "When one team backed out of the tournament, we gave their place to a local club.",
+      "exru": "Когда одна из команд отказалась от участия в турнире, мы отдали её место местному клубу.",
+      "id": "back-out",
+      "ipa": "/bæk ˈaʊt/ · backed out · backed out",
+      "note": "Можно сказать просто They backed out. Чтобы уточнить, от чего отказались, добавьте of и существительное или форму на -ing. В сочетании back out the deal пропущено of. Если организаторы отменяют весь турнир, говорят call off the tournament.",
+      "pos": "phrasal verb · непереходный · неразделяемый",
+      "ru": "отказаться от того, на что уже согласился",
+      "sources": [
+        {
+          "evidence": "Shows the optional of phrase when a participant withdraws from an agreement.",
+          "title": "back out phrasal verb | Oxford Advanced Learner's Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/back-out",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "evidence": "Describes the intransitive use and illustrates both of plus a noun and of plus an -ing form.",
+          "title": "BACK OUT definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/back-out",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "evidence": "The event sense describes cancelling something that was planned.",
+          "title": "CALL OFF definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/call-off",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "term": "back out"
+    }
+  ],
+  "clips": {
+    "back-out-t": {
+      "duration": 0.936,
+      "key": "back-out-t",
+      "location": [
+        4120704,
+        5616,
+        0.048
+      ],
+      "packed_sha256": "cdc6a0a90dcae4cb2e09a2898acb70fdaf995017698f82566a412b3d4f11bf39",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9ea33d2ec2c01dc307efe53eed93096f1921592ffeb8fa6300f00281a41ac543",
+      "text": "back out",
+      "text_sha256": "cfe478b9088a97386df055eb65c996c771b03a29fbdb261ddc1f97d48d0280db",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "back-out-x": {
+      "duration": 4.248,
+      "key": "back-out-x",
+      "location": [
+        4126320,
+        25488,
+        0.048
+      ],
+      "packed_sha256": "ff490d295e2d140a563c323cbea45c77b70bf486f5b284fa057204fc53e252ef",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "07652653d7021847fe72d27d4b255fe633d8ca1b985ff0c222d5f77ac6d0410d",
+      "text": "When one team backed out of the tournament, we gave their place to a local club.",
+      "text_sha256": "c41adaff4e50e48e2987860635bd57167fee7f1922c54297cb64654fc28ba6ce",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-08",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
