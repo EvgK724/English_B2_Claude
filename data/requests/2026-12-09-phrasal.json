@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-09",
+        "au": 1,
+        "ex": "The storm cut off the power to our village just as we were making dinner.",
+        "exru": "Из-за бури в нашей деревне погас свет как раз тогда, когда мы готовили ужин.",
+        "id": "cut-off",
+        "ipa": "/kʌt ˈɒf/ · cut off · cut off",
+        "note": "Можно сказать cut off the water или cut the water off. С местоимением верно только cut it off. Порядок cut off it ошибочен. Cut down on water use означает «расходовать меньше воды». При этом вода по-прежнему поступает.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "прекратить подачу воды, газа или электричества",
+        "sources": [
+          {
+            "evidence": "The stop-supply sense is B2 and covers electricity. The entry gives cut for both past forms.",
+            "title": "CUT SB/STH OFF definition | Cambridge Learner’s Dictionary",
+            "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/cut-sb-sth-off",
+            "verified_on": "2026-12-09"
+          },
+          {
+            "evidence": "Sense 3 describes an interrupted supply and shows two possible positions for a noun object.",
+            "title": "CUT OFF definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/cut-off",
+            "verified_on": "2026-12-09"
+          },
+          {
+            "evidence": "Cut down on describes reducing how much of something a person uses.",
+            "title": "CUT DOWN | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/cut-down",
+            "verified_on": "2026-12-09"
+          }
+        ],
+        "term": "cut off"
+      }
+    ],
+    "date": "2026-12-09"
+  },
+  "batch_sha256": "fabc3a1a6f7e160f683756030e88e4082443ac8c97c8927fd65166be23f37701",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-09T06:47:28.090715Z"
+}
