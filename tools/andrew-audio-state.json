@@ -104,6 +104,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "all-right-rain-check-then-t": {
+      "duration": 1.848,
+      "edge_tts": "7.3.1",
+      "key": "all-right-rain-check-then-t",
+      "ledger": "data/daily/2026-12-09-bbapp.json",
+      "location": [
+        4685616,
+        11088,
+        0.048
+      ],
+      "packed_sha256": "910adbf98d46c8c01a87525fdc4922109cc23517287060ec21d446734c958d71",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "6a8d58eb0e51c7a6092d575f2bf890e2b440f114d771b1a4b895c774c187d0a1",
+      "signature": "a182c29a9e5980d42f16990fd350f260dc0db7923c423ece3def3b2e22a50a21",
+      "source": "Microsoft-Edge-TTS",
+      "text": "All right, rain check, then.",
+      "text_sha256": "9a42b41a9419d18ac50ee238068497431043ce1124d6ec725f891e4029fbc10f",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "all-right-rain-check-then-x": {
+      "duration": 3.672,
+      "edge_tts": "7.3.1",
+      "key": "all-right-rain-check-then-x",
+      "ledger": "data/daily/2026-12-09-bbapp.json",
+      "location": [
+        4696704,
+        22032,
+        0.048
+      ],
+      "packed_sha256": "39704b69b6414ff8c68e34df938315d018b45980d12e91481d4e5555abe12580",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "87d7b5253b9946bff5ca83087904cb956415792ce5219820db74f887651e246e",
+      "signature": "b747f82e8d1f5ede045c1754d36c8784608132145604a83344fbf7a6241b7186",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Can I take a rain check on lunch? My meeting is running late.",
+      "text_sha256": "6b1d87d5b4acb6a98f5f5909278896b7fb366e64e3f498f70438718335ab746c",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "any-chance-we-could-grab-a-quick-bite-t": {
       "duration": 1.848,
       "edge_tts": "7.3.1",
@@ -3849,6 +3891,48 @@
       "source": "reviewed-existing-Andrew-baseline",
       "text": "I prefer to see this delay as a chance to prepare properly.",
       "text_sha256": "4cef06349bf441630f559b21a33163c78741f1a5e21dc32446d4b77fc1fa9dd5",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "quite-a-lot-of-planning-went-into-this-t": {
+      "duration": 2.064,
+      "edge_tts": "7.3.1",
+      "key": "quite-a-lot-of-planning-went-into-this-t",
+      "ledger": "data/daily/2026-12-09-bbapp.json",
+      "location": [
+        4718736,
+        12384,
+        0.048
+      ],
+      "packed_sha256": "19fbbe51fce0f1c41f01dab49f33da35b9e6d295439dda7e3ea3ffb18de37c06",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "bf8970717ff12acf9a0982c373cc22c9977dbe6e5113955463967621edca60a8",
+      "signature": "f726e0f626968e0ce6e0108c39cf2fa7e4035e4fe4b022164cbc130e0487f264",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Quite a lot of planning went into this.",
+      "text_sha256": "2b7ce88a479cf6f97cf1072d1751ff56a690c74062a0dac93e2764c75dc3efc5",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "quite-a-lot-of-planning-went-into-this-x": {
+      "duration": 2.4,
+      "edge_tts": "7.3.1",
+      "key": "quite-a-lot-of-planning-went-into-this-x",
+      "ledger": "data/daily/2026-12-09-bbapp.json",
+      "location": [
+        4731120,
+        14400,
+        0.048
+      ],
+      "packed_sha256": "ffc1c020969bac07d10b1f27d35171ebd955c7e372d05b2a299a71af37f92b58",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "27f096220142fbb14cb8750cf34cccb72e456c2e36beb8b781a9bb7795ac2201",
+      "signature": "6dfd66f77dccd906a666de9f01dea32fc9155e50ddc62d1ef96a81dd24434b49",
+      "source": "Microsoft-Edge-TTS",
+      "text": "A lot of work went into this family cookbook.",
+      "text_sha256": "098dc52a46f54e4fab902a9314e3062e8bf3b5aedfbe05fc0d3869424c591810",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },

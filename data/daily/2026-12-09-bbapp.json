@@ -1,0 +1,152 @@
+{
+  "batch_sha256": "5f090c567b1de9c3d542a8ba9e1aaa121d6f99dc9d0bce7f01a40b109398f01a",
+  "cards": [
+    {
+      "added": "2026-12-09",
+      "au": 1,
+      "ex": "Can I take a rain check on lunch? My meeting is running late.",
+      "exru": "Давай пообедаем в другой раз? У меня совещание затягивается.",
+      "id": "all-right-rain-check-then",
+      "note": "Тед предлагает поесть вместе. Когда Скайлер говорит, что ей пора домой, он оставляет приглашение в силе. Если пригласили тебя, можно спросить Can I take a rain check? В этом вопросе перед rain check нужен артикль a.",
+      "reg": "разговорное, дружелюбное",
+      "ru": "Ладно, тогда в другой раз.",
+      "sources": [
+        {
+          "episode": "S03E05 Más",
+          "locator": "Act Three, printed p. 30. At Ted’s house, Ted replies when Skyler says she needs to go home. The script spells the opening as one word and uses a full stop.",
+          "short_excerpt": true,
+          "speaker": "Ted Beneke",
+          "title": "Moira Walley-Beckett, Breaking Bad #305 “Mas” — Sony Pictures Television, script as broadcast",
+          "url": "https://www.scribd.com/document/639151330/Breaking-Bad-8211-Season-3-Episode-5-8211-Mas"
+        },
+        {
+          "episode": "S03E05 Más",
+          "locator": "At Ted’s house, after Skyler says she needs to go home and before the cut to the White family dinner. The English caption spells the opening as two words.",
+          "short_excerpt": true,
+          "speaker": "Ted Beneke",
+          "title": "Subtitle Cat — Breaking Bad Season 3 Episode 05, Mas, English subtitles",
+          "url": "https://www.subtitlecat.com/subs/115/Breaking%20Bad%20Season%203%20Episode%2005%20-%20Mas.html"
+        },
+        {
+          "locator": "Informal idiom for leaving an invitation open until a later occasion.",
+          "title": "Cambridge Dictionary — take a rain check (on something)",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/take-a-rain-check-on"
+        }
+      ],
+      "term": "All right, rain check, then.",
+      "who": "Тед Бенеке"
+    },
+    {
+      "added": "2026-12-09",
+      "au": 1,
+      "ex": "A lot of work went into this family cookbook.",
+      "exru": "В эту семейную кулинарную книгу вложили много труда.",
+      "id": "quite-a-lot-of-planning-went-into-this",
+      "note": "Гус объясняет Уолту, как тщательно спланировали лабораторию. В обороте work went into something сначала называют то, что вложили, например труд или время, а после into — то, над чем работали. В сочетании a lot of planning слово planning употребляется без окончания -s.",
+      "reg": "нейтральное, уместно в рабочем разговоре",
+      "ru": "Всё это потребовало немалой подготовки.",
+      "sources": [
+        {
+          "episode": "S03E05 Más",
+          "locator": "Act Two, printed p. 28. In the new lab, Gus answers Walt’s question about how he put it all together, just after mentioning the help he had.",
+          "short_excerpt": true,
+          "speaker": "Gus Fring",
+          "title": "Moira Walley-Beckett, Breaking Bad #305 “Mas” — Sony Pictures Television, script as broadcast",
+          "url": "https://www.scribd.com/document/639151330/Breaking-Bad-8211-Season-3-Episode-5-8211-Mas"
+        },
+        {
+          "episode": "S03E05 Más",
+          "locator": "During the lab tour, after Gus mentions the help he had and before Walt agrees and Gus begins describing the laundry upstairs.",
+          "short_excerpt": true,
+          "speaker": "Gus Fring",
+          "title": "Subtitle Cat — Breaking Bad Season 3 Episode 05, Mas, English subtitles",
+          "url": "https://www.subtitlecat.com/subs/115/Breaking%20Bad%20Season%203%20Episode%2005%20-%20Mas.html"
+        },
+        {
+          "locator": "Meaning labelled BE USED, for the time, work or effort devoted to an activity.",
+          "title": "Cambridge Dictionary — go into something",
+          "url": "https://dictionary.cambridge.org/dictionary/english/go-into?topic=work-working-and-the-workplace"
+        }
+      ],
+      "term": "Quite a lot of planning went into this.",
+      "who": "Гус Фринг"
+    }
+  ],
+  "clips": {
+    "all-right-rain-check-then-t": {
+      "duration": 1.848,
+      "key": "all-right-rain-check-then-t",
+      "location": [
+        4685616,
+        11088,
+        0.048
+      ],
+      "packed_sha256": "910adbf98d46c8c01a87525fdc4922109cc23517287060ec21d446734c958d71",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "6a8d58eb0e51c7a6092d575f2bf890e2b440f114d771b1a4b895c774c187d0a1",
+      "text": "All right, rain check, then.",
+      "text_sha256": "9a42b41a9419d18ac50ee238068497431043ce1124d6ec725f891e4029fbc10f",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "all-right-rain-check-then-x": {
+      "duration": 3.672,
+      "key": "all-right-rain-check-then-x",
+      "location": [
+        4696704,
+        22032,
+        0.048
+      ],
+      "packed_sha256": "39704b69b6414ff8c68e34df938315d018b45980d12e91481d4e5555abe12580",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "87d7b5253b9946bff5ca83087904cb956415792ce5219820db74f887651e246e",
+      "text": "Can I take a rain check on lunch? My meeting is running late.",
+      "text_sha256": "6b1d87d5b4acb6a98f5f5909278896b7fb366e64e3f498f70438718335ab746c",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "quite-a-lot-of-planning-went-into-this-t": {
+      "duration": 2.064,
+      "key": "quite-a-lot-of-planning-went-into-this-t",
+      "location": [
+        4718736,
+        12384,
+        0.048
+      ],
+      "packed_sha256": "19fbbe51fce0f1c41f01dab49f33da35b9e6d295439dda7e3ea3ffb18de37c06",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "bf8970717ff12acf9a0982c373cc22c9977dbe6e5113955463967621edca60a8",
+      "text": "Quite a lot of planning went into this.",
+      "text_sha256": "2b7ce88a479cf6f97cf1072d1751ff56a690c74062a0dac93e2764c75dc3efc5",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "quite-a-lot-of-planning-went-into-this-x": {
+      "duration": 2.4,
+      "key": "quite-a-lot-of-planning-went-into-this-x",
+      "location": [
+        4731120,
+        14400,
+        0.048
+      ],
+      "packed_sha256": "ffc1c020969bac07d10b1f27d35171ebd955c7e372d05b2a299a71af37f92b58",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "27f096220142fbb14cb8750cf34cccb72e456c2e36beb8b781a9bb7795ac2201",
+      "text": "A lot of work went into this family cookbook.",
+      "text_sha256": "098dc52a46f54e4fab902a9314e3062e8bf3b5aedfbe05fc0d3869424c591810",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-09",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}
