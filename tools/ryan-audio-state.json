@@ -44285,6 +44285,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "cut-off-t": {
+          "duration": 0.888,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "117b48570e0122b8c42ee601f86b652c1e747d596b895d4a51c75f11ad852309",
+          "packed_sha256": "6373a2d0b321ef8d254814d404c11e8c7a48e1ce2b7351135a88494827589575",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "fe035f87ce2474f3b51dcc73bbb96a036f6d62112911221f07d650ae7e6ad0ab",
+          "signature": "46dfb0b5254121c985f1fb664eb00c847c2dd61ef0c3898f22d25b69dcfe2d7c",
+          "source": "Microsoft-Edge-TTS",
+          "text": "cut off",
+          "text_sha256": "117b48570e0122b8c42ee601f86b652c1e747d596b895d4a51c75f11ad852309",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "cut-off-x": {
+          "duration": 3.672,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "1cf2e5aee48951e9e4fef6328c202319c31b4811814875862b79f3319dc583f8",
+          "packed_sha256": "4a1db7de41571ae481ea425056bdb6b71b6d00598ff849729ca99e7d21a1572b",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "cfb7c677b63cb9bd3375f292c2db9c67c8e426d266f0c8082ff6272f5364639f",
+          "signature": "306463aa83d910ad7ba48ae5a5318b497b50127e494e5a41aeabc216084fbc22",
+          "source": "Microsoft-Edge-TTS",
+          "text": "The storm cut off the power to our village just as we were making dinner.",
+          "text_sha256": "1cf2e5aee48951e9e4fef6328c202319c31b4811814875862b79f3319dc583f8",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "deal-with-t": {
           "baseline_parameters_verified": false,
           "normalized_text_sha256": "a7f64bfc605e4f64fe829206225b12cf6834869d9bf2da7b2e10b7e28b8a88e0",

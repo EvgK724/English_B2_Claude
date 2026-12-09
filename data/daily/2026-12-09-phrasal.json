@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "fabc3a1a6f7e160f683756030e88e4082443ac8c97c8927fd65166be23f37701",
+  "cards": [
+    {
+      "added": "2026-12-09",
+      "au": 1,
+      "ex": "The storm cut off the power to our village just as we were making dinner.",
+      "exru": "Из-за бури в нашей деревне погас свет как раз тогда, когда мы готовили ужин.",
+      "id": "cut-off",
+      "ipa": "/kʌt ˈɒf/ · cut off · cut off",
+      "note": "Можно сказать cut off the water или cut the water off. С местоимением верно только cut it off. Порядок cut off it ошибочен. Cut down on water use означает «расходовать меньше воды». При этом вода по-прежнему поступает.",
+      "pos": "phrasal verb · переходный · разделяемый",
+      "ru": "прекратить подачу воды, газа или электричества",
+      "sources": [
+        {
+          "evidence": "The stop-supply sense is B2 and covers electricity. The entry gives cut for both past forms.",
+          "title": "CUT SB/STH OFF definition | Cambridge Learner’s Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/cut-sb-sth-off",
+          "verified_on": "2026-12-09"
+        },
+        {
+          "evidence": "Sense 3 describes an interrupted supply and shows two possible positions for a noun object.",
+          "title": "CUT OFF definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/cut-off",
+          "verified_on": "2026-12-09"
+        },
+        {
+          "evidence": "Cut down on describes reducing how much of something a person uses.",
+          "title": "CUT DOWN | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/cut-down",
+          "verified_on": "2026-12-09"
+        }
+      ],
+      "term": "cut off"
+    }
+  ],
+  "clips": {
+    "cut-off-t": {
+      "duration": 0.888,
+      "key": "cut-off-t",
+      "location": [
+        4151808,
+        5328,
+        0.048
+      ],
+      "packed_sha256": "6373a2d0b321ef8d254814d404c11e8c7a48e1ce2b7351135a88494827589575",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "fe035f87ce2474f3b51dcc73bbb96a036f6d62112911221f07d650ae7e6ad0ab",
+      "text": "cut off",
+      "text_sha256": "117b48570e0122b8c42ee601f86b652c1e747d596b895d4a51c75f11ad852309",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "cut-off-x": {
+      "duration": 3.672,
+      "key": "cut-off-x",
+      "location": [
+        4157136,
+        22032,
+        0.048
+      ],
+      "packed_sha256": "4a1db7de41571ae481ea425056bdb6b71b6d00598ff849729ca99e7d21a1572b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "cfb7c677b63cb9bd3375f292c2db9c67c8e426d266f0c8082ff6272f5364639f",
+      "text": "The storm cut off the power to our village just as we were making dinner.",
+      "text_sha256": "1cf2e5aee48951e9e4fef6328c202319c31b4811814875862b79f3319dc583f8",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-09",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
