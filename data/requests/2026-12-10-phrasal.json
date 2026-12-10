@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-10",
+        "au": 1,
+        "ex": "I rang the hospital to check my appointment time, and the operator put me through to the eye clinic.",
+        "exru": "Я позвонила в больницу, чтобы уточнить время приёма, и оператор соединил меня с офтальмологическим отделением.",
+        "id": "put-through",
+        "ipa": "/pʊt ˈθruː/ · put through · put through",
+        "note": "В просьбе put me through to reception местоимение me стоит между put и through. После to называют человека или отдел. Порядок put through me ошибочен. Get through to reception означает «дозвониться до приёмной».",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "соединить звонящего с кем-либо по телефону",
+        "sources": [
+          {
+            "evidence": "The phone sense takes the caller as its object. The past tense and past participle of put are both put.",
+            "title": "PUT SB THROUGH | meaning - Cambridge Learner’s Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/learner-english/put-sb-through",
+            "verified_on": "2026-12-10"
+          },
+          {
+            "evidence": "The phone entry places the caller between put and through and introduces the intended recipient with to.",
+            "title": "put through phrasal verb - Oxford Advanced Learner’s Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/put-through",
+            "verified_on": "2026-12-10"
+          },
+          {
+            "evidence": "With a phone call, get through describes the caller succeeding in reaching someone.",
+            "title": "GET THROUGH | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/get-through",
+            "verified_on": "2026-12-10"
+          }
+        ],
+        "term": "put through"
+      }
+    ],
+    "date": "2026-12-10"
+  },
+  "batch_sha256": "6d262b16d87d835cdbec197e6b1100066d16c0effac0619e789e4e18f0ceaf90",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-10T06:52:35.445847Z"
+}
