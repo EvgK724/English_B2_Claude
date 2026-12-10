@@ -1,0 +1,81 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-10",
+        "au": 1,
+        "ex": "I wouldn't get a tattoo myself, but I say live and let live.",
+        "exru": "Сам я бы не стал делать татуировку, но считаю, что каждый волен решать за себя.",
+        "id": "live-and-let-live-man",
+        "note": "Доминго так отвечает, когда Уолт спрашивает, злится ли он на него. В обычном разговоре live and let live говорят, когда готовы принять чужой выбор, даже если сами поступили бы иначе. После let глагол live идёт без to. Обращение man можно опустить.",
+        "reg": "разговорное, с фамильярным обращением",
+        "ru": "Живи сам и дай жить другим, дружище.",
+        "sources": [
+          {
+            "episode": "S01E03 ...And the Bag's in the River",
+            "locator": "Scene 31, printed p. 35, in Jesse’s basement. Krazy-8 answers Walt’s question about being angry. The script has the idiom without the final address.",
+            "short_excerpt": true,
+            "speaker": "Krazy-8 (Domingo Molina)",
+            "title": "Vince Gilligan, Breaking Bad, “…And the Bag’s in the River” — final production draft, October 9, 2007",
+            "url": "https://www.scribd.com/document/804401936/BB-103-And-the-Bag-s-in-the-River"
+          },
+          {
+            "episode": "S01E03 ...And the Bag's in the River",
+            "locator": "In Jesse’s basement, immediately after Krazy-8 denies being angry and before Walt comments on his understanding. The aired line adds the address “man”.",
+            "short_excerpt": true,
+            "speaker": "Krazy-8 (Domingo Molina)",
+            "title": "Subtitle Cat — Breaking Bad S01E03, English Blu-ray subtitles",
+            "url": "https://www.subtitlecat.com/subs/193/Breaking.Bad.S01E03.480p.BRRip.x264.html"
+          },
+          {
+            "locator": "Idiom entry on accepting how other people choose to live.",
+            "title": "Cambridge Dictionary — live and let live",
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/live-and-let-live?topic=open-minded"
+          }
+        ],
+        "term": "Live and let live, man.",
+        "who": "Доминго Молина (Крейзи-8)"
+      },
+      {
+        "added": "2026-12-10",
+        "au": 1,
+        "ex": "How long will it take to replace the battery in my phone?",
+        "exru": "Сколько времени займёт замена аккумулятора в моём телефоне?",
+        "id": "how-long-will-that-take",
+        "note": "Хирург объясняет, что нужно подождать, пока состояние Хэнка стабилизируется. Мари спрашивает, сколько придётся ждать. Вместо that можно назвать само дело, например the repair. В вопросе о будущем will ставят перед подлежащим, а take оставляют без окончания.",
+        "reg": "нейтральное, уместно в быту и на работе",
+        "ru": "Сколько времени это займёт?",
+        "sources": [
+          {
+            "episode": "S03E08 I See You",
+            "locator": "Scene 22, ICU waiting room, printed p. 27. Marie asks the surgeon how long the family must wait before they can see Hank.",
+            "short_excerpt": true,
+            "speaker": "Marie Schrader",
+            "title": "Gennifer Hutchison, Breaking Bad #308 “I See You” — writer’s draft, October 23, 2009",
+            "url": "https://www.scribd.com/document/639151535/Untitled"
+          },
+          {
+            "episode": "S03E08 I See You",
+            "locator": "In the hospital waiting room, between the surgeon’s explanation that Hank needs to stabilize and his reply that the wait could last hours.",
+            "short_excerpt": true,
+            "speaker": "Marie Schrader",
+            "title": "Subtitle Cat — Breaking Bad 3x08, I See You, English HDTV subtitles",
+            "url": "https://www.subtitlecat.com/subs/188/Breaking%20Bad%20-%203x08%20-%20I%20See%20You.HDTV.en.html"
+          },
+          {
+            "locator": "Verb sense for the time needed to complete something, including questions with how long.",
+            "title": "Cambridge Dictionary — take",
+            "url": "https://dictionary.cambridge.org/dictionary/english/take?topic=time-off"
+          }
+        ],
+        "term": "How long will that take?",
+        "who": "Мари Шрейдер"
+      }
+    ],
+    "date": "2026-12-10"
+  },
+  "batch_sha256": "a24580eef3bacc877f9fc43caa0356402dff5c089a4e9773c3c735cfad7ab2d7",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-10T03:47:48.261045Z"
+}
