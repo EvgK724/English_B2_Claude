@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "6d262b16d87d835cdbec197e6b1100066d16c0effac0619e789e4e18f0ceaf90",
+  "cards": [
+    {
+      "added": "2026-12-10",
+      "au": 1,
+      "ex": "I rang the hospital to check my appointment time, and the operator put me through to the eye clinic.",
+      "exru": "Я позвонила в больницу, чтобы уточнить время приёма, и оператор соединил меня с офтальмологическим отделением.",
+      "id": "put-through",
+      "ipa": "/pʊt ˈθruː/ · put through · put through",
+      "note": "В просьбе put me through to reception местоимение me стоит между put и through. После to называют человека или отдел. Порядок put through me ошибочен. Get through to reception означает «дозвониться до приёмной».",
+      "pos": "phrasal verb · переходный · разделяемый",
+      "ru": "соединить звонящего с кем-либо по телефону",
+      "sources": [
+        {
+          "evidence": "The phone sense takes the caller as its object. The past tense and past participle of put are both put.",
+          "title": "PUT SB THROUGH | meaning - Cambridge Learner’s Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/put-sb-through",
+          "verified_on": "2026-12-10"
+        },
+        {
+          "evidence": "The phone entry places the caller between put and through and introduces the intended recipient with to.",
+          "title": "put through phrasal verb - Oxford Advanced Learner’s Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/put-through",
+          "verified_on": "2026-12-10"
+        },
+        {
+          "evidence": "With a phone call, get through describes the caller succeeding in reaching someone.",
+          "title": "GET THROUGH | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/get-through",
+          "verified_on": "2026-12-10"
+        }
+      ],
+      "term": "put through"
+    }
+  ],
+  "clips": {
+    "put-through-t": {
+      "duration": 0.864,
+      "key": "put-through-t",
+      "location": [
+        4179168,
+        5184,
+        0.048
+      ],
+      "packed_sha256": "5d0bdf99ef2acf5d441c43fe8e0c2dba5687e1e95481649eed06d399f6036cc8",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "f8a14192b8e7d060702f31ea1d622769b7a9ff1ff4c86dd52659e271ddc17a05",
+      "text": "put through",
+      "text_sha256": "032764c69e5449183db3455881f60b6df741745562e8c05e31caef481a6d45b2",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "put-through-x": {
+      "duration": 5.208,
+      "key": "put-through-x",
+      "location": [
+        4184352,
+        31248,
+        0.048
+      ],
+      "packed_sha256": "2fc358cd9a58796bc417bab9afb346b2c1f412d4f632a0eda3d6799bcd110751",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "2750c5d6167e6c195d24f96d6eaaf11ddc45cf15c4659b28608143d70eda1525",
+      "text": "I rang the hospital to check my appointment time, and the operator put me through to the eye clinic.",
+      "text_sha256": "ac7c3745c1797b5fb2084575e89b6d1c04475f586b8340a356645b5022d5d431",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-10",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}

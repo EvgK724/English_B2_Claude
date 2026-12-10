@@ -45353,6 +45353,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "put-through-t": {
+          "duration": 0.864,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "032764c69e5449183db3455881f60b6df741745562e8c05e31caef481a6d45b2",
+          "packed_sha256": "5d0bdf99ef2acf5d441c43fe8e0c2dba5687e1e95481649eed06d399f6036cc8",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "f8a14192b8e7d060702f31ea1d622769b7a9ff1ff4c86dd52659e271ddc17a05",
+          "signature": "657ea4d07f9cc7129c45c7840c1c898a9d1a1f8b5cf56b9be26b81cafa6abc2a",
+          "source": "Microsoft-Edge-TTS",
+          "text": "put through",
+          "text_sha256": "032764c69e5449183db3455881f60b6df741745562e8c05e31caef481a6d45b2",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "put-through-x": {
+          "duration": 5.208,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "ac7c3745c1797b5fb2084575e89b6d1c04475f586b8340a356645b5022d5d431",
+          "packed_sha256": "2fc358cd9a58796bc417bab9afb346b2c1f412d4f632a0eda3d6799bcd110751",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "2750c5d6167e6c195d24f96d6eaaf11ddc45cf15c4659b28608143d70eda1525",
+          "signature": "770fb12088abdd2d4c7feb4ced5e4aa6eebfb10798031bf8474cab08a746e3ee",
+          "source": "Microsoft-Edge-TTS",
+          "text": "I rang the hospital to check my appointment time, and the operator put me through to the eye clinic.",
+          "text_sha256": "ac7c3745c1797b5fb2084575e89b6d1c04475f586b8340a356645b5022d5d431",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "put-up-with-t": {
           "duration": 0.84,
           "edge_tts": "7.3.1",
