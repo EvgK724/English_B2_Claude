@@ -1800,6 +1800,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "how-long-will-that-take-t": {
+      "duration": 1.392,
+      "edge_tts": "7.3.1",
+      "key": "how-long-will-that-take-t",
+      "ledger": "data/daily/2026-12-10-bbapp.json",
+      "location": [
+        4781376,
+        8352,
+        0.048
+      ],
+      "packed_sha256": "72dcb41ae91da6f8c7ee7aed90e180de0b3f9475ca0e2990fdcf32fc21c55e76",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "7cfbad9f3845e51635459a23f769432efb91269861d858fd93c001355804b4db",
+      "signature": "ab81b6abf2c92b1aafceea56f8f75e9ae822ac80c8a1af4a5252f05575a6489d",
+      "source": "Microsoft-Edge-TTS",
+      "text": "How long will that take?",
+      "text_sha256": "5859eb7639a0771e56e3b6157ae0caeb5be654b05714716070b0949d23fe0456",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "how-long-will-that-take-x": {
+      "duration": 2.904,
+      "edge_tts": "7.3.1",
+      "key": "how-long-will-that-take-x",
+      "ledger": "data/daily/2026-12-10-bbapp.json",
+      "location": [
+        4789728,
+        17424,
+        0.048
+      ],
+      "packed_sha256": "51113cce246f084d8264bb18ddcb1c19f2c13c9bf7ba95074432cbefd2656c43",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "654a1d71bb12b8f788d38857f22fd4421421d2c686b2cc5057c1e7c2026b022b",
+      "signature": "4bbf39f4d3817e6412e54c9d99af61f9b186f1a2f06ee1f96fe4abf5ed38ff94",
+      "source": "Microsoft-Edge-TTS",
+      "text": "How long will it take to replace the battery in my phone?",
+      "text_sha256": "142927f6a70e2263ad055074ead85c2abd01e3da613eca8b4383b486a3e35658",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "how-much-would-it-cost-us-t": {
       "duration": 1.44,
       "edge_tts": "7.3.1",
@@ -3163,6 +3205,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "Let's get something straight. I said you could borrow the bike for one day.",
       "text_sha256": "363faf6dfbca27b936d62ce14b306a937eaad03fffafcf6819b2e8e9f86b472e",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "live-and-let-live-man-t": {
+      "duration": 1.872,
+      "edge_tts": "7.3.1",
+      "key": "live-and-let-live-man-t",
+      "ledger": "data/daily/2026-12-10-bbapp.json",
+      "location": [
+        4745520,
+        11232,
+        0.048
+      ],
+      "packed_sha256": "ee4b6cee3f1dd9dace63ef9065b93ecae679eb2ecb08214e6194b5173cf3bf39",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9d63c9f649eb47888cc205b37450966959e7701f8c3e1185817d9d05faa49ef5",
+      "signature": "7f9526d9f2db5aa69daeb4cd85c9cf287749ebb5d89bcad5fbe8ccd9174313db",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Live and let live, man.",
+      "text_sha256": "4a615786c012b04eb1d8e2ae281be9e1e37e7a0e8c745cde85e6594120df18b7",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "live-and-let-live-man-x": {
+      "duration": 4.104,
+      "edge_tts": "7.3.1",
+      "key": "live-and-let-live-man-x",
+      "ledger": "data/daily/2026-12-10-bbapp.json",
+      "location": [
+        4756752,
+        24624,
+        0.048
+      ],
+      "packed_sha256": "477e7a84398dac04ede469b82fd03ee3aefeb609ae3fdb50cd02103267b077b2",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "840ea6e9fdbe6076527c7b6a857fa4f1eba12df0e2dfdea169844faf48ed5c02",
+      "signature": "59b591143296ad5ade60b681d8fff930656875e3ea2d512b4c1714e75cdd41e2",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I wouldn't get a tattoo myself, but I say live and let live.",
+      "text_sha256": "1ddb5be46b3457b25005cb1b2acdcac7b44c69407c26e5ce247ec1b159f27948",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
