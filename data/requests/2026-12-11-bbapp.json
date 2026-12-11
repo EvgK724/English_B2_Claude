@@ -1,0 +1,81 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-11",
+        "au": 1,
+        "ex": "Of course I'll be at your first concert. I wouldn't miss it for the world.",
+        "exru": "Конечно, я приду на твой первый концерт. Я бы его ни за что не пропустил.",
+        "id": "wouldnt-miss-it-for-the-world",
+        "note": "Так Уолт отвечает, когда Эллиотт радуется его приходу на день рождения. Фразу можно сказать и заранее, чтобы заверить хозяина, что вы точно придёте. В начале подразумевается I. После wouldn't ставят miss без to, а for the world усиливает обещание.",
+        "reg": "разговорное, тёплый ответ на приглашение",
+        "ru": "Я бы такое ни за что не пропустил.",
+        "sources": [
+          {
+            "episode": "S01E05 Gray Matter",
+            "locator": "Elliott’s birthday party, when Walt first greets him. In the draft Walt says the phrase before wishing Elliott a happy birthday.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Patty Lin, Breaking Bad, “Gray Matter” — writer’s draft, October 9, 2007 (production #104)",
+            "url": "https://www.yumpu.com/en/document/view/31911748/breaking-bad-1x04-grey-matterpdf"
+          },
+          {
+            "episode": "S01E05 Gray Matter",
+            "locator": "Cue 94, 00:05:17.234–00:05:19.068. In the aired episode Walt wishes Elliott a happy birthday first, then says the quoted sentence.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Breaking Bad Wiki — Gray Matter subtitles",
+            "url": "https://breakingbad.fandom.com/wiki/Gray_Matter_subtitles"
+          },
+          {
+            "locator": "Sense 4, failing to attend an event. The entry illustrates the fixed expression used to accept an invitation.",
+            "title": "Oxford Advanced American Dictionary — miss (verb)",
+            "url": "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/miss_1"
+          }
+        ],
+        "term": "Wouldn't miss it for the world.",
+        "who": "Уолтер Уайт"
+      },
+      {
+        "added": "2026-12-11",
+        "au": 1,
+        "ex": "Let's hash out the details before we buy the tickets.",
+        "exru": "Давай согласуем детали, прежде чем покупать билеты.",
+        "id": "hey-we-gotta-hash-this-out",
+        "note": "Джесси хочет продолжить разговор о деньгах, когда Уолт уже уходит. Hash something out значит обсудить разногласия или детали, чтобы прийти к решению. С местоимением говорят hash it out. Разговорное gotta означает «надо», в рабочем письме подойдёт need to.",
+        "reg": "неформальное, особенно в американской речи",
+        "ru": "Эй, нам надо это обсудить и договориться.",
+        "sources": [
+          {
+            "episode": "S03E09 Kafkaesque",
+            "locator": "Printed p. 6, in the lab. Walt heads up the spiral staircase while Jesse calls after him. The script places the interjection after the phrase.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman",
+            "title": "Peter Gould and George Mastras, Breaking Bad #309 “Kafkaesque” — as-broadcast script",
+            "url": "https://www.scribd.com/doc/190090721/Kafkaesque"
+          },
+          {
+            "episode": "S03E09 Kafkaesque",
+            "locator": "00:04:46.080–00:04:48.594, at the end of the argument about pay. The aired subtitles place Hey before we gotta hash this out.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman",
+            "title": "Breaking Bad Wiki — Kafkaesque subtitles",
+            "url": "https://breakingbad.fandom.com/wiki/Kafkaesque_subtitles"
+          },
+          {
+            "locator": "American Dictionary entry, discussing something in order to reach agreement.",
+            "title": "Cambridge Dictionary — hash something out",
+            "url": "https://dictionary.cambridge.org/dictionary/english/hash-out"
+          }
+        ],
+        "term": "Hey, we gotta hash this out.",
+        "who": "Джесси Пинкман"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "batch_sha256": "061e2d73e2870bf7d0aaa46aeb037ffd2788dd70c2693040541ff4e0ce89db1d",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-11T03:41:25.834630Z"
+}
