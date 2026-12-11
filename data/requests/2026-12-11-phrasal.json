@@ -1,0 +1,49 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-11",
+        "au": 1,
+        "ex": "Maya jotted down the time of the last bus on the back of her ticket.",
+        "exru": "Майя наскоро записала на обороте билета время отправления последнего автобуса.",
+        "id": "jot-down",
+        "ipa": "/dʒɒt ˈdaʊn/ · jotted down · jotted down",
+        "note": "Можно сказать jot down the time или jot the time down. С местоимением правильно jot it down. Порядок jot down it ошибочен. Write down означает «записать», а jot down подчёркивает, что человек быстро делает короткую заметку.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "быстро записать, чтобы запомнить",
+        "sources": [
+          {
+            "evidence": "The entry describes making a quick note to help you remember something and gives the forms jotting and jotted.",
+            "title": "JOT STH DOWN | meaning - Cambridge Learner's Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/learner-english/jot-sth-down",
+            "verified_on": "2026-12-11"
+          },
+          {
+            "evidence": "The headword pattern places the object before down, and the example places a noun object after down.",
+            "title": "jot down phrasal verb - Oxford Advanced Learner's Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/jot-down",
+            "verified_on": "2026-12-11"
+          },
+          {
+            "evidence": "With a separable phrasal verb, a personal pronoun object goes between the verb and the particle.",
+            "title": "Phrasal verbs | LearnEnglish",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs",
+            "verified_on": "2026-12-11"
+          },
+          {
+            "evidence": "The recording sense of write down covers putting information on paper and makes no requirement about speed.",
+            "title": "WRITE SOMETHING DOWN | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/write-down",
+            "verified_on": "2026-12-11"
+          }
+        ],
+        "term": "jot down"
+      }
+    ],
+    "date": "2026-12-11"
+  },
+  "batch_sha256": "98d6793cf9f8a34a82b21662f0b93fab27ca38c25d51b7065d7f8bc520775254",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-11T06:53:44.510561Z"
+}
