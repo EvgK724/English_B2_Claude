@@ -1724,6 +1724,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "hey-we-gotta-hash-this-out-t": {
+      "duration": 1.968,
+      "edge_tts": "7.3.1",
+      "key": "hey-we-gotta-hash-this-out-t",
+      "ledger": "data/daily/2026-12-11-bbapp.json",
+      "location": [
+        4839984,
+        11808,
+        0.048
+      ],
+      "packed_sha256": "0d2e513b809b840957ab7dcd2887e6ae28239be3a5df9ad668752a6e6d55ca17",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "c8642b0dbbf2e5e7bbde3b76594fa24ae62adee6369ee7382ab4e5f9162a556b",
+      "signature": "a87741bd5cf0c815a3e0d9b0f11401fa90c23315e01e71b3211e9fd59ad77f17",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Hey, we gotta hash this out.",
+      "text_sha256": "d84786866edda045567addcdefb21bce541eefb2b52f84dd953906490ab799a3",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "hey-we-gotta-hash-this-out-x": {
+      "duration": 2.928,
+      "edge_tts": "7.3.1",
+      "key": "hey-we-gotta-hash-this-out-x",
+      "ledger": "data/daily/2026-12-11-bbapp.json",
+      "location": [
+        4851792,
+        17568,
+        0.048
+      ],
+      "packed_sha256": "4618bfec8f9683ad0345067f248f74c8db92350ec857372b62c2cfb4bd6a2986",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "a5bd4afdf43bb0f99abea57925ce6e50550ec458af9db8730513c245b66ea7bd",
+      "signature": "8adad6dad076dd6650b0f416d56df91fe5d9743465c4351df254a08cc14d57be",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Let's hash out the details before we buy the tickets.",
+      "text_sha256": "0f066fb208484199bfb0475b9cfee88855924092970dd5a26801e8b82baec8b6",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "how-come-t": {
       "baseline_parameters_verified": false,
       "location": [
@@ -5583,6 +5625,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "Let's ask for a later deadline; it's worth a shot.",
       "text_sha256": "b9d82091f19cf8b42fb91536c3f9eb5010cef6c9d55b4c3a675ea7f97cc03566",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "wouldnt-miss-it-for-the-world-t": {
+      "duration": 1.512,
+      "edge_tts": "7.3.1",
+      "key": "wouldnt-miss-it-for-the-world-t",
+      "ledger": "data/daily/2026-12-11-bbapp.json",
+      "location": [
+        4807152,
+        9072,
+        0.048
+      ],
+      "packed_sha256": "3d0d841f576c98752c89ba6ede70fedbb665806dd3ff28aaaeabb81ce1462968",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "992089bcb769ab6f7deaadae28ac1659671187f98391b68c0633b5a639cd2094",
+      "signature": "48e782d9ff5a0f590d5dc9054460fef21d1a80e0ef99dc18f9ed14e805ab0edd",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Wouldn't miss it for the world.",
+      "text_sha256": "fad415a78db2189d2ccd8c905b41eb232834529aadb29744578fc4b40a4c0334",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "wouldnt-miss-it-for-the-world-x": {
+      "duration": 3.96,
+      "edge_tts": "7.3.1",
+      "key": "wouldnt-miss-it-for-the-world-x",
+      "ledger": "data/daily/2026-12-11-bbapp.json",
+      "location": [
+        4816224,
+        23760,
+        0.048
+      ],
+      "packed_sha256": "26046d33b375be0cf6d269e121950b53cdabb7b433166f4d6ca0b7cb5f99ce8a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "49236c4f7555447e6a682015ff60f9edebffd3eb16d93f9ab2a4461261673e7f",
+      "signature": "a7e5e9481a9ffc44b306badad3d75229a8564ab09ab84268728ec57b092c7b54",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Of course I'll be at your first concert. I wouldn't miss it for the world.",
+      "text_sha256": "4f5cd814c8294bf9ca4e0ab634a16e32051934e72b75e086a25ab3106a3af7fd",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
