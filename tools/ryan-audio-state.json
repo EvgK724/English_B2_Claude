@@ -44871,6 +44871,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "jot-down-t": {
+          "duration": 1.032,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "4f18a30c2cf723b0a9775857d5085eb4b8accc1ecf6879c56fa9a78e69fecdb7",
+          "packed_sha256": "8cbe6fd38bb1171c0b31ee2d83ac94fa51e0c0a87019e1c1280704c8c7397a78",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "bc475b5936e5fdbae285aca787cfa89bc26ebc14b24c00584aa4f1613c0156f2",
+          "signature": "bdc6df1d6fc6e8727193ed6e63580e6342ae0603a607023f34167f006f8b1ac1",
+          "source": "Microsoft-Edge-TTS",
+          "text": "jot down",
+          "text_sha256": "4f18a30c2cf723b0a9775857d5085eb4b8accc1ecf6879c56fa9a78e69fecdb7",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "jot-down-x": {
+          "duration": 3.6,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "2291fd9afaa7dd8899f8099c102447e7dffe0e1402f9819b0b0f6e1eef1b45e6",
+          "packed_sha256": "540afd035a1f92a5846b857eb51a3efeea9afff3deda8a1e83920c0f83a9288a",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "4f6efb255f7de6413caa9dd6f43906fcdf26a6968b64f7ba1cc4d962a7824b44",
+          "signature": "1bc1dee226ed4f88ad01224ebcce4f65b9398fcc3248fb4631382e5ed993d67d",
+          "source": "Microsoft-Edge-TTS",
+          "text": "Maya jotted down the time of the last bus on the back of her ticket.",
+          "text_sha256": "2291fd9afaa7dd8899f8099c102447e7dffe0e1402f9819b0b0f6e1eef1b45e6",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "leave-out-t": {
           "duration": 0.96,
           "edge_tts": "7.3.1",
