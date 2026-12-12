@@ -1,0 +1,81 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-12",
+        "au": 1,
+        "ex": "Let's give it a day. Small misunderstandings have a way of working themselves out.",
+        "exru": "Давай подождём день. Мелкие недоразумения часто разрешаются сами собой.",
+        "id": "things-have-a-way-of-working-themselves-out",
+        "note": "Уолт пытается подбодрить сына. Have a way of doing something описывает то, что часто случается. После of нужен глагол с -ing. Things во множественном числе, поэтому говорят work themselves out. Для одной проблемы форма меняется, например The problem may work itself out.",
+        "reg": "нейтральное, попытка успокоить собеседника",
+        "ru": "Часто всё как-то улаживается само собой.",
+        "sources": [
+          {
+            "episode": "S01E04 Cancer Man",
+            "locator": "Scene 36, printed p. 33. In his empty chemistry classroom after school, Walt addresses his son after a long silence.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Vince Gilligan, Breaking Bad, “Cancer Man” — final draft, October 19, 2007 (production #103)",
+            "url": "https://www.scribd.com/document/510484628/1x04-CANCER-MAN-Vince-Gilligan-10-19-2007"
+          },
+          {
+            "episode": "S01E04 Cancer Man",
+            "locator": "Cue 350, 00:30:06.388–00:30:09.850. Complete clause after Walt’s introductory words in cue 349 and a pause.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "8FLiX — Breaking Bad, S1:E4 “Cancer Man”, dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-1-04-Cancer-Man.pdf"
+          },
+          {
+            "locator": "COBUILD entry for describing something that happens often.",
+            "title": "Collins English Dictionary — have a way of doing sth",
+            "url": "https://www.collinsdictionary.com/dictionary/english/have-a-way-of-doing-something"
+          }
+        ],
+        "term": "Things have a way of working themselves out.",
+        "who": "Уолтер Уайт"
+      },
+      {
+        "added": "2026-12-12",
+        "au": 1,
+        "ex": "Way ahead of you. I booked us a table this morning.",
+        "exru": "Я уже об этом подумал. Забронировал нам столик ещё утром.",
+        "id": "way-ahead-of-you",
+        "note": "Скайлер высказывает сомнение, а у Сола уже готов ответ. В начале подразумевается I'm. Way усиливает ahead, а перед you нужен предлог of. С улыбкой фраза звучит дружелюбно, а если перебить собеседника, может прозвучать резко.",
+        "reg": "разговорное, уверенный ответ на совет или возражение",
+        "ru": "Я уже об этом подумал.",
+        "sources": [
+          {
+            "episode": "S03E11 Abiquiu",
+            "locator": "Printed p. 20 (PDF p. 23), in Saul’s office. Saul interrupts Skyler when she questions how long the proposed explanation will hold.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "Thomas Schnauz and John Shiban, Breaking Bad #311 “Abiquiu” — as-broadcast script",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-311-abiquiu-2010.pdf#page=23"
+          },
+          {
+            "episode": "S03E11 Abiquiu",
+            "locator": "Cue 219, 00:17:14.200–00:17:16.786. The quoted sentence follows Saul’s repeated “Yeah” in the same cue.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "8FLiX — Breaking Bad, S3:E11 “Abiquiu”, dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-11-Abiquiu.pdf#page=21"
+          },
+          {
+            "locator": "Informal intensifier before ahead of, indicating a large degree.",
+            "title": "Oxford Advanced Learner’s Dictionary — way (adverb)",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/way_2"
+          }
+        ],
+        "term": "Way ahead of you.",
+        "who": "Сол Гудман"
+      }
+    ],
+    "date": "2026-12-12"
+  },
+  "batch_sha256": "dc411b4be3022b3df328b278ebd1cc7ba63adfda6592085639d4df7450da8204",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-12T03:43:57.697112Z"
+}
