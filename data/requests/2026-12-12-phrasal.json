@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-12",
+        "au": 1,
+        "ex": "We've pencilled in Sunday for the picnic, but we'll check the forecast on Friday.",
+        "exru": "Мы пока наметили пикник на воскресенье, но в пятницу ещё посмотрим прогноз погоды.",
+        "id": "pencil-in",
+        "ipa": "/ˌpen.səl ˈɪn/ · pencilled in · pencilled in",
+        "note": "Можно сказать pencil in a meeting или pencil a meeting in. День или время указывают после for. Местоимение ставят перед in, как в pencil me in for Monday. Порядок pencil in me ошибочен. Confirm the date значит «подтвердить уже намеченную дату».",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "предварительно назначить встречу, наметить дату или записать кого-либо на определённое время",
+        "sources": [
+          {
+            "evidence": "A date or appointment can be provisional. The entry illustrates both positions for a noun object and gives the UK spelling with double l.",
+            "title": "PENCIL SOMETHING/SOMEONE IN | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/pencil-in",
+            "verified_on": "2026-12-12"
+          },
+          {
+            "evidence": "The entry shows a person as the object between pencil and in, followed by for and a day, and uses the form pencilled.",
+            "title": "pencil in phrasal verb - Oxford Advanced Learner's Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/pencil-in",
+            "verified_on": "2026-12-12"
+          },
+          {
+            "evidence": "In the scheduling sense, confirming makes an arrangement definite.",
+            "title": "CONFIRM | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/confirm?topic=proving-and-disproving",
+            "verified_on": "2026-12-12"
+          }
+        ],
+        "term": "pencil in"
+      }
+    ],
+    "date": "2026-12-12"
+  },
+  "batch_sha256": "8aa34abda367e20c42d9997e4724395cc9cf27514fb47652d90fbadda74302ed",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-12T06:21:12.249671Z"
+}
