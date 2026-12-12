@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "8aa34abda367e20c42d9997e4724395cc9cf27514fb47652d90fbadda74302ed",
+  "cards": [
+    {
+      "added": "2026-12-12",
+      "au": 1,
+      "ex": "We've pencilled in Sunday for the picnic, but we'll check the forecast on Friday.",
+      "exru": "Мы пока наметили пикник на воскресенье, но в пятницу ещё посмотрим прогноз погоды.",
+      "id": "pencil-in",
+      "ipa": "/ˌpen.səl ˈɪn/ · pencilled in · pencilled in",
+      "note": "Можно сказать pencil in a meeting или pencil a meeting in. День или время указывают после for. Местоимение ставят перед in, как в pencil me in for Monday. Порядок pencil in me ошибочен. Confirm the date значит «подтвердить уже намеченную дату».",
+      "pos": "phrasal verb · переходный · разделяемый",
+      "ru": "предварительно назначить встречу, наметить дату или записать кого-либо на определённое время",
+      "sources": [
+        {
+          "evidence": "A date or appointment can be provisional. The entry illustrates both positions for a noun object and gives the UK spelling with double l.",
+          "title": "PENCIL SOMETHING/SOMEONE IN | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/pencil-in",
+          "verified_on": "2026-12-12"
+        },
+        {
+          "evidence": "The entry shows a person as the object between pencil and in, followed by for and a day, and uses the form pencilled.",
+          "title": "pencil in phrasal verb - Oxford Advanced Learner's Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/pencil-in",
+          "verified_on": "2026-12-12"
+        },
+        {
+          "evidence": "In the scheduling sense, confirming makes an arrangement definite.",
+          "title": "CONFIRM | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/confirm?topic=proving-and-disproving",
+          "verified_on": "2026-12-12"
+        }
+      ],
+      "term": "pencil in"
+    }
+  ],
+  "clips": {
+    "pencil-in-t": {
+      "duration": 1.008,
+      "key": "pencil-in-t",
+      "location": [
+        4243392,
+        6048,
+        0.048
+      ],
+      "packed_sha256": "c9deb53b640de979fb21a4f8db602451446e50705bafc504eaef1473824a92a4",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "27680f86abee0a820a5c56dac3f9f72f090decb1f9148b7f4e2739f7c69217a1",
+      "text": "pencil in",
+      "text_sha256": "f4cf01ba4ecc818a99e79da0161b778aed470f9007dce1039758e4d4c439e78c",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "pencil-in-x": {
+      "duration": 4.44,
+      "key": "pencil-in-x",
+      "location": [
+        4249440,
+        26640,
+        0.048
+      ],
+      "packed_sha256": "e5bb0e406188e4acf771c68314e20b5b98d9c897b77decdd1f91915b6bbff0d8",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "62aac4448727f4c33c7e179215eb2fa6ff45c43a75a880e280f544bbbf9bf565",
+      "text": "We've pencilled in Sunday for the picnic, but we'll check the forecast on Friday.",
+      "text_sha256": "41538cc4366bab2106cd6e8665d57a36b765dae768019006ff8ac96b09297e2f",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-12",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}

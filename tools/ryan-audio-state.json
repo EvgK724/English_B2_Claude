@@ -45159,6 +45159,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "pencil-in-t": {
+          "duration": 1.008,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "f4cf01ba4ecc818a99e79da0161b778aed470f9007dce1039758e4d4c439e78c",
+          "packed_sha256": "c9deb53b640de979fb21a4f8db602451446e50705bafc504eaef1473824a92a4",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "27680f86abee0a820a5c56dac3f9f72f090decb1f9148b7f4e2739f7c69217a1",
+          "signature": "ae002b0eb2cb561c318244de46dca45f059dbd97eeb663be5217eddbb9e0108c",
+          "source": "Microsoft-Edge-TTS",
+          "text": "pencil in",
+          "text_sha256": "f4cf01ba4ecc818a99e79da0161b778aed470f9007dce1039758e4d4c439e78c",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "pencil-in-x": {
+          "duration": 4.44,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "41538cc4366bab2106cd6e8665d57a36b765dae768019006ff8ac96b09297e2f",
+          "packed_sha256": "e5bb0e406188e4acf771c68314e20b5b98d9c897b77decdd1f91915b6bbff0d8",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "62aac4448727f4c33c7e179215eb2fa6ff45c43a75a880e280f544bbbf9bf565",
+          "signature": "e242b7fecd71786f63d9cf3746ed7b917cba5a4b6092b3bf19a6487575345921",
+          "source": "Microsoft-Edge-TTS",
+          "text": "We've pencilled in Sunday for the picnic, but we'll check the forecast on Friday.",
+          "text_sha256": "41538cc4366bab2106cd6e8665d57a36b765dae768019006ff8ac96b09297e2f",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "phase-out-t": {
           "duration": 0.96,
           "edge_tts": "7.3.1",
