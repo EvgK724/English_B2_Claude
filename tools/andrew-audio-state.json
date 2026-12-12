@@ -4912,6 +4912,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "things-have-a-way-of-working-themselves-out-t": {
+      "duration": 2.232,
+      "edge_tts": "7.3.1",
+      "key": "things-have-a-way-of-working-themselves-out-t",
+      "ledger": "data/daily/2026-12-12-bbapp.json",
+      "location": [
+        4869360,
+        13392,
+        0.048
+      ],
+      "packed_sha256": "6b9e881d5f3fe8b30b847cc2b40ae717b52fba4affce65e13fd1586ab3b5c85c",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "13b004e9309f84206df7b1e4b57b5c157c4e6c5da87c8336116e781768139dbf",
+      "signature": "5659be1b1e44316c4eb751549b29f007699a43ef529833013dc6be6cf7bcf62c",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Things have a way of working themselves out.",
+      "text_sha256": "ae72babb21d4ea67edbf85961a5823683e75edb14301b7cbfba7f418f7db7134",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "things-have-a-way-of-working-themselves-out-x": {
+      "duration": 4.56,
+      "edge_tts": "7.3.1",
+      "key": "things-have-a-way-of-working-themselves-out-x",
+      "ledger": "data/daily/2026-12-12-bbapp.json",
+      "location": [
+        4882752,
+        27360,
+        0.048
+      ],
+      "packed_sha256": "8b8abea1fa4028f71df724011386997f0bd726c27165bafcbb304638189874e2",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4ee7644e970c32689d26f496c03328bfac23e5ea38b36f9e1ae92d005736daef",
+      "signature": "31cb5742a89f2fbe6ad47f0ce20e2a7e849578f9fc373c7ff049d92a17af9843",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Let's give it a day. Small misunderstandings have a way of working themselves out.",
+      "text_sha256": "05bead9a474c5190316cadc8b627610e0f7bcbd4681d3f43ab8d2de6b3d3d3d5",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "too-bad-t": {
       "duration": 0.72,
       "edge_tts": "7.3.1",
@@ -5121,6 +5163,48 @@
       "source": "reviewed-existing-Andrew-baseline",
       "text": "I heard my neighbour slam the door at two in the morning.",
       "text_sha256": "15a139a5a1196ac3e2a0f95c7cfff747b338bd6b2eb3d6de433e06bd5e72eee3",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "way-ahead-of-you-t": {
+      "duration": 1.032,
+      "edge_tts": "7.3.1",
+      "key": "way-ahead-of-you-t",
+      "ledger": "data/daily/2026-12-12-bbapp.json",
+      "location": [
+        4910112,
+        6192,
+        0.048
+      ],
+      "packed_sha256": "d2039e6932499ac69ca8f3ec5a13143ba071ab409953b9aad1911fe12498736e",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "a2c4184e13efc94d5ae1ad39cc41c83cb276a0a7c048785c6c13cf83fd3375e0",
+      "signature": "7de04e3549b4c4bf56933a704533346da1e4f7a9cccc3340dfd86131e81a1c8e",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Way ahead of you.",
+      "text_sha256": "a55a6fdbf9fa395bcdf9f790600bfbd5b5b7044b0a6b4f76eb9f3d210245f9bd",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "way-ahead-of-you-x": {
+      "duration": 2.904,
+      "edge_tts": "7.3.1",
+      "key": "way-ahead-of-you-x",
+      "ledger": "data/daily/2026-12-12-bbapp.json",
+      "location": [
+        4916304,
+        17424,
+        0.048
+      ],
+      "packed_sha256": "b78c92cbbc986cb3dd6d346979c2b7512279f648d77b52712fa992696cfb62d3",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "dfda783d986140a09efa79e53dc1e29f32eaad2c5decfbbbc1c598e1b1d7d3b3",
+      "signature": "6196a5d39fa1c86f1cc88e2f61a93f4d55e77fa1f6cd555af8a1fe2b118bd34d",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Way ahead of you. I booked us a table this morning.",
+      "text_sha256": "5471ebf314eb498c91d985de9ebc85c814fd56a46709423dfe8d64cd34139e7d",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },

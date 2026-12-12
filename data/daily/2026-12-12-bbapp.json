@@ -1,0 +1,152 @@
+{
+  "batch_sha256": "dc411b4be3022b3df328b278ebd1cc7ba63adfda6592085639d4df7450da8204",
+  "cards": [
+    {
+      "added": "2026-12-12",
+      "au": 1,
+      "ex": "Let's give it a day. Small misunderstandings have a way of working themselves out.",
+      "exru": "Давай подождём день. Мелкие недоразумения часто разрешаются сами собой.",
+      "id": "things-have-a-way-of-working-themselves-out",
+      "note": "Уолт пытается подбодрить сына. Have a way of doing something описывает то, что часто случается. После of нужен глагол с -ing. Things во множественном числе, поэтому говорят work themselves out. Для одной проблемы форма меняется, например The problem may work itself out.",
+      "reg": "нейтральное, попытка успокоить собеседника",
+      "ru": "Часто всё как-то улаживается само собой.",
+      "sources": [
+        {
+          "episode": "S01E04 Cancer Man",
+          "locator": "Scene 36, printed p. 33. In his empty chemistry classroom after school, Walt addresses his son after a long silence.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Vince Gilligan, Breaking Bad, “Cancer Man” — final draft, October 19, 2007 (production #103)",
+          "url": "https://www.scribd.com/document/510484628/1x04-CANCER-MAN-Vince-Gilligan-10-19-2007"
+        },
+        {
+          "episode": "S01E04 Cancer Man",
+          "locator": "Cue 350, 00:30:06.388–00:30:09.850. Complete clause after Walt’s introductory words in cue 349 and a pause.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "8FLiX — Breaking Bad, S1:E4 “Cancer Man”, dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-1-04-Cancer-Man.pdf"
+        },
+        {
+          "locator": "COBUILD entry for describing something that happens often.",
+          "title": "Collins English Dictionary — have a way of doing sth",
+          "url": "https://www.collinsdictionary.com/dictionary/english/have-a-way-of-doing-something"
+        }
+      ],
+      "term": "Things have a way of working themselves out.",
+      "who": "Уолтер Уайт"
+    },
+    {
+      "added": "2026-12-12",
+      "au": 1,
+      "ex": "Way ahead of you. I booked us a table this morning.",
+      "exru": "Я уже об этом подумал. Забронировал нам столик ещё утром.",
+      "id": "way-ahead-of-you",
+      "note": "Скайлер высказывает сомнение, а у Сола уже готов ответ. В начале подразумевается I'm. Way усиливает ahead, а перед you нужен предлог of. С улыбкой фраза звучит дружелюбно, а если перебить собеседника, может прозвучать резко.",
+      "reg": "разговорное, уверенный ответ на совет или возражение",
+      "ru": "Я уже об этом подумал.",
+      "sources": [
+        {
+          "episode": "S03E11 Abiquiu",
+          "locator": "Printed p. 20 (PDF p. 23), in Saul’s office. Saul interrupts Skyler when she questions how long the proposed explanation will hold.",
+          "short_excerpt": true,
+          "speaker": "Saul Goodman",
+          "title": "Thomas Schnauz and John Shiban, Breaking Bad #311 “Abiquiu” — as-broadcast script",
+          "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-311-abiquiu-2010.pdf#page=23"
+        },
+        {
+          "episode": "S03E11 Abiquiu",
+          "locator": "Cue 219, 00:17:14.200–00:17:16.786. The quoted sentence follows Saul’s repeated “Yeah” in the same cue.",
+          "short_excerpt": true,
+          "speaker": "Saul Goodman",
+          "title": "8FLiX — Breaking Bad, S3:E11 “Abiquiu”, dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-11-Abiquiu.pdf#page=21"
+        },
+        {
+          "locator": "Informal intensifier before ahead of, indicating a large degree.",
+          "title": "Oxford Advanced Learner’s Dictionary — way (adverb)",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/way_2"
+        }
+      ],
+      "term": "Way ahead of you.",
+      "who": "Сол Гудман"
+    }
+  ],
+  "clips": {
+    "things-have-a-way-of-working-themselves-out-t": {
+      "duration": 2.232,
+      "key": "things-have-a-way-of-working-themselves-out-t",
+      "location": [
+        4869360,
+        13392,
+        0.048
+      ],
+      "packed_sha256": "6b9e881d5f3fe8b30b847cc2b40ae717b52fba4affce65e13fd1586ab3b5c85c",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "13b004e9309f84206df7b1e4b57b5c157c4e6c5da87c8336116e781768139dbf",
+      "text": "Things have a way of working themselves out.",
+      "text_sha256": "ae72babb21d4ea67edbf85961a5823683e75edb14301b7cbfba7f418f7db7134",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "things-have-a-way-of-working-themselves-out-x": {
+      "duration": 4.56,
+      "key": "things-have-a-way-of-working-themselves-out-x",
+      "location": [
+        4882752,
+        27360,
+        0.048
+      ],
+      "packed_sha256": "8b8abea1fa4028f71df724011386997f0bd726c27165bafcbb304638189874e2",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4ee7644e970c32689d26f496c03328bfac23e5ea38b36f9e1ae92d005736daef",
+      "text": "Let's give it a day. Small misunderstandings have a way of working themselves out.",
+      "text_sha256": "05bead9a474c5190316cadc8b627610e0f7bcbd4681d3f43ab8d2de6b3d3d3d5",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "way-ahead-of-you-t": {
+      "duration": 1.032,
+      "key": "way-ahead-of-you-t",
+      "location": [
+        4910112,
+        6192,
+        0.048
+      ],
+      "packed_sha256": "d2039e6932499ac69ca8f3ec5a13143ba071ab409953b9aad1911fe12498736e",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "a2c4184e13efc94d5ae1ad39cc41c83cb276a0a7c048785c6c13cf83fd3375e0",
+      "text": "Way ahead of you.",
+      "text_sha256": "a55a6fdbf9fa395bcdf9f790600bfbd5b5b7044b0a6b4f76eb9f3d210245f9bd",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "way-ahead-of-you-x": {
+      "duration": 2.904,
+      "key": "way-ahead-of-you-x",
+      "location": [
+        4916304,
+        17424,
+        0.048
+      ],
+      "packed_sha256": "b78c92cbbc986cb3dd6d346979c2b7512279f648d77b52712fa992696cfb62d3",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "dfda783d986140a09efa79e53dc1e29f32eaad2c5decfbbbc1c598e1b1d7d3b3",
+      "text": "Way ahead of you. I booked us a table this morning.",
+      "text_sha256": "5471ebf314eb498c91d985de9ebc85c814fd56a46709423dfe8d64cd34139e7d",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-12",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}
