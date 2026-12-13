@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-13",
+        "au": 1,
+        "ex": "I said I'd meet my sister at the station, but I overslept and let her down.",
+        "exru": "Я сказал, что встречу сестру на вокзале, но проспал и подвёл её.",
+        "id": "let-down",
+        "ipa": "/ˌlet ˈdaʊn/ · let down · let down",
+        "note": "Так говорят, когда человек на вас рассчитывал. Местоимение ставят между let и down, как в let her down. Порядок let down her ошибочен. Если вы отказали в просьбе, подойдёт turn someone down. Если обещали помочь и подвели, скажите let someone down.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "подвести кого-либо, не оправдать чьих-либо ожиданий",
+        "sources": [
+          {
+            "evidence": "The B2 entry gives the unchanged past forms of let and illustrates a personal pronoun between the verb and down.",
+            "title": "LET SB DOWN | meaning - Cambridge Learner's Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/learner-english/let-sb-down",
+            "verified_on": "2026-12-13"
+          },
+          {
+            "evidence": "The entry connects this sense with someone's expectation of help or support and shows the object before down.",
+            "title": "let down phrasal verb - Oxford Advanced Learner's Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/let-down_1",
+            "verified_on": "2026-12-13"
+          },
+          {
+            "evidence": "The refusal sense covers declining an offer or request, including one made by a person who becomes the object of the verb.",
+            "title": "TURN SOMETHING/SOMEONE DOWN - Cambridge English Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/turn-down",
+            "verified_on": "2026-12-13"
+          }
+        ],
+        "term": "let down"
+      }
+    ],
+    "date": "2026-12-13"
+  },
+  "batch_sha256": "911c7c93a7d5703ea028291230361accec5bf968d64b2aa7f27b2509514e66f2",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-13T06:11:35.174732Z"
+}
