@@ -1,0 +1,89 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-13",
+        "au": 1,
+        "ex": "I get tunnel vision when I spend too long on one idea. That's when I ask a colleague for a second opinion.",
+        "exru": "Когда я слишком долго работаю над одной идеей, я перестаю видеть другие варианты. В такие моменты я спрашиваю мнение коллеги.",
+        "id": "you-get-tunnel-vision",
+        "note": "Эллиотт объясняет Уолту, зачем команде нужен свежий взгляд. You здесь относится к любому человеку. Get передаёт перемену: сначала видишь разные варианты, потом замечаешь только один. В этом выражении tunnel vision употребляется без артикля.",
+        "reg": "нейтральное, образное выражение",
+        "ru": "Зацикливаешься на одном и перестаёшь видеть картину в целом.",
+        "sources": [
+          {
+            "episode": "S01E05 Gray Matter",
+            "locator": "Printed p. 17, Elliott’s job offer to Walt at the birthday party. The quoted clause follows a dash in Elliott’s explanation.",
+            "short_excerpt": true,
+            "speaker": "Elliott Schwartz",
+            "title": "Patty Lin, Breaking Bad, “Gray Matter” — writer’s draft, October 9, 2007 (production #104)",
+            "url": "https://f004.backblazeb2.com/file/screenplays/posts/breaking-bad-2008/episodes/Breaking%20Bad%20301%20-%20Draft%20-%20Oct%209%202007.pdf"
+          },
+          {
+            "episode": "S01E05 Gray Matter",
+            "locator": "Gray Matter, cue 222, 00:12:53.022–00:12:55.066. Final clause of Elliott’s explanation after Walt mentions teaching the periodic table.",
+            "short_excerpt": true,
+            "speaker": "Elliott Schwartz",
+            "title": "Breaking Bad Script Dataset — 8FLiX English dialogue transcripts, Season 1",
+            "url": "https://github.com/acheamponge/Breaking-Bad-Script-Dataset/blob/master/Season%201/Breaking-Bad-Season-1.txt"
+          },
+          {
+            "episode": "S01E05 Gray Matter",
+            "locator": "Elliott’s job offer. Standalone subtitle between the reference to months of work and the suggestion that an outsider could help.",
+            "short_excerpt": true,
+            "speaker": "Elliott Schwartz",
+            "title": "Subtitle Cat — Breaking Bad 1x05, Gray Matter, English DSR subtitles",
+            "url": "https://www.subtitlecat.com/subs/4/Breaking%20Bad%20-%201x05%20-%20Gray%20Matter.DSR.LOL.en.html"
+          },
+          {
+            "locator": "Uncountable noun, figurative sense under THINKING.",
+            "title": "Cambridge Dictionary — tunnel vision",
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/tunnel-vision"
+          }
+        ],
+        "term": "You get tunnel vision.",
+        "who": "Эллиотт Шварц"
+      },
+      {
+        "added": "2026-12-13",
+        "au": 1,
+        "ex": "Let me walk you out. The front door can be tricky to open from the inside.",
+        "exru": "Давайте я вас провожу. Входную дверь бывает трудно открыть изнутри.",
+        "id": "let-me-walk-you-out",
+        "note": "Меркерт предлагает проводить Гуса, когда тот прощается в больнице. После let me ставят глагол без to. В сочетании walk you out местоимение you стоит перед out. Если хотите проводить гостя до машины, можно сказать Let me walk you to your car.",
+        "reg": "нейтральное, вежливое предложение",
+        "ru": "Давайте я вас провожу до выхода.",
+        "sources": [
+          {
+            "episode": "S03E08 I See You",
+            "locator": "Scene 36, printed p. 45 (PDF p. 46). Speaker labelled ASAC, addressing Gus as he rises to leave.",
+            "short_excerpt": true,
+            "speaker": "George Merkert",
+            "title": "Gennifer Hutchison, Breaking Bad #308, “I See You” — writer’s draft, October 23, 2009",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-308-i-see-you-2010.pdf?v=1729114878#page=46"
+          },
+          {
+            "episode": "S03E08 I See You",
+            "locator": "Cue 479, 00:39:53.433–00:39:56.769, first speaker. Gus declines. The cast list identifies the ASAC as George Merkert.",
+            "short_excerpt": true,
+            "speaker": "George Merkert",
+            "title": "8FLiX — Breaking Bad, S3:E8 “I See You”, dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-08-I-See-You.pdf#page=42"
+          },
+          {
+            "locator": "Transitive sense 3, accompanying somebody on foot to a place.",
+            "title": "Oxford Advanced Learner’s Dictionary — walk (verb)",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/walk_1"
+          }
+        ],
+        "term": "Let me walk you out.",
+        "who": "Джордж Меркерт"
+      }
+    ],
+    "date": "2026-12-13"
+  },
+  "batch_sha256": "0ffa9c0f6b41b8e6f85d0e09ca413dfd7921664fb3750e5cbd3235c819c3d5f3",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-13T03:30:49.972529Z"
+}
