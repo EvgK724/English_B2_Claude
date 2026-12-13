@@ -1,0 +1,160 @@
+{
+  "batch_sha256": "0ffa9c0f6b41b8e6f85d0e09ca413dfd7921664fb3750e5cbd3235c819c3d5f3",
+  "cards": [
+    {
+      "added": "2026-12-13",
+      "au": 1,
+      "ex": "I get tunnel vision when I spend too long on one idea. That's when I ask a colleague for a second opinion.",
+      "exru": "Когда я слишком долго работаю над одной идеей, я перестаю видеть другие варианты. В такие моменты я спрашиваю мнение коллеги.",
+      "id": "you-get-tunnel-vision",
+      "note": "Эллиотт объясняет Уолту, зачем команде нужен свежий взгляд. You здесь относится к любому человеку. Get передаёт перемену: сначала видишь разные варианты, потом замечаешь только один. В этом выражении tunnel vision употребляется без артикля.",
+      "reg": "нейтральное, образное выражение",
+      "ru": "Зацикливаешься на одном и перестаёшь видеть картину в целом.",
+      "sources": [
+        {
+          "episode": "S01E05 Gray Matter",
+          "locator": "Printed p. 17, Elliott’s job offer to Walt at the birthday party. The quoted clause follows a dash in Elliott’s explanation.",
+          "short_excerpt": true,
+          "speaker": "Elliott Schwartz",
+          "title": "Patty Lin, Breaking Bad, “Gray Matter” — writer’s draft, October 9, 2007 (production #104)",
+          "url": "https://f004.backblazeb2.com/file/screenplays/posts/breaking-bad-2008/episodes/Breaking%20Bad%20301%20-%20Draft%20-%20Oct%209%202007.pdf"
+        },
+        {
+          "episode": "S01E05 Gray Matter",
+          "locator": "Gray Matter, cue 222, 00:12:53.022–00:12:55.066. Final clause of Elliott’s explanation after Walt mentions teaching the periodic table.",
+          "short_excerpt": true,
+          "speaker": "Elliott Schwartz",
+          "title": "Breaking Bad Script Dataset — 8FLiX English dialogue transcripts, Season 1",
+          "url": "https://github.com/acheamponge/Breaking-Bad-Script-Dataset/blob/master/Season%201/Breaking-Bad-Season-1.txt"
+        },
+        {
+          "episode": "S01E05 Gray Matter",
+          "locator": "Elliott’s job offer. Standalone subtitle between the reference to months of work and the suggestion that an outsider could help.",
+          "short_excerpt": true,
+          "speaker": "Elliott Schwartz",
+          "title": "Subtitle Cat — Breaking Bad 1x05, Gray Matter, English DSR subtitles",
+          "url": "https://www.subtitlecat.com/subs/4/Breaking%20Bad%20-%201x05%20-%20Gray%20Matter.DSR.LOL.en.html"
+        },
+        {
+          "locator": "Uncountable noun, figurative sense under THINKING.",
+          "title": "Cambridge Dictionary — tunnel vision",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/tunnel-vision"
+        }
+      ],
+      "term": "You get tunnel vision.",
+      "who": "Эллиотт Шварц"
+    },
+    {
+      "added": "2026-12-13",
+      "au": 1,
+      "ex": "Let me walk you out. The front door can be tricky to open from the inside.",
+      "exru": "Давайте я вас провожу. Входную дверь бывает трудно открыть изнутри.",
+      "id": "let-me-walk-you-out",
+      "note": "Меркерт предлагает проводить Гуса, когда тот прощается в больнице. После let me ставят глагол без to. В сочетании walk you out местоимение you стоит перед out. Если хотите проводить гостя до машины, можно сказать Let me walk you to your car.",
+      "reg": "нейтральное, вежливое предложение",
+      "ru": "Давайте я вас провожу до выхода.",
+      "sources": [
+        {
+          "episode": "S03E08 I See You",
+          "locator": "Scene 36, printed p. 45 (PDF p. 46). Speaker labelled ASAC, addressing Gus as he rises to leave.",
+          "short_excerpt": true,
+          "speaker": "George Merkert",
+          "title": "Gennifer Hutchison, Breaking Bad #308, “I See You” — writer’s draft, October 23, 2009",
+          "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-308-i-see-you-2010.pdf?v=1729114878#page=46"
+        },
+        {
+          "episode": "S03E08 I See You",
+          "locator": "Cue 479, 00:39:53.433–00:39:56.769, first speaker. Gus declines. The cast list identifies the ASAC as George Merkert.",
+          "short_excerpt": true,
+          "speaker": "George Merkert",
+          "title": "8FLiX — Breaking Bad, S3:E8 “I See You”, dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-08-I-See-You.pdf#page=42"
+        },
+        {
+          "locator": "Transitive sense 3, accompanying somebody on foot to a place.",
+          "title": "Oxford Advanced Learner’s Dictionary — walk (verb)",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/walk_1"
+        }
+      ],
+      "term": "Let me walk you out.",
+      "who": "Джордж Меркерт"
+    }
+  ],
+  "clips": {
+    "let-me-walk-you-out-t": {
+      "duration": 1.104,
+      "key": "let-me-walk-you-out-t",
+      "location": [
+        4977360,
+        6624,
+        0.048
+      ],
+      "packed_sha256": "2151ab4aa37e4a69422d07a4ad51ef2366ee2024a04b4e5320b8572456193514",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "25831820a0656aa8ec73e9980c405a36fdb8a3873b889aa6291e58aeb1604013",
+      "text": "Let me walk you out.",
+      "text_sha256": "7701fff04718e5ca77187fea776511b5aa7c291cb07fa2c6d130c7213a014f03",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "let-me-walk-you-out-x": {
+      "duration": 4.296,
+      "key": "let-me-walk-you-out-x",
+      "location": [
+        4983984,
+        25776,
+        0.048
+      ],
+      "packed_sha256": "6b735fc1c9dac8d3a41a5d7dc2061cc06e7e89af6c2f669d26575fa127fe85d4",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "ee7d0a48642bb80fa9b02f569bf2fe19b1226b5d20858c56ff886a3cbd614b5e",
+      "text": "Let me walk you out. The front door can be tricky to open from the inside.",
+      "text_sha256": "42f11e2d33c47b87b2a63deb77ca564073863a4089265164c822dc2d819dc5dc",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-get-tunnel-vision-t": {
+      "duration": 1.248,
+      "key": "you-get-tunnel-vision-t",
+      "location": [
+        4933728,
+        7488,
+        0.048
+      ],
+      "packed_sha256": "0c2f439c50a073466cc1bacf58ac2a60b2cc6145ec08ec414dd9648c5d68254a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "699d4dc442d792c94604a7f26c49a876c524835af26262d09046641a74827f4c",
+      "text": "You get tunnel vision.",
+      "text_sha256": "71a705331b620c3ca3c384ba5f85e5aee86f494de9c1bb1c36f0e4e1eb1d2946",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-get-tunnel-vision-x": {
+      "duration": 6.024,
+      "key": "you-get-tunnel-vision-x",
+      "location": [
+        4941216,
+        36144,
+        0.048
+      ],
+      "packed_sha256": "fb20dd52d3e388fc25c842113b99696e31858ba0c5ebbbe866f116638c50924b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "00545098fd75fecaf661750f77555c46fe4722e69d25659855248a8a6bde6f99",
+      "text": "I get tunnel vision when I spend too long on one idea. That's when I ask a colleague for a second opinion.",
+      "text_sha256": "96f1deeac7e2baa3a0af48d99897385c875ff66ea21a92f707051cc991bdbdd9",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-13",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}

@@ -3208,6 +3208,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "let-me-walk-you-out-t": {
+      "duration": 1.104,
+      "edge_tts": "7.3.1",
+      "key": "let-me-walk-you-out-t",
+      "ledger": "data/daily/2026-12-13-bbapp.json",
+      "location": [
+        4977360,
+        6624,
+        0.048
+      ],
+      "packed_sha256": "2151ab4aa37e4a69422d07a4ad51ef2366ee2024a04b4e5320b8572456193514",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "25831820a0656aa8ec73e9980c405a36fdb8a3873b889aa6291e58aeb1604013",
+      "signature": "51aad732c02b1f17a4c2f270a0d17543632fc75f92781e03fc17eedbe7164afd",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Let me walk you out.",
+      "text_sha256": "7701fff04718e5ca77187fea776511b5aa7c291cb07fa2c6d130c7213a014f03",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "let-me-walk-you-out-x": {
+      "duration": 4.296,
+      "edge_tts": "7.3.1",
+      "key": "let-me-walk-you-out-x",
+      "ledger": "data/daily/2026-12-13-bbapp.json",
+      "location": [
+        4983984,
+        25776,
+        0.048
+      ],
+      "packed_sha256": "6b735fc1c9dac8d3a41a5d7dc2061cc06e7e89af6c2f669d26575fa127fe85d4",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "ee7d0a48642bb80fa9b02f569bf2fe19b1226b5d20858c56ff886a3cbd614b5e",
+      "signature": "4c552c831f7ada268b3ffa687d36582df4d6a786fbbf6e4bd5171f162c8e185e",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Let me walk you out. The front door can be tricky to open from the inside.",
+      "text_sha256": "42f11e2d33c47b87b2a63deb77ca564073863a4089265164c822dc2d819dc5dc",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "lets-get-something-straight-t": {
       "duration": 1.44,
       "edge_tts": "7.3.1",
@@ -5827,6 +5869,48 @@
       "source": "reviewed-existing-Andrew-baseline",
       "text": "I did send you the results yesterday — check your spam folder.",
       "text_sha256": "8e5c039d2bf3bd8f25c259c4ef5de8e813186aab54ab089dc05b6c9394de4a40",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-get-tunnel-vision-t": {
+      "duration": 1.248,
+      "edge_tts": "7.3.1",
+      "key": "you-get-tunnel-vision-t",
+      "ledger": "data/daily/2026-12-13-bbapp.json",
+      "location": [
+        4933728,
+        7488,
+        0.048
+      ],
+      "packed_sha256": "0c2f439c50a073466cc1bacf58ac2a60b2cc6145ec08ec414dd9648c5d68254a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "699d4dc442d792c94604a7f26c49a876c524835af26262d09046641a74827f4c",
+      "signature": "b577b52f3748e996e5fb5e3193171f3a5eeeda8914715ad6a343a83f82da0d89",
+      "source": "Microsoft-Edge-TTS",
+      "text": "You get tunnel vision.",
+      "text_sha256": "71a705331b620c3ca3c384ba5f85e5aee86f494de9c1bb1c36f0e4e1eb1d2946",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-get-tunnel-vision-x": {
+      "duration": 6.024,
+      "edge_tts": "7.3.1",
+      "key": "you-get-tunnel-vision-x",
+      "ledger": "data/daily/2026-12-13-bbapp.json",
+      "location": [
+        4941216,
+        36144,
+        0.048
+      ],
+      "packed_sha256": "fb20dd52d3e388fc25c842113b99696e31858ba0c5ebbbe866f116638c50924b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "00545098fd75fecaf661750f77555c46fe4722e69d25659855248a8a6bde6f99",
+      "signature": "9edc356668cd763375aae552a0921b657c54dcef19671f9cad8761b8eae1d44e",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I get tunnel vision when I spend too long on one idea. That's when I ask a colleague for a second opinion.",
+      "text_sha256": "96f1deeac7e2baa3a0af48d99897385c875ff66ea21a92f707051cc991bdbdd9",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
