@@ -1,0 +1,160 @@
+{
+  "batch_sha256": "dd0a77fb9d7b376a92189d1cf31381e2a88cd5cad8cba524b86b3d6630e75b77",
+  "cards": [
+    {
+      "added": "2026-12-14",
+      "au": 1,
+      "ex": "I went swimming early and had the pool to myself for the first ten minutes.",
+      "exru": "Я рано пошла плавать, и первые десять минут весь бассейн был в моём распоряжении.",
+      "id": "youll-have-the-house-to-yourself-for-two-days",
+      "note": "Скайлер уезжает с детьми, и Уолт останется дома один. Have something to yourself означает, что чем-то пользуешься только ты. Смена предлога меняет смысл. To yourself здесь значит «целиком в твоём распоряжении», а by yourself — «в одиночку».",
+      "reg": "нейтральная разговорная фраза",
+      "ru": "Два дня весь дом будет в твоём распоряжении.",
+      "sources": [
+        {
+          "episode": "S02E13 ABQ",
+          "locator": "Printed p. 53, scene 54. Skyler packs for the weekend and explains who will pick up Walter Jr.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Breaking Bad #213, “ABQ” — final script, December 17, 2008 (27-page excerpt)",
+          "url": "https://www.scribd.com/document/1067757467/BB-213-ABQ-27-Pages"
+        },
+        {
+          "episode": "S02E13 ABQ",
+          "locator": "Cue 422, 00:38:35.396–00:38:38.149, between the school pickup and Skyler asking Walt to pack.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "8FLiX — Breaking Bad, “ABQ”, timed English dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-2-13-ABQ.pdf#page=38"
+        },
+        {
+          "episode": "S02E13 ABQ",
+          "locator": "White residence. The speaker-labelled line comes after Walt asks when she decided to go away.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Forever Dreaming — Breaking Bad, 2x13, ABQ",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10064"
+        },
+        {
+          "locator": "Intermediate English, (all) to yourself and (all) by yourself.",
+          "title": "Cambridge Dictionary — yourself",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/yourself"
+        }
+      ],
+      "term": "You'll have the house to yourself for two days.",
+      "who": "Скайлер Уайт"
+    },
+    {
+      "added": "2026-12-14",
+      "au": 1,
+      "ex": "My mom taught me to fix bikes. I learned from the best.",
+      "exru": "Мама научила меня чинить велосипеды. Лучше учителя не найти.",
+      "id": "i-learned-from-the-best",
+      "note": "Так можно вернуть комплимент тому, кто тебя научил. Скайлер произносит эту фразу с упрёком, намекая, что научилась лгать у самого Уолта. После learn ставят from, когда называют учителя. The best может означать и одного человека.",
+      "reg": "разговорное выражение, в этой сцене с иронией",
+      "ru": "Я училась у лучших.",
+      "sources": [
+        {
+          "episode": "S03E09 Kafkaesque",
+          "locator": "Printed p. 52 (PDF p. 55), hospital waiting room. After Marie leaves, Walt asks how Skyler came up with her story.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Peter Gould and George Mastras, Breaking Bad #309, “Kafkaesque” — As Broadcast teleplay",
+          "url": "https://8flix.com/assets/teleplays/b/tt0903747/Breaking-Bad-309-Kafkaesque-script-teleplay-written-by-Peter-Gould-and-George-Mastras.pdf#page=55"
+        },
+        {
+          "episode": "S03E09 Kafkaesque",
+          "locator": "Cue 616, 00:45:52.792–00:45:55.127, Skyler’s reply to Walt in the final exchange.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "8FLiX — Breaking Bad, “Kafkaesque”, timed English dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-09-Kafkaesque.pdf#page=54"
+        },
+        {
+          "locator": "Verb, sense 1. The pattern learn something from somebody identifies the person who taught it.",
+          "title": "Oxford Advanced American Dictionary — learn",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/learn"
+        }
+      ],
+      "term": "I learned from the best.",
+      "who": "Скайлер Уайт"
+    }
+  ],
+  "clips": {
+    "i-learned-from-the-best-t": {
+      "duration": 1.32,
+      "key": "i-learned-from-the-best-t",
+      "location": [
+        5048064,
+        7920,
+        0.048
+      ],
+      "packed_sha256": "ffd9af4e2b1d995b44668fb67d61052bcaa9d06388ae027b77ba5bdeed5d28c7",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "01e3937919142fb0676b59c9cb745f4e77d40e0f20c284f5fd3422d0cacfac08",
+      "text": "I learned from the best.",
+      "text_sha256": "fb48a832e8c84cd16d90696b42543bd3d11a3ff0a128708ae012c86014aee43e",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "i-learned-from-the-best-x": {
+      "duration": 3.288,
+      "key": "i-learned-from-the-best-x",
+      "location": [
+        5055984,
+        19728,
+        0.048
+      ],
+      "packed_sha256": "ae5f2376adac4cf12bdd055f68f4ee172511edf94848fe1e260513aea3ec1f9b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "869bf8b54ad37b3eb289ebefa722b0d313265b2926365a995940ade679b44311",
+      "text": "My mom taught me to fix bikes. I learned from the best.",
+      "text_sha256": "89122a16f0be8e827db726640692951197bd530cca2201cda0cdd3fd175fb0dd",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "youll-have-the-house-to-yourself-for-two-days-t": {
+      "duration": 2.232,
+      "key": "youll-have-the-house-to-yourself-for-two-days-t",
+      "location": [
+        5009760,
+        13392,
+        0.048
+      ],
+      "packed_sha256": "05eb858e6904e325ddfb2c00ba8dba558c203927a225020c3ce94fc17f1a84ca",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "1ed175cd9d4d454288d289a3f1c529eddc8af40d272d97c53a7e2366b99a29a7",
+      "text": "You'll have the house to yourself for two days.",
+      "text_sha256": "f8bedb0bd6b06aac1ad1ca93ed1aadd0eb28b92017f2b85b7740b52e5ab8d2f9",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "youll-have-the-house-to-yourself-for-two-days-x": {
+      "duration": 4.152,
+      "key": "youll-have-the-house-to-yourself-for-two-days-x",
+      "location": [
+        5023152,
+        24912,
+        0.048
+      ],
+      "packed_sha256": "56b3f3be93db1956d7e2a08054abb817c538ea823ced45d9482e362949948e1c",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "76fac8d9890114fcaffbb42cd30505abc7a6fb1dfe0495a0b90ed03ebff23a82",
+      "text": "I went swimming early and had the pool to myself for the first ten minutes.",
+      "text_sha256": "c7abf233c9861f3c74efed9a71cc8c74f112c76ef1dd765a9a65f04a4e81737e",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-14",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}
