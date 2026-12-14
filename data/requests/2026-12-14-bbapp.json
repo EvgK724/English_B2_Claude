@@ -1,0 +1,89 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-14",
+        "au": 1,
+        "ex": "I went swimming early and had the pool to myself for the first ten minutes.",
+        "exru": "Я рано пошла плавать, и первые десять минут весь бассейн был в моём распоряжении.",
+        "id": "youll-have-the-house-to-yourself-for-two-days",
+        "note": "Скайлер уезжает с детьми, и Уолт останется дома один. Have something to yourself означает, что чем-то пользуешься только ты. Смена предлога меняет смысл. To yourself здесь значит «целиком в твоём распоряжении», а by yourself — «в одиночку».",
+        "reg": "нейтральная разговорная фраза",
+        "ru": "Два дня весь дом будет в твоём распоряжении.",
+        "sources": [
+          {
+            "episode": "S02E13 ABQ",
+            "locator": "Printed p. 53, scene 54. Skyler packs for the weekend and explains who will pick up Walter Jr.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Breaking Bad #213, “ABQ” — final script, December 17, 2008 (27-page excerpt)",
+            "url": "https://www.scribd.com/document/1067757467/BB-213-ABQ-27-Pages"
+          },
+          {
+            "episode": "S02E13 ABQ",
+            "locator": "Cue 422, 00:38:35.396–00:38:38.149, between the school pickup and Skyler asking Walt to pack.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "8FLiX — Breaking Bad, “ABQ”, timed English dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-2-13-ABQ.pdf#page=38"
+          },
+          {
+            "episode": "S02E13 ABQ",
+            "locator": "White residence. The speaker-labelled line comes after Walt asks when she decided to go away.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Forever Dreaming — Breaking Bad, 2x13, ABQ",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10064"
+          },
+          {
+            "locator": "Intermediate English, (all) to yourself and (all) by yourself.",
+            "title": "Cambridge Dictionary — yourself",
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/yourself"
+          }
+        ],
+        "term": "You'll have the house to yourself for two days.",
+        "who": "Скайлер Уайт"
+      },
+      {
+        "added": "2026-12-14",
+        "au": 1,
+        "ex": "My mom taught me to fix bikes. I learned from the best.",
+        "exru": "Мама научила меня чинить велосипеды. Лучше учителя не найти.",
+        "id": "i-learned-from-the-best",
+        "note": "Так можно вернуть комплимент тому, кто тебя научил. Скайлер произносит эту фразу с упрёком, намекая, что научилась лгать у самого Уолта. После learn ставят from, когда называют учителя. The best может означать и одного человека.",
+        "reg": "разговорное выражение, в этой сцене с иронией",
+        "ru": "Я училась у лучших.",
+        "sources": [
+          {
+            "episode": "S03E09 Kafkaesque",
+            "locator": "Printed p. 52 (PDF p. 55), hospital waiting room. After Marie leaves, Walt asks how Skyler came up with her story.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Peter Gould and George Mastras, Breaking Bad #309, “Kafkaesque” — As Broadcast teleplay",
+            "url": "https://8flix.com/assets/teleplays/b/tt0903747/Breaking-Bad-309-Kafkaesque-script-teleplay-written-by-Peter-Gould-and-George-Mastras.pdf#page=55"
+          },
+          {
+            "episode": "S03E09 Kafkaesque",
+            "locator": "Cue 616, 00:45:52.792–00:45:55.127, Skyler’s reply to Walt in the final exchange.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "8FLiX — Breaking Bad, “Kafkaesque”, timed English dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-09-Kafkaesque.pdf#page=54"
+          },
+          {
+            "locator": "Verb, sense 1. The pattern learn something from somebody identifies the person who taught it.",
+            "title": "Oxford Advanced American Dictionary — learn",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/learn"
+          }
+        ],
+        "term": "I learned from the best.",
+        "who": "Скайлер Уайт"
+      }
+    ],
+    "date": "2026-12-14"
+  },
+  "batch_sha256": "dd0a77fb9d7b376a92189d1cf31381e2a88cd5cad8cba524b86b3d6630e75b77",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-14T03:20:45.554184Z"
+}
