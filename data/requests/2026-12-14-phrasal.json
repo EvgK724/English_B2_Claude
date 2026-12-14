@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-14",
+        "au": 1,
+        "ex": "Our train left at dawn, but our friends still came to see us off.",
+        "exru": "Наш поезд отправлялся на рассвете, но друзья всё равно пришли нас проводить.",
+        "id": "see-off",
+        "ipa": "/ˌsiː ˈɒf/ · saw off · seen off",
+        "note": "Так говорят, когда приходят попрощаться перед чьим-то отъездом. Местоимение ставят между see и off: see her off. Порядок see off her ошибочен. Если вы едете на вокзал забрать её после поездки, скажите pick her up.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "проводить кого-либо перед отъездом",
+        "sources": [
+          {
+            "evidence": "The B2 farewell sense gives the irregular forms and shows a personal pronoun before off.",
+            "title": "SEE SOMEONE OFF | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/see-off",
+            "verified_on": "2026-12-14"
+          },
+          {
+            "evidence": "The travel sense describes saying goodbye at the place where someone's journey starts.",
+            "title": "see off phrasal verb - Oxford Advanced Learner's Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/see-off",
+            "verified_on": "2026-12-14"
+          },
+          {
+            "evidence": "The airport example illustrates collecting a traveller and taking them somewhere.",
+            "title": "Pick or pick up? - English Grammar Today - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/pick-or-pick-up",
+            "verified_on": "2026-12-14"
+          }
+        ],
+        "term": "see off"
+      }
+    ],
+    "date": "2026-12-14"
+  },
+  "batch_sha256": "68ecec7d1171d6cf59c89baea430e7c2a7e3a18bdf78a454c2c30068a29e00c5",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-14T06:19:36.670609Z"
+}
