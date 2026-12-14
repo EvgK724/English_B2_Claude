@@ -45585,6 +45585,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "see-off-t": {
+          "duration": 0.768,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "ef022cb6adc842ca55717d71a499f7a9e2b72828996591a0f14760585fd33576",
+          "packed_sha256": "c8f79664ebd4cf3b8df3e295fa760e84bdef8fe924241f66b8f2db573436ed35",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "507125f27013d138a9942b450c6b75b2c4cf03168db8243de22c5fa3c6f5ac04",
+          "signature": "97816a77bc5e86da80db75f214cd700b44b985e3b212f35b2efafa74234d54bd",
+          "source": "Microsoft-Edge-TTS",
+          "text": "see off",
+          "text_sha256": "ef022cb6adc842ca55717d71a499f7a9e2b72828996591a0f14760585fd33576",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "see-off-x": {
+          "duration": 3.96,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "16c71e4118df38536caa58123168176a5f17ddb6e6f1a859fcbb6e947f32b081",
+          "packed_sha256": "b3881cfb33e787a6537c731456f046b1d03630300fa8a5cc5ec0c7808c92abea",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "1e8121ae56e811a013a5af836b04321a031a4a53be7270539dff836ff579533f",
+          "signature": "3f2b5ba849bcfad3c283a24281bc7381b1afa2094ee4a51497ea162a1cb4b192",
+          "source": "Microsoft-Edge-TTS",
+          "text": "Our train left at dawn, but our friends still came to see us off.",
+          "text_sha256": "16c71e4118df38536caa58123168176a5f17ddb6e6f1a859fcbb6e947f32b081",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "set-aside-t": {
           "duration": 1.152,
           "edge_tts": "7.3.1",
