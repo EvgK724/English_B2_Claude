@@ -1,0 +1,74 @@
+{
+  "batch_sha256": "95c85173234f6e59db71c3bc77f94eb949f96c0268c59fc17b4335e733e49349",
+  "cards": [
+    {
+      "added": "2026-12-15",
+      "au": 1,
+      "ex": "I missed your call during the meeting, so I called you back on my way home.",
+      "exru": "Я пропустил твой звонок во время совещания, поэтому перезвонил тебе по дороге домой.",
+      "id": "call-back",
+      "ipa": "/ˌkɔːl ˈbæk/ · called back · called back",
+      "note": "После пропущенного звонка можно сказать I’ll call back. Если называете человека местоимением, ставьте его перед back, как в I’ll call you back. Порядок call back you ошибочен. Answer the phone значит взять трубку, пока телефон звонит.",
+      "pos": "phrasal verb · переходный и непереходный · разделяемый",
+      "ru": "перезвонить кому-либо",
+      "sources": [
+        {
+          "evidence": "The telephone sense covers a return call. The entry shows a pronoun between call and back and also gives a pattern without an object.",
+          "title": "CALL BACK definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/call-back",
+          "verified_on": "2026-12-15"
+        },
+        {
+          "evidence": "The telephone sense of answer describes taking a call while the phone is ringing.",
+          "title": "ANSWER definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/answer",
+          "verified_on": "2026-12-15"
+        }
+      ],
+      "term": "call back"
+    }
+  ],
+  "clips": {
+    "call-back-t": {
+      "duration": 0.744,
+      "key": "call-back-t",
+      "location": [
+        4334256,
+        4464,
+        0.12
+      ],
+      "packed_sha256": "e9f7fe48b5dcf73b5c3f7be3fd37d3190928eb2759cbbed46fd2da0006c3d550",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "b135ad73d5f03a9b2cb5918a5db0a5e77c93868874f01c179a621120b2f4894b",
+      "text": "call back",
+      "text_sha256": "03671c3040c7ac06d1788cc2de622608f14b81689f77aedae86f08a0761f6b85",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "call-back-x": {
+      "duration": 4.008,
+      "key": "call-back-x",
+      "location": [
+        4338720,
+        24048,
+        0.12
+      ],
+      "packed_sha256": "dbcf02689d973df1eb80ad60a2590ac79033f34de3d6f2097ed065e5c8f0414a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9294e3ffaaab4cd8233b9458dcb8f51191a5e43ad225863132206ab8328a6709",
+      "text": "I missed your call during the meeting, so I called you back on my way home.",
+      "text_sha256": "90bb6c6ab35c89897c6e39cc0bb52ee492d4e2c9189431e4d4c5231203356bdb",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-15",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}

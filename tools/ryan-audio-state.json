@@ -43953,6 +43953,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "call-back-t": {
+          "duration": 0.744,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "03671c3040c7ac06d1788cc2de622608f14b81689f77aedae86f08a0761f6b85",
+          "packed_sha256": "e9f7fe48b5dcf73b5c3f7be3fd37d3190928eb2759cbbed46fd2da0006c3d550",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "b135ad73d5f03a9b2cb5918a5db0a5e77c93868874f01c179a621120b2f4894b",
+          "signature": "1d3290969c20b91f6a4374329f695b619bcd0cf9033e8400a108ae4772e64de2",
+          "source": "Microsoft-Edge-TTS",
+          "text": "call back",
+          "text_sha256": "03671c3040c7ac06d1788cc2de622608f14b81689f77aedae86f08a0761f6b85",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "call-back-x": {
+          "duration": 4.008,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "90bb6c6ab35c89897c6e39cc0bb52ee492d4e2c9189431e4d4c5231203356bdb",
+          "packed_sha256": "dbcf02689d973df1eb80ad60a2590ac79033f34de3d6f2097ed065e5c8f0414a",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "9294e3ffaaab4cd8233b9458dcb8f51191a5e43ad225863132206ab8328a6709",
+          "signature": "641832d853ed70fcb4af2b6cf433ba8d6a77782b83df1ec3179b67a3067f2270",
+          "source": "Microsoft-Edge-TTS",
+          "text": "I missed your call during the meeting, so I called you back on my way home.",
+          "text_sha256": "90bb6c6ab35c89897c6e39cc0bb52ee492d4e2c9189431e4d4c5231203356bdb",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "call-off-t": {
           "duration": 0.84,
           "edge_tts": "7.3.1",
