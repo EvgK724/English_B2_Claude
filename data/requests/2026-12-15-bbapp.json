@@ -1,0 +1,89 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-15",
+        "au": 1,
+        "ex": "Your first few sketches show real promise. Have you thought about taking an art class?",
+        "exru": "По твоим первым наброскам видно, что у тебя есть способности. Ты не думал записаться на курсы рисования?",
+        "id": "you-show-so-much-promise-with-both",
+        "note": "Отец говорит Джейку о флейте-пикколо и гобое. Show promise означает «подавать надежды». По первым успехам видно, что человек может многого добиться. В этом значении promise неисчисляемое, поэтому можно сказать so much promise. С артиклем a promise означает «обещание».",
+        "reg": "нейтральная фраза, тёплая похвала",
+        "ru": "У тебя явные способности и к тому, и к другому инструменту.",
+        "sources": [
+          {
+            "episode": "S01E04 Cancer Man",
+            "locator": "Scene 29, Pleasant House dining room, just before the continuation onto printed p. 28. Dad asks Jake about choosing an instrument.",
+            "short_excerpt": true,
+            "speaker": "Mr. Pinkman (Dad)",
+            "title": "Vince Gilligan, Breaking Bad, “Cancer Man” — final draft, 19 October 2007",
+            "url": "https://www.scribd.com/document/510484628/1x04-CANCER-MAN-Vince-Gilligan-10-19-2007"
+          },
+          {
+            "episode": "S01E04 Cancer Man",
+            "locator": "Cue 302, 00:24:39.770–00:24:41.605, after the mention of the piccolo and oboe.",
+            "short_excerpt": true,
+            "speaker": "Mr. Pinkman",
+            "title": "8FLiX — Breaking Bad, “Cancer Man”, timed English dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-1-04-Cancer-Man.pdf#page=28"
+          },
+          {
+            "episode": "S01E04 Cancer Man",
+            "locator": "Pinkman residence, first speaker-labelled turn after the bank scene.",
+            "short_excerpt": true,
+            "speaker": "Mr. Pinkman",
+            "title": "Forever Dreaming — Breaking Bad, 1x04, Cancer Man",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10048"
+          },
+          {
+            "locator": "American Dictionary, noun, LIKELY SUCCESS, marked uncountable.",
+            "title": "Cambridge Dictionary — promise",
+            "url": "https://dictionary.cambridge.org/dictionary/english/promise"
+          }
+        ],
+        "term": "You show so much promise with both.",
+        "who": "Мистер Пинкман, отец Джейка"
+      },
+      {
+        "added": "2026-12-15",
+        "au": 1,
+        "ex": "I couldn't live with myself if I blamed a colleague for my mistake.",
+        "exru": "Я бы себе не простил, если бы свалил вину за свою ошибку на коллегу.",
+        "id": "i-couldnt-live-with-myself",
+        "note": "Сол говорит, что совесть не позволила бы ему выдать адрес клиента. Так говорят о поступке, после которого было бы трудно себя уважать. Couldn't здесь передаёт условное «не смог бы». Предлог меняет смысл выражения. Live by myself значит «жить одному».",
+        "reg": "разговорная фраза, звучит серьёзно",
+        "ru": "Я бы себе этого не простил.",
+        "sources": [
+          {
+            "episode": "S03E13 Full Measure",
+            "locator": "Printed p. 33 (PDF p. 36). Saul answers Mike in his office before mentioning his day planner.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "Vince Gilligan, Breaking Bad #313, “Full Measure” — As Broadcast teleplay",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-313-full-measure-2010.pdf#page=36"
+          },
+          {
+            "episode": "S03E13 Full Measure",
+            "locator": "Cue 289, 00:30:06.138–00:30:11.268. Last sentence before Saul apologizes.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "8FLiX — Breaking Bad, “Full Measure”, timed English dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-13-Full-Measure.pdf#page=27"
+          },
+          {
+            "locator": "Entry for live with oneself, self-respect sense, PDF p. 1165.",
+            "title": "Allen's Dictionary of English Phrases — live with oneself",
+            "url": "https://content.fimsschools.com/academy.fims.org.pk/Allens%20Dictionary%20of%20English%20Phrases.pdf#page=1165"
+          }
+        ],
+        "term": "I couldn't live with myself.",
+        "who": "Сол Гудман"
+      }
+    ],
+    "date": "2026-12-15"
+  },
+  "batch_sha256": "d6dee5c62375b5ada4ecbfc0ae93efdd58a28cd7f3e3d451f8de3d1bd507ae0b",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-15T03:15:08.696753Z"
+}
