@@ -1,0 +1,37 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-15",
+        "au": 1,
+        "ex": "I missed your call during the meeting, so I called you back on my way home.",
+        "exru": "Я пропустил твой звонок во время совещания, поэтому перезвонил тебе по дороге домой.",
+        "id": "call-back",
+        "ipa": "/ˌkɔːl ˈbæk/ · called back · called back",
+        "note": "После пропущенного звонка можно сказать I’ll call back. Если называете человека местоимением, ставьте его перед back, как в I’ll call you back. Порядок call back you ошибочен. Answer the phone значит взять трубку, пока телефон звонит.",
+        "pos": "phrasal verb · переходный и непереходный · разделяемый",
+        "ru": "перезвонить кому-либо",
+        "sources": [
+          {
+            "evidence": "The telephone sense covers a return call. The entry shows a pronoun between call and back and also gives a pattern without an object.",
+            "title": "CALL BACK definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/call-back",
+            "verified_on": "2026-12-15"
+          },
+          {
+            "evidence": "The telephone sense of answer describes taking a call while the phone is ringing.",
+            "title": "ANSWER definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/answer",
+            "verified_on": "2026-12-15"
+          }
+        ],
+        "term": "call back"
+      }
+    ],
+    "date": "2026-12-15"
+  },
+  "batch_sha256": "95c85173234f6e59db71c3bc77f94eb949f96c0268c59fc17b4335e733e49349",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-15T06:53:13.014381Z"
+}
