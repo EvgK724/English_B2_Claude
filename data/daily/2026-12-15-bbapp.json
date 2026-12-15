@@ -1,0 +1,160 @@
+{
+  "batch_sha256": "d6dee5c62375b5ada4ecbfc0ae93efdd58a28cd7f3e3d451f8de3d1bd507ae0b",
+  "cards": [
+    {
+      "added": "2026-12-15",
+      "au": 1,
+      "ex": "Your first few sketches show real promise. Have you thought about taking an art class?",
+      "exru": "По твоим первым наброскам видно, что у тебя есть способности. Ты не думал записаться на курсы рисования?",
+      "id": "you-show-so-much-promise-with-both",
+      "note": "Отец говорит Джейку о флейте-пикколо и гобое. Show promise означает «подавать надежды». По первым успехам видно, что человек может многого добиться. В этом значении promise неисчисляемое, поэтому можно сказать so much promise. С артиклем a promise означает «обещание».",
+      "reg": "нейтральная фраза, тёплая похвала",
+      "ru": "У тебя явные способности и к тому, и к другому инструменту.",
+      "sources": [
+        {
+          "episode": "S01E04 Cancer Man",
+          "locator": "Scene 29, Pleasant House dining room, just before the continuation onto printed p. 28. Dad asks Jake about choosing an instrument.",
+          "short_excerpt": true,
+          "speaker": "Mr. Pinkman (Dad)",
+          "title": "Vince Gilligan, Breaking Bad, “Cancer Man” — final draft, 19 October 2007",
+          "url": "https://www.scribd.com/document/510484628/1x04-CANCER-MAN-Vince-Gilligan-10-19-2007"
+        },
+        {
+          "episode": "S01E04 Cancer Man",
+          "locator": "Cue 302, 00:24:39.770–00:24:41.605, after the mention of the piccolo and oboe.",
+          "short_excerpt": true,
+          "speaker": "Mr. Pinkman",
+          "title": "8FLiX — Breaking Bad, “Cancer Man”, timed English dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-1-04-Cancer-Man.pdf#page=28"
+        },
+        {
+          "episode": "S01E04 Cancer Man",
+          "locator": "Pinkman residence, first speaker-labelled turn after the bank scene.",
+          "short_excerpt": true,
+          "speaker": "Mr. Pinkman",
+          "title": "Forever Dreaming — Breaking Bad, 1x04, Cancer Man",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10048"
+        },
+        {
+          "locator": "American Dictionary, noun, LIKELY SUCCESS, marked uncountable.",
+          "title": "Cambridge Dictionary — promise",
+          "url": "https://dictionary.cambridge.org/dictionary/english/promise"
+        }
+      ],
+      "term": "You show so much promise with both.",
+      "who": "Мистер Пинкман, отец Джейка"
+    },
+    {
+      "added": "2026-12-15",
+      "au": 1,
+      "ex": "I couldn't live with myself if I blamed a colleague for my mistake.",
+      "exru": "Я бы себе не простил, если бы свалил вину за свою ошибку на коллегу.",
+      "id": "i-couldnt-live-with-myself",
+      "note": "Сол говорит, что совесть не позволила бы ему выдать адрес клиента. Так говорят о поступке, после которого было бы трудно себя уважать. Couldn't здесь передаёт условное «не смог бы». Предлог меняет смысл выражения. Live by myself значит «жить одному».",
+      "reg": "разговорная фраза, звучит серьёзно",
+      "ru": "Я бы себе этого не простил.",
+      "sources": [
+        {
+          "episode": "S03E13 Full Measure",
+          "locator": "Printed p. 33 (PDF p. 36). Saul answers Mike in his office before mentioning his day planner.",
+          "short_excerpt": true,
+          "speaker": "Saul Goodman",
+          "title": "Vince Gilligan, Breaking Bad #313, “Full Measure” — As Broadcast teleplay",
+          "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-313-full-measure-2010.pdf#page=36"
+        },
+        {
+          "episode": "S03E13 Full Measure",
+          "locator": "Cue 289, 00:30:06.138–00:30:11.268. Last sentence before Saul apologizes.",
+          "short_excerpt": true,
+          "speaker": "Saul Goodman",
+          "title": "8FLiX — Breaking Bad, “Full Measure”, timed English dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-13-Full-Measure.pdf#page=27"
+        },
+        {
+          "locator": "Entry for live with oneself, self-respect sense, PDF p. 1165.",
+          "title": "Allen's Dictionary of English Phrases — live with oneself",
+          "url": "https://content.fimsschools.com/academy.fims.org.pk/Allens%20Dictionary%20of%20English%20Phrases.pdf#page=1165"
+        }
+      ],
+      "term": "I couldn't live with myself.",
+      "who": "Сол Гудман"
+    }
+  ],
+  "clips": {
+    "i-couldnt-live-with-myself-t": {
+      "duration": 1.704,
+      "key": "i-couldnt-live-with-myself-t",
+      "location": [
+        5117184,
+        10224,
+        0.048
+      ],
+      "packed_sha256": "98bad953b4314f7aa000c99ad8a8d34eb6fc3f3075bd78d649b0f3cf6e45656b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4a733dd8abf53a0db29058ab6bea1a66653754f6190ab1cf94f2d1d13b98f4f1",
+      "text": "I couldn't live with myself.",
+      "text_sha256": "e9fdb538021a82da1a5afa130b288a5c3f407c1f57e6c7dba48b871484efc8c1",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "i-couldnt-live-with-myself-x": {
+      "duration": 3.408,
+      "key": "i-couldnt-live-with-myself-x",
+      "location": [
+        5127408,
+        20448,
+        0.048
+      ],
+      "packed_sha256": "0f508818b9eb15b48e06bb9f0bbf62b68a6dcb114a0873651ec5c4d85f097e2d",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "d165cfc974580449d2a59353f335dc8fb64985d035fa10b461cad2eae708a605",
+      "text": "I couldn't live with myself if I blamed a colleague for my mistake.",
+      "text_sha256": "fd6b0a6b1e4c3e042df1fe61707059b4a9bd26dffb2621c38a716bca3a3e8587",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-show-so-much-promise-with-both-t": {
+      "duration": 2.232,
+      "key": "you-show-so-much-promise-with-both-t",
+      "location": [
+        5075712,
+        13392,
+        0.048
+      ],
+      "packed_sha256": "5bb700873fd208a69e347a63d607f4bf9b29e7bf989621d17f5bf410482398a0",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "b2bb6c1376c37ed6ec5f24a7b3b729107f33769713f9d81a582a4093d946c637",
+      "text": "You show so much promise with both.",
+      "text_sha256": "cc0c4969aaf94dea179601c6056797dc161ac99e5401c660a32017afa3481c96",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-show-so-much-promise-with-both-x": {
+      "duration": 4.68,
+      "key": "you-show-so-much-promise-with-both-x",
+      "location": [
+        5089104,
+        28080,
+        0.048
+      ],
+      "packed_sha256": "50b0e80966c3b7f93795d07b92ff00c3c65030204e9e2191b60e7ce2e979336b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "700b277a1ecc4d17296afae221e347d4a40e1f24706dfa349c51e6230853fd87",
+      "text": "Your first few sketches show real promise. Have you thought about taking an art class?",
+      "text_sha256": "43511c49544cd9e1e072eccf434545d57e02e7763a46b126e7f51f0467caed64",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-15",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}

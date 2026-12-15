@@ -2044,6 +2044,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "i-couldnt-live-with-myself-t": {
+      "duration": 1.704,
+      "edge_tts": "7.3.1",
+      "key": "i-couldnt-live-with-myself-t",
+      "ledger": "data/daily/2026-12-15-bbapp.json",
+      "location": [
+        5117184,
+        10224,
+        0.048
+      ],
+      "packed_sha256": "98bad953b4314f7aa000c99ad8a8d34eb6fc3f3075bd78d649b0f3cf6e45656b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4a733dd8abf53a0db29058ab6bea1a66653754f6190ab1cf94f2d1d13b98f4f1",
+      "signature": "bc6a805f683d874ac2a672c0e956d14b96c2be0acea9db49396d77b4d3f4af40",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I couldn't live with myself.",
+      "text_sha256": "e9fdb538021a82da1a5afa130b288a5c3f407c1f57e6c7dba48b871484efc8c1",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "i-couldnt-live-with-myself-x": {
+      "duration": 3.408,
+      "edge_tts": "7.3.1",
+      "key": "i-couldnt-live-with-myself-x",
+      "ledger": "data/daily/2026-12-15-bbapp.json",
+      "location": [
+        5127408,
+        20448,
+        0.048
+      ],
+      "packed_sha256": "0f508818b9eb15b48e06bb9f0bbf62b68a6dcb114a0873651ec5c4d85f097e2d",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "d165cfc974580449d2a59353f335dc8fb64985d035fa10b461cad2eae708a605",
+      "signature": "36c9a5f192e7e15240fe107806485768bbca45ccb7614f4aab8cb2ec6fb2ea96",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I couldn't live with myself if I blamed a colleague for my mistake.",
+      "text_sha256": "fd6b0a6b1e4c3e042df1fe61707059b4a9bd26dffb2621c38a716bca3a3e8587",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "i-hope-you-know-that-t": {
       "duration": 1.152,
       "edge_tts": "7.3.1",
@@ -6105,6 +6147,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "I sat down for a minute to let the news sink in.",
       "text_sha256": "7c088190e3cf2426c8f32558784309711f2d723aca4242aaad7a3842fa07adc1",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-show-so-much-promise-with-both-t": {
+      "duration": 2.232,
+      "edge_tts": "7.3.1",
+      "key": "you-show-so-much-promise-with-both-t",
+      "ledger": "data/daily/2026-12-15-bbapp.json",
+      "location": [
+        5075712,
+        13392,
+        0.048
+      ],
+      "packed_sha256": "5bb700873fd208a69e347a63d607f4bf9b29e7bf989621d17f5bf410482398a0",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "b2bb6c1376c37ed6ec5f24a7b3b729107f33769713f9d81a582a4093d946c637",
+      "signature": "b129ca780c6e80fe34a927c1df447f9b7d8acef588d0367ea824fb2229d9a69b",
+      "source": "Microsoft-Edge-TTS",
+      "text": "You show so much promise with both.",
+      "text_sha256": "cc0c4969aaf94dea179601c6056797dc161ac99e5401c660a32017afa3481c96",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-show-so-much-promise-with-both-x": {
+      "duration": 4.68,
+      "edge_tts": "7.3.1",
+      "key": "you-show-so-much-promise-with-both-x",
+      "ledger": "data/daily/2026-12-15-bbapp.json",
+      "location": [
+        5089104,
+        28080,
+        0.048
+      ],
+      "packed_sha256": "50b0e80966c3b7f93795d07b92ff00c3c65030204e9e2191b60e7ce2e979336b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "700b277a1ecc4d17296afae221e347d4a40e1f24706dfa349c51e6230853fd87",
+      "signature": "318b1ba4a4e01fee4b0f59b2968559857e75d4ef4235e687c13baac9f3877ef9",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Your first few sketches show real promise. Have you thought about taking an art class?",
+      "text_sha256": "43511c49544cd9e1e072eccf434545d57e02e7763a46b126e7f51f0467caed64",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
