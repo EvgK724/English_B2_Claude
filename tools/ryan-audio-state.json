@@ -45017,6 +45017,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "look-back-t": {
+          "duration": 0.816,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "2c9a72a6df3a4ead11b99c9dd7224e5cb7d56f11c059b7d967d05164b82acc0d",
+          "packed_sha256": "8c22b9281cef0c3d15a38e58be99ef0b10dac470e1a5122cd5c7a2ee489b6a4b",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "0837d77cfb08e68a100cbca2d166b2b995d8dcadd846b23acfb689a5003a36bf",
+          "signature": "5d96c3271cf591bc6879a0d28c8a7052a977a0ddb2e08bed676e2e36d30e0bb0",
+          "source": "Microsoft-Edge-TTS",
+          "text": "look back",
+          "text_sha256": "2c9a72a6df3a4ead11b99c9dd7224e5cb7d56f11c059b7d967d05164b82acc0d",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "look-back-x": {
+          "duration": 4.8,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "e7c6af795e9e881969e8094d58c22c1534be4665d62f5ebd0d43f863a1b4d815",
+          "packed_sha256": "ff07477dc6f0dbb16a8a2115efb9bff12ba391b128e4fa40c8847ba3d740444b",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "67dae37d160c15971e504b6a2e2b1329e9a44ff7808f78f5ed49004f7f0e3a9f",
+          "signature": "10b67ceb85e39ab84464c764423c6518de8e4140756f8aa07399f04791f0664c",
+          "source": "Microsoft-Edge-TTS",
+          "text": "When I look back on my first week at work, I realise how much my colleagues helped me.",
+          "text_sha256": "e7c6af795e9e881969e8094d58c22c1534be4665d62f5ebd0d43f863a1b4d815",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "look-forward-to-t": {
           "duration": 1.128,
           "edge_tts": "7.3.1",

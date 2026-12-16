@@ -1,0 +1,74 @@
+{
+  "batch_sha256": "c35111212d02e582ca9a2097f6fa02efa017acf979d87bab6dcea359e00f57d7",
+  "cards": [
+    {
+      "added": "2026-12-16",
+      "au": 1,
+      "ex": "When I look back on my first week at work, I realise how much my colleagues helped me.",
+      "exru": "Когда я вспоминаю свою первую неделю на работе, я понимаю, как сильно мне помогли коллеги.",
+      "id": "look-back",
+      "ipa": "/ˌlʊk ˈbæk/ · looked back · looked back",
+      "note": "Когда речь о конкретном периоде, скажите look back on that summer. Если пропустить on, получится ошибка. У remember другое управление: I remember that summer.",
+      "pos": "phrasal verb · непереходный · неразделяемый",
+      "ru": "вспоминать прошлое, мысленно возвращаться к чему-либо",
+      "sources": [
+        {
+          "evidence": "The B2 entry covers reflecting on the past, both on its own and with on before the event or period.",
+          "title": "LOOK BACK | definition in the Cambridge Learner’s Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/look-back",
+          "verified_on": "2026-12-16"
+        },
+        {
+          "evidence": "In the memory sense, a time or experience can follow remember as its direct object.",
+          "title": "REMEMBER | definition in the Cambridge Learner’s Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/remember",
+          "verified_on": "2026-12-16"
+        }
+      ],
+      "term": "look back"
+    }
+  ],
+  "clips": {
+    "look-back-t": {
+      "duration": 0.816,
+      "key": "look-back-t",
+      "location": [
+        4362768,
+        4896,
+        0.096
+      ],
+      "packed_sha256": "8c22b9281cef0c3d15a38e58be99ef0b10dac470e1a5122cd5c7a2ee489b6a4b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "0837d77cfb08e68a100cbca2d166b2b995d8dcadd846b23acfb689a5003a36bf",
+      "text": "look back",
+      "text_sha256": "2c9a72a6df3a4ead11b99c9dd7224e5cb7d56f11c059b7d967d05164b82acc0d",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "look-back-x": {
+      "duration": 4.8,
+      "key": "look-back-x",
+      "location": [
+        4367664,
+        28800,
+        0.12
+      ],
+      "packed_sha256": "ff07477dc6f0dbb16a8a2115efb9bff12ba391b128e4fa40c8847ba3d740444b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "67dae37d160c15971e504b6a2e2b1329e9a44ff7808f78f5ed49004f7f0e3a9f",
+      "text": "When I look back on my first week at work, I realise how much my colleagues helped me.",
+      "text_sha256": "e7c6af795e9e881969e8094d58c22c1534be4665d62f5ebd0d43f863a1b4d815",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-16",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
