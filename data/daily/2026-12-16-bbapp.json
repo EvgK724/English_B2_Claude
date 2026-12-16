@@ -1,0 +1,152 @@
+{
+  "batch_sha256": "ab2744d5d79b4ba76c431765f80e64ebd719c6588d9d0442cd3c00c58dcb75ba",
+  "cards": [
+    {
+      "added": "2026-12-16",
+      "au": 1,
+      "ex": "We had to think outside the box to fit six desks into that tiny room.",
+      "exru": "Чтобы уместить шесть письменных столов в такой маленькой комнате, нам пришлось придумать нестандартное решение.",
+      "id": "just-think-outside-the-box-here",
+      "note": "Уолт просит Джесси придумать другой подход. Think outside the box говорят, когда привычные решения не годятся. Here означает «в этой ситуации». В выражении перед box нужен артикль the.",
+      "reg": "разговорная идиома, часто звучит и на работе",
+      "ru": "Попробуй подойти к этому нестандартно.",
+      "sources": [
+        {
+          "episode": "S01E06 Crazy Handful of Nothin'",
+          "locator": "Production #105, printed p. 17, scene 20, Walt and Jesse at the RV. The draft has the idiom without the opening Just or final here.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "George Mastras, Breaking Bad, “Crazy Handful of Nothin’” — final draft, November 12, 2007",
+          "url": "https://www.scribd.com/document/510484619/1x06-Crazy-Handful-of-Nothin-George-Mastras-11-12-2007"
+        },
+        {
+          "episode": "S01E06 Crazy Handful of Nothin'",
+          "locator": "PDF p. 17, cue 175, 00:17:01.229–00:17:03.689. Walt asks Jesse to think more imaginatively. The card follows the aired line.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "8FLiX — Breaking Bad, “Crazy Handful of Nothin’”, timed English dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-1-06-Crazy-Handful-of-Nothin.pdf#page=17"
+        },
+        {
+          "locator": "Idiom entry, meaning to approach a problem imaginatively.",
+          "title": "Cambridge Dictionary — think outside the box",
+          "url": "https://dictionary.cambridge.org/dictionary/english/think-outside-the-box"
+        }
+      ],
+      "term": "Just think outside the box here.",
+      "who": "Уолтер Уайт"
+    },
+    {
+      "added": "2026-12-16",
+      "au": 1,
+      "ex": "I'll level with you. I haven't even started packing.",
+      "exru": "Скажу тебе честно. Я ещё даже не начал собирать вещи.",
+      "id": "im-gonna-level-with-you-maam",
+      "note": "Полицейский готовит Скайлер к откровенному разговору. Level with someone значит «сказать кому-то всё как есть». Перед собеседником нужен предлог with. Gonna — разговорное going to, а ma’am — вежливое обращение к женщине.",
+      "reg": "разговорная фраза с вежливым обращением",
+      "ru": "Скажу вам прямо, мэм.",
+      "sources": [
+        {
+          "episode": "S03E03 I.F.T.",
+          "locator": "Printed p. 13 (PDF p. 14). Policeman, marked discreet, addresses Skyler beside the living area. The draft ends the sentence after you.",
+          "short_excerpt": true,
+          "speaker": "Policeman",
+          "title": "George Mastras, Breaking Bad #303, “I.F.T.” — writer’s draft, August 26, 2009",
+          "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-303-i-f-t-2010.pdf?v=1745342671#page=14"
+        },
+        {
+          "episode": "S03E03 I.F.T.",
+          "locator": "PDF p. 15, cue 156, 00:13:58.212–00:13:59.756. After Skyler declines to step outside, the officer adds the address ma’am in the aired line.",
+          "short_excerpt": true,
+          "speaker": "Policeman",
+          "title": "8FLiX — Breaking Bad, “I.F.T.”, timed English dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-03-I-F-T.pdf#page=15"
+        },
+        {
+          "locator": "Informal phrasal verb, telling someone the truth.",
+          "title": "Cambridge Dictionary — level with someone",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/level-with"
+        }
+      ],
+      "term": "I'm gonna level with you, ma'am.",
+      "who": "Полицейский, который беседует со Скайлер"
+    }
+  ],
+  "clips": {
+    "im-gonna-level-with-you-maam-t": {
+      "duration": 1.536,
+      "key": "im-gonna-level-with-you-maam-t",
+      "location": [
+        5182704,
+        9216,
+        0.048
+      ],
+      "packed_sha256": "1c060727cdd706de24f8532c1b21790b5427e4e130a66454e17d383f05d0d0b3",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "5b1b83594ac61cbcecb8a9050bf3295233423f3e166b25bd914fe069110c3111",
+      "text": "I'm gonna level with you, ma'am.",
+      "text_sha256": "aa3b3e0554b57521d053bbed78a4bc43ba5be4fa4f6127104e7b6ce1a8d0c02c",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "im-gonna-level-with-you-maam-x": {
+      "duration": 2.952,
+      "key": "im-gonna-level-with-you-maam-x",
+      "location": [
+        5191920,
+        17712,
+        0.048
+      ],
+      "packed_sha256": "ac41f321bb585657b14186968f0ab3f31cacd005d15b72ec7252733c9ed325f5",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "fb1c742922d77c35ebe836b1f71f07b2270eae17587b49a7890056add2d808df",
+      "text": "I'll level with you. I haven't even started packing.",
+      "text_sha256": "36dc03642157e2e1704545e86fe25d9a7a933bd1aa67219385c3edd232c84bac",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "just-think-outside-the-box-here-t": {
+      "duration": 1.776,
+      "key": "just-think-outside-the-box-here-t",
+      "location": [
+        5147856,
+        10656,
+        0.048
+      ],
+      "packed_sha256": "543f262779f560fb8acf2293187d634dc91f49416034bbcb015ccebbd788484e",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "34a2e46e7008cd43fe8210a26617c560ba139744f3a3123c8bfbceedae16ee2b",
+      "text": "Just think outside the box here.",
+      "text_sha256": "b97186440235d6d3938dd87d94e048972d855047e987900adfe857a257c16ac9",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "just-think-outside-the-box-here-x": {
+      "duration": 4.032,
+      "key": "just-think-outside-the-box-here-x",
+      "location": [
+        5158512,
+        24192,
+        0.048
+      ],
+      "packed_sha256": "d83cbdb8c7541c85ad0f2c08e3b2e1a2047781a68bfddf9abc14b895a033add1",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "b9df29bbe353c9c04eff672594e2b942eea1df40c262782788cc1509cc1cce3f",
+      "text": "We had to think outside the box to fit six desks into that tiny room.",
+      "text_sha256": "f071a3785fd18372d8ed2bd1ca421ba499066d593358965d4d5276e1e9971b82",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-16",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}

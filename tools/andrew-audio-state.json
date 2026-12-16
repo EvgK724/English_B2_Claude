@@ -2448,6 +2448,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "im-gonna-level-with-you-maam-t": {
+      "duration": 1.536,
+      "edge_tts": "7.3.1",
+      "key": "im-gonna-level-with-you-maam-t",
+      "ledger": "data/daily/2026-12-16-bbapp.json",
+      "location": [
+        5182704,
+        9216,
+        0.048
+      ],
+      "packed_sha256": "1c060727cdd706de24f8532c1b21790b5427e4e130a66454e17d383f05d0d0b3",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "5b1b83594ac61cbcecb8a9050bf3295233423f3e166b25bd914fe069110c3111",
+      "signature": "e004a82b91176cd181b39bc1cae1ea0dc0358efd51dff66d91a23fd0cbde286e",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I'm gonna level with you, ma'am.",
+      "text_sha256": "aa3b3e0554b57521d053bbed78a4bc43ba5be4fa4f6127104e7b6ce1a8d0c02c",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "im-gonna-level-with-you-maam-x": {
+      "duration": 2.952,
+      "edge_tts": "7.3.1",
+      "key": "im-gonna-level-with-you-maam-x",
+      "ledger": "data/daily/2026-12-16-bbapp.json",
+      "location": [
+        5191920,
+        17712,
+        0.048
+      ],
+      "packed_sha256": "ac41f321bb585657b14186968f0ab3f31cacd005d15b72ec7252733c9ed325f5",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "fb1c742922d77c35ebe836b1f71f07b2270eae17587b49a7890056add2d808df",
+      "signature": "67aa69818c60ab1c947bb3f203d2ab11d5c2ebdd27d762e80f30cb3d5873fdea",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I'll level with you. I haven't even started packing.",
+      "text_sha256": "36dc03642157e2e1704545e86fe25d9a7a933bd1aa67219385c3edd232c84bac",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "im-just-not-buying-it-t": {
       "duration": 1.224,
       "edge_tts": "7.3.1",
@@ -3069,6 +3111,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "If you need a hand with the report, just say the word.",
       "text_sha256": "e5ec98e0f160e3c89559fb3fd986d11078e97abb60b6619fa20087e54c356148",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "just-think-outside-the-box-here-t": {
+      "duration": 1.776,
+      "edge_tts": "7.3.1",
+      "key": "just-think-outside-the-box-here-t",
+      "ledger": "data/daily/2026-12-16-bbapp.json",
+      "location": [
+        5147856,
+        10656,
+        0.048
+      ],
+      "packed_sha256": "543f262779f560fb8acf2293187d634dc91f49416034bbcb015ccebbd788484e",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "34a2e46e7008cd43fe8210a26617c560ba139744f3a3123c8bfbceedae16ee2b",
+      "signature": "6e3b0d5baae56b3a4dbc3b32d001b2986ca48bd739cb32ef1f138be5d8fb958f",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Just think outside the box here.",
+      "text_sha256": "b97186440235d6d3938dd87d94e048972d855047e987900adfe857a257c16ac9",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "just-think-outside-the-box-here-x": {
+      "duration": 4.032,
+      "edge_tts": "7.3.1",
+      "key": "just-think-outside-the-box-here-x",
+      "ledger": "data/daily/2026-12-16-bbapp.json",
+      "location": [
+        5158512,
+        24192,
+        0.048
+      ],
+      "packed_sha256": "d83cbdb8c7541c85ad0f2c08e3b2e1a2047781a68bfddf9abc14b895a033add1",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "b9df29bbe353c9c04eff672594e2b942eea1df40c262782788cc1509cc1cce3f",
+      "signature": "bcd22a61f31672a9c79348893b8faa3b549489b48e56b687065f4af8eb06fa7e",
+      "source": "Microsoft-Edge-TTS",
+      "text": "We had to think outside the box to fit six desks into that tiny room.",
+      "text_sha256": "f071a3785fd18372d8ed2bd1ca421ba499066d593358965d4d5276e1e9971b82",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
