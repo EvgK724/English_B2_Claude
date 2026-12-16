@@ -1,0 +1,81 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-16",
+        "au": 1,
+        "ex": "We had to think outside the box to fit six desks into that tiny room.",
+        "exru": "Чтобы уместить шесть письменных столов в такой маленькой комнате, нам пришлось придумать нестандартное решение.",
+        "id": "just-think-outside-the-box-here",
+        "note": "Уолт просит Джесси придумать другой подход. Think outside the box говорят, когда привычные решения не годятся. Here означает «в этой ситуации». В выражении перед box нужен артикль the.",
+        "reg": "разговорная идиома, часто звучит и на работе",
+        "ru": "Попробуй подойти к этому нестандартно.",
+        "sources": [
+          {
+            "episode": "S01E06 Crazy Handful of Nothin'",
+            "locator": "Production #105, printed p. 17, scene 20, Walt and Jesse at the RV. The draft has the idiom without the opening Just or final here.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "George Mastras, Breaking Bad, “Crazy Handful of Nothin’” — final draft, November 12, 2007",
+            "url": "https://www.scribd.com/document/510484619/1x06-Crazy-Handful-of-Nothin-George-Mastras-11-12-2007"
+          },
+          {
+            "episode": "S01E06 Crazy Handful of Nothin'",
+            "locator": "PDF p. 17, cue 175, 00:17:01.229–00:17:03.689. Walt asks Jesse to think more imaginatively. The card follows the aired line.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "8FLiX — Breaking Bad, “Crazy Handful of Nothin’”, timed English dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-1-06-Crazy-Handful-of-Nothin.pdf#page=17"
+          },
+          {
+            "locator": "Idiom entry, meaning to approach a problem imaginatively.",
+            "title": "Cambridge Dictionary — think outside the box",
+            "url": "https://dictionary.cambridge.org/dictionary/english/think-outside-the-box"
+          }
+        ],
+        "term": "Just think outside the box here.",
+        "who": "Уолтер Уайт"
+      },
+      {
+        "added": "2026-12-16",
+        "au": 1,
+        "ex": "I'll level with you. I haven't even started packing.",
+        "exru": "Скажу тебе честно. Я ещё даже не начал собирать вещи.",
+        "id": "im-gonna-level-with-you-maam",
+        "note": "Полицейский готовит Скайлер к откровенному разговору. Level with someone значит «сказать кому-то всё как есть». Перед собеседником нужен предлог with. Gonna — разговорное going to, а ma’am — вежливое обращение к женщине.",
+        "reg": "разговорная фраза с вежливым обращением",
+        "ru": "Скажу вам прямо, мэм.",
+        "sources": [
+          {
+            "episode": "S03E03 I.F.T.",
+            "locator": "Printed p. 13 (PDF p. 14). Policeman, marked discreet, addresses Skyler beside the living area. The draft ends the sentence after you.",
+            "short_excerpt": true,
+            "speaker": "Policeman",
+            "title": "George Mastras, Breaking Bad #303, “I.F.T.” — writer’s draft, August 26, 2009",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-303-i-f-t-2010.pdf?v=1745342671#page=14"
+          },
+          {
+            "episode": "S03E03 I.F.T.",
+            "locator": "PDF p. 15, cue 156, 00:13:58.212–00:13:59.756. After Skyler declines to step outside, the officer adds the address ma’am in the aired line.",
+            "short_excerpt": true,
+            "speaker": "Policeman",
+            "title": "8FLiX — Breaking Bad, “I.F.T.”, timed English dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-03-I-F-T.pdf#page=15"
+          },
+          {
+            "locator": "Informal phrasal verb, telling someone the truth.",
+            "title": "Cambridge Dictionary — level with someone",
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/level-with"
+          }
+        ],
+        "term": "I'm gonna level with you, ma'am.",
+        "who": "Полицейский, который беседует со Скайлер"
+      }
+    ],
+    "date": "2026-12-16"
+  },
+  "batch_sha256": "ab2744d5d79b4ba76c431765f80e64ebd719c6588d9d0442cd3c00c58dcb75ba",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-16T03:14:54.358295Z"
+}
