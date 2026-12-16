@@ -1,0 +1,37 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-16",
+        "au": 1,
+        "ex": "When I look back on my first week at work, I realise how much my colleagues helped me.",
+        "exru": "Когда я вспоминаю свою первую неделю на работе, я понимаю, как сильно мне помогли коллеги.",
+        "id": "look-back",
+        "ipa": "/ˌlʊk ˈbæk/ · looked back · looked back",
+        "note": "Когда речь о конкретном периоде, скажите look back on that summer. Если пропустить on, получится ошибка. У remember другое управление: I remember that summer.",
+        "pos": "phrasal verb · непереходный · неразделяемый",
+        "ru": "вспоминать прошлое, мысленно возвращаться к чему-либо",
+        "sources": [
+          {
+            "evidence": "The B2 entry covers reflecting on the past, both on its own and with on before the event or period.",
+            "title": "LOOK BACK | definition in the Cambridge Learner’s Dictionary",
+            "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/look-back",
+            "verified_on": "2026-12-16"
+          },
+          {
+            "evidence": "In the memory sense, a time or experience can follow remember as its direct object.",
+            "title": "REMEMBER | definition in the Cambridge Learner’s Dictionary",
+            "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/remember",
+            "verified_on": "2026-12-16"
+          }
+        ],
+        "term": "look back"
+      }
+    ],
+    "date": "2026-12-16"
+  },
+  "batch_sha256": "c35111212d02e582ca9a2097f6fa02efa017acf979d87bab6dcea359e00f57d7",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-16T06:37:55.411966Z"
+}
