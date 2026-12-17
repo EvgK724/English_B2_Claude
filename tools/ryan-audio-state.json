@@ -46216,6 +46216,36 @@
           "text_sha256": "c9b4eafa64e2bbec32ed371e7d13352d0ab88578d986aaa28cd9ff6332b052fb",
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
+        },
+        "wrap-up-t": {
+          "duration": 0.72,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "7a194905102cecf5e683328d1a3af513ae25cc962debdcf829bc9b744a4ab056",
+          "packed_sha256": "135a5a1eac6fc268300d1fd49062af86e49459ca8997a035a3b497ce96464535",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "e8ea2226d9b4136efeceefa956e140e19b59c35d2eb11e598e11fd057de3c310",
+          "signature": "fd20c3d84d6a9185f9c19cfee51c079868ecc21e56382221574c88f002df8599",
+          "source": "Microsoft-Edge-TTS",
+          "text": "wrap up",
+          "text_sha256": "7a194905102cecf5e683328d1a3af513ae25cc962debdcf829bc9b744a4ab056",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "wrap-up-x": {
+          "duration": 3.432,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "c0b8f0568d19eadfb253c84ad2e6ad4a37bc41a1d12ebfe7580fc530844524a6",
+          "packed_sha256": "b6001f91aae6254574c88bf90c3a2e72aab15f1adca7ea6487d1449273eed96a",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "bf4e4d15dcfca4132fe4de0884a36710e25082bcf3a5b8a176c95fddf628c912",
+          "signature": "d7a91e924632a6f87dace53adf72db60be69a1a8df1161d8e060b1b943813ff5",
+          "source": "Microsoft-Edge-TTS",
+          "text": "We wrapped up the meeting by choosing a date for the next workshop.",
+          "text_sha256": "c0b8f0568d19eadfb253c84ad2e6ad4a37bc41a1d12ebfe7580fc530844524a6",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
         }
       }
     },

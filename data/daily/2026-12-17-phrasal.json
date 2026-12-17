@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "2e4b03db0caeeb73e64873c4d6b5b15eac42b43c67c77871e2c61c093685087c",
+  "cards": [
+    {
+      "added": "2026-12-17",
+      "au": 1,
+      "ex": "We wrapped up the meeting by choosing a date for the next workshop.",
+      "exru": "Мы завершили встречу, выбрав дату следующего семинара.",
+      "id": "wrap-up",
+      "ipa": "/ˌræp ˈʌp/ · wrapped up · wrapped up",
+      "note": "В разговоре можно сказать wrap up the meeting или wrap the meeting up. С местоимением говорят wrap it up. Порядок wrap up it ошибочен. Wrap up означает «завершить», а sum up — «кратко изложить главное».",
+      "pos": "phrasal verb · переходный · разделяемый",
+      "ru": "завершить встречу, обсуждение или работу",
+      "sources": [
+        {
+          "evidence": "The FINISH sense covers bringing an activity to a successful end. The entry lists the UK pronunciation of wrap and its doubled-p verb forms.",
+          "title": "WRAP STH UP definition | Cambridge Learner’s Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/wrap-sth-up",
+          "verified_on": "2026-12-17"
+        },
+        {
+          "evidence": "The informal transitive sense applies to meetings and agreements. The entry illustrates a pronoun before up.",
+          "title": "wrap up phrasal verb | Oxford Advanced Learner’s Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/wrap-up",
+          "verified_on": "2026-12-17"
+        },
+        {
+          "evidence": "The B2 sense is about stating the main points briefly.",
+          "title": "SUM (STH/SB) UP definition | Cambridge Learner’s Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/sum-sth-sb-up?q=sum-up",
+          "verified_on": "2026-12-17"
+        }
+      ],
+      "term": "wrap up"
+    }
+  ],
+  "clips": {
+    "wrap-up-t": {
+      "duration": 0.72,
+      "key": "wrap-up-t",
+      "location": [
+        4396464,
+        4320,
+        0.12
+      ],
+      "packed_sha256": "135a5a1eac6fc268300d1fd49062af86e49459ca8997a035a3b497ce96464535",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "e8ea2226d9b4136efeceefa956e140e19b59c35d2eb11e598e11fd057de3c310",
+      "text": "wrap up",
+      "text_sha256": "7a194905102cecf5e683328d1a3af513ae25cc962debdcf829bc9b744a4ab056",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "wrap-up-x": {
+      "duration": 3.432,
+      "key": "wrap-up-x",
+      "location": [
+        4400784,
+        20592,
+        0.12
+      ],
+      "packed_sha256": "b6001f91aae6254574c88bf90c3a2e72aab15f1adca7ea6487d1449273eed96a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "bf4e4d15dcfca4132fe4de0884a36710e25082bcf3a5b8a176c95fddf628c912",
+      "text": "We wrapped up the meeting by choosing a date for the next workshop.",
+      "text_sha256": "c0b8f0568d19eadfb253c84ad2e6ad4a37bc41a1d12ebfe7580fc530844524a6",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-17",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
