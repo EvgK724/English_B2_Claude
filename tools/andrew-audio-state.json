@@ -1766,6 +1766,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "honey-we-have-been-over-this-t": {
+      "duration": 1.92,
+      "edge_tts": "7.3.1",
+      "key": "honey-we-have-been-over-this-t",
+      "ledger": "data/daily/2026-12-17-bbapp.json",
+      "location": [
+        5209632,
+        11520,
+        0.048
+      ],
+      "packed_sha256": "b3afcd3cf5006a889ee540bee8eae0fbd2fac1b5133bb7785ff3d513a7a42b62",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "0d37bd4b81b1b4cc2f2579cc0058e2cb885a26a26fe9b2ba2cb1a1ce73161df7",
+      "signature": "d04c7a1b3e9021099a4fe043018ccea62ef6f07c83dad2a8f8c05f1d0ffffd25",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Honey, we have been over this.",
+      "text_sha256": "38169829096c1c6586d24e25f569555a6f5cc56151b733a09abfbf3603dfea45",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "honey-we-have-been-over-this-x": {
+      "duration": 3.264,
+      "edge_tts": "7.3.1",
+      "key": "honey-we-have-been-over-this-x",
+      "ledger": "data/daily/2026-12-17-bbapp.json",
+      "location": [
+        5221152,
+        19584,
+        0.048
+      ],
+      "packed_sha256": "2b2e1613514cd746c71ee40c2bf8f4fbb9eea26b7da6e569a0293f26e84fd120",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "fa26acf5808d903064c23875d9707a667f3622b716a4d77dba190822da1ccd21",
+      "signature": "b8376394fd3566f2940c305c661542fadf0ee31f90ca9bbdb2125328d5489627",
+      "source": "Microsoft-Edge-TTS",
+      "text": "We've been over this twice, but I can show you the route again.",
+      "text_sha256": "a5f8377cc7adfae9d0c5be80770eabf2c076ec65e66b4eabdf2f07178ea0d012",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "how-come-t": {
       "baseline_parameters_verified": false,
       "location": [
@@ -4193,6 +4235,48 @@
       "source": "reviewed-existing-Andrew-baseline",
       "text": "She turned down the offer because she wanted to come back on her own terms.",
       "text_sha256": "e644bc8f92942ec337413da8a41a68391fc6ca9ebffaea847ab2f4a8baf86c96",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "please-give-my-best-wishes-to-your-husband-t": {
+      "duration": 2.184,
+      "edge_tts": "7.3.1",
+      "key": "please-give-my-best-wishes-to-your-husband-t",
+      "ledger": "data/daily/2026-12-17-bbapp.json",
+      "location": [
+        5240736,
+        13104,
+        0.048
+      ],
+      "packed_sha256": "4f8b51272f1d5b07e1b761a4b71700755069d17aeac0512168ebbf4049684e33",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "54a8f6c5be2252efcdc9dd9c2dbf003791ceb733c0c5cc5b2fe8da8a085f6293",
+      "signature": "9ea54439f21eea9bb067d9c78966690d75878f2b6b157f9a5df2a660f3cec516",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Please give my best wishes to your husband.",
+      "text_sha256": "803b9368cdc0d785b1c1f2c6565426b74041846f55aa6925c6780c21c7882c68",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "please-give-my-best-wishes-to-your-husband-x": {
+      "duration": 3.888,
+      "edge_tts": "7.3.1",
+      "key": "please-give-my-best-wishes-to-your-husband-x",
+      "ledger": "data/daily/2026-12-17-bbapp.json",
+      "location": [
+        5253840,
+        23328,
+        0.048
+      ],
+      "packed_sha256": "7063854c179481b093dff5f97e964cfd83925391c46a91c792e43290d4d8b30b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "700b6c1646e0ff872ed37962a90e99380951b0db05d65fb11ef96c258b195ea3",
+      "signature": "3e233e3d3bdfcf10b58b6c0b903133527c3e67cd4ea2144dedbb8da76cbb64c7",
+      "source": "Microsoft-Edge-TTS",
+      "text": "If you see Marta at the school reunion, please give her my best wishes.",
+      "text_sha256": "4cebe33af3f05c4613860baaaed855b12f65280fd370f1562b210aba5e084d58",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
