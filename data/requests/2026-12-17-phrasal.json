@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-17",
+        "au": 1,
+        "ex": "We wrapped up the meeting by choosing a date for the next workshop.",
+        "exru": "Мы завершили встречу, выбрав дату следующего семинара.",
+        "id": "wrap-up",
+        "ipa": "/ˌræp ˈʌp/ · wrapped up · wrapped up",
+        "note": "В разговоре можно сказать wrap up the meeting или wrap the meeting up. С местоимением говорят wrap it up. Порядок wrap up it ошибочен. Wrap up означает «завершить», а sum up — «кратко изложить главное».",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "завершить встречу, обсуждение или работу",
+        "sources": [
+          {
+            "evidence": "The FINISH sense covers bringing an activity to a successful end. The entry lists the UK pronunciation of wrap and its doubled-p verb forms.",
+            "title": "WRAP STH UP definition | Cambridge Learner’s Dictionary",
+            "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/wrap-sth-up",
+            "verified_on": "2026-12-17"
+          },
+          {
+            "evidence": "The informal transitive sense applies to meetings and agreements. The entry illustrates a pronoun before up.",
+            "title": "wrap up phrasal verb | Oxford Advanced Learner’s Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/wrap-up",
+            "verified_on": "2026-12-17"
+          },
+          {
+            "evidence": "The B2 sense is about stating the main points briefly.",
+            "title": "SUM (STH/SB) UP definition | Cambridge Learner’s Dictionary",
+            "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/sum-sth-sb-up?q=sum-up",
+            "verified_on": "2026-12-17"
+          }
+        ],
+        "term": "wrap up"
+      }
+    ],
+    "date": "2026-12-17"
+  },
+  "batch_sha256": "2e4b03db0caeeb73e64873c4d6b5b15eac42b43c67c77871e2c61c093685087c",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-17T06:14:45.872708Z"
+}
