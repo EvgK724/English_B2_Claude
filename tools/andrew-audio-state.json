@@ -5046,6 +5046,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "that-goes-double-for-me-t": {
+      "duration": 1.392,
+      "edge_tts": "7.3.1",
+      "key": "that-goes-double-for-me-t",
+      "ledger": "data/daily/2026-12-18-bbapp.json",
+      "location": [
+        5277168,
+        8352,
+        0.048
+      ],
+      "packed_sha256": "a9f4819d053d683304248192aa70abe7be7f80315df382a9bdc24ad9c6618fd2",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "551a9af0b6e245cc213a922d7ad7880e2303013219819a3bf34d1f1e84bd9e69",
+      "signature": "855accdd91082dd33619a7ed25f6d3e748c85a2da9cdd753eea766b33974bc5f",
+      "source": "Microsoft-Edge-TTS",
+      "text": "That goes double for me.",
+      "text_sha256": "47232c2755a1facfff6dc911bfff919490020edec0af4596131c1d20a27158cc",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "that-goes-double-for-me-x": {
+      "duration": 4.2,
+      "edge_tts": "7.3.1",
+      "key": "that-goes-double-for-me-x",
+      "ledger": "data/daily/2026-12-18-bbapp.json",
+      "location": [
+        5285520,
+        25200,
+        0.048
+      ],
+      "packed_sha256": "3c568137eb27b268da5d800fb0295dc0cdd71cbf876cb05a7064eac8ed12b709",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "c2e3d01747ea0ce21a8c2dac5e7f4eafb1459a3c0ec16b12fe7230b8e5f71e98",
+      "signature": "c579c9c94d082f9b8620d54479ea7b4c395bfa4570ee884e9c95e86618668252",
+      "source": "Microsoft-Edge-TTS",
+      "text": "We all need some sleep, and that goes double for you after your long flight.",
+      "text_sha256": "36b21535554d0a5739add6a41191d8828468855b8646175ca5aa788b71ce0010",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "thats-a-nice-color-on-you-t": {
       "duration": 1.368,
       "edge_tts": "7.3.1",
@@ -5127,6 +5169,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "You'll try again tomorrow? That's the spirit!",
       "text_sha256": "23e62ff43ee08f24d6190e00e6df7e33b63dbb4714c9ca4498297c13d687a8fe",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "thats-what-i-thought-youd-say-t": {
+      "duration": 1.536,
+      "edge_tts": "7.3.1",
+      "key": "thats-what-i-thought-youd-say-t",
+      "ledger": "data/daily/2026-12-18-bbapp.json",
+      "location": [
+        5310720,
+        9216,
+        0.048
+      ],
+      "packed_sha256": "3bd13e4f94a719555c349f8a03eebff17a0217abbc66118920758468e2131876",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4aec7fb3fc3c05b276a338a05218f3971eb9d8edcac91ba968e655682f6e0e45",
+      "signature": "3efe6e4529eb307e82c16f933e2a2e9807ecf555df29a1934b260a6db089cf4e",
+      "source": "Microsoft-Edge-TTS",
+      "text": "That's what I thought you'd say.",
+      "text_sha256": "59f10001db213f5b5fedacdb56282d6adbc4964276f4391de27c6e09b839120d",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "thats-what-i-thought-youd-say-x": {
+      "duration": 3.024,
+      "edge_tts": "7.3.1",
+      "key": "thats-what-i-thought-youd-say-x",
+      "ledger": "data/daily/2026-12-18-bbapp.json",
+      "location": [
+        5319936,
+        18144,
+        0.048
+      ],
+      "packed_sha256": "12d197a128473b21842dff3b82117703a48062bd84f655df823d5a922c8eca9d",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "c75982c664dd4cd4b275a4cd1d451bd6c89b72629dba560b6ec64eac5603d8fb",
+      "signature": "2cba1cfc88252196ab92bede7af75b94249be45530fef0a867defd1c870f1eff",
+      "source": "Microsoft-Edge-TTS",
+      "text": "You want the window seat? That's what I thought you'd say.",
+      "text_sha256": "1f92c5ba208bd862cd8227ddbd91585c12ada4acd4af6cc281e241549e9d295d",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
