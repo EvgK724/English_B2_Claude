@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-18",
+        "au": 1,
+        "ex": "At the start of the shift, Maya spelt out who would answer calls and who would greet visitors.",
+        "exru": "В начале смены Майя подробно объяснила, кто будет отвечать на звонки, а кто — встречать посетителей.",
+        "id": "spell-out",
+        "ipa": "/ˌspel ˈaʊt/ · spelt out · spelt out (также spelled out в обеих формах)",
+        "note": "О правилах можно сказать spell out the rules или spell the rules out. С местоимением говорят spell them out. Порядок spell out them ошибочен. Point out значит обратить внимание на факт, а spell out — объяснить его подробно.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "ясно и подробно объяснить что-либо",
+        "sources": [
+          {
+            "evidence": "The entry gives the sense of a detailed explanation, the British pronunciation of spell, and both spelt and spelled for the past tense and participle.",
+            "title": "SPELL STH OUT | Cambridge Learner’s Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/learner-english/spell-sth-out",
+            "verified_on": "2026-12-18"
+          },
+          {
+            "evidence": "The explanation sense takes an object. The examples show a pronoun before out and a question word introducing the information explained.",
+            "title": "spell out phrasal verb | Oxford Advanced Learner’s Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/spell-out",
+            "verified_on": "2026-12-18"
+          },
+          {
+            "evidence": "The information sense concerns drawing someone's attention to a fact.",
+            "title": "POINT (SOMETHING/SOMEONE) OUT | Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/point-out",
+            "verified_on": "2026-12-18"
+          }
+        ],
+        "term": "spell out"
+      }
+    ],
+    "date": "2026-12-18"
+  },
+  "batch_sha256": "fad2fb6f00cc9507a490fb90a232538adfaeebbf7f3ee39959e81a5a5e873ea1",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-18T06:52:20.733679Z"
+}
