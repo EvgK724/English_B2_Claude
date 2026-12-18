@@ -45813,6 +45813,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "spell-out-t": {
+          "duration": 0.936,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "50ccdcb8dc6f8acd1dba86b2c335e141e7f0322a463fc17922a725dd000db32f",
+          "packed_sha256": "83a7ab041d6f6c2ca2b8f92e5fad3f27d86b3d0d621f2b02e9f3dd3cc1c9336c",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "e65e140ecc87f6d52903fd580112854d8ab3f294529b112ed166af92cabad084",
+          "signature": "d784dbb94ef7e71407dee65f785de60a359b7bab39ff421568700a211e6c5f80",
+          "source": "Microsoft-Edge-TTS",
+          "text": "spell out",
+          "text_sha256": "50ccdcb8dc6f8acd1dba86b2c335e141e7f0322a463fc17922a725dd000db32f",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "spell-out-x": {
+          "duration": 5.04,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "c173ba5a119830a674fbb793e91d0f119787c21fe0e20c137459e9bdeb0b39ee",
+          "packed_sha256": "80945df4fa9a3862aaaf805dc1ce7e95e0ff2ee026e957c6f3c190fd8133a669",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "9c1f1c143177119521aa6b0cd6ac8c1b938f0e8bb628c288638e989542293d43",
+          "signature": "8d726073bf49fb55b66820c8ca9ca2a314b22ffc4db3c94343054755ca251cfa",
+          "source": "Microsoft-Edge-TTS",
+          "text": "At the start of the shift, Maya spelt out who would answer calls and who would greet visitors.",
+          "text_sha256": "c173ba5a119830a674fbb793e91d0f119787c21fe0e20c137459e9bdeb0b39ee",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "step-in-t": {
           "duration": 0.888,
           "edge_tts": "7.3.1",
