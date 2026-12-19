@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-19",
+        "au": 1,
+        "ex": "We tried the new microphone out in the empty hall before the guests arrived.",
+        "exru": "Мы опробовали новый микрофон в пустом зале до прихода гостей.",
+        "id": "try-out",
+        "ipa": "/ˌtraɪ ˈaʊt/ · tried out · tried out",
+        "note": "Можно сказать try out a microphone или try a microphone out. С местоимением говорят try it out. Порядок try out it ошибочен. Для примерки одежды используют try on, как в try on a jacket.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "опробовать что-либо, проверить в деле",
+        "sources": [
+          {
+            "evidence": "The B2 entry describes testing something by using it. The headword and equipment example show both positions for a noun object.",
+            "title": "TRY SOMETHING OUT | Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/try-out",
+            "verified_on": "2026-12-19"
+          },
+          {
+            "evidence": "The verb table gives /traɪ/ and lists tried as both the past simple and the past participle.",
+            "title": "try verb | Oxford Advanced Learner’s Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/try_1",
+            "verified_on": "2026-12-19"
+          },
+          {
+            "evidence": "This entry covers putting on clothes to check their fit or see whether you like them.",
+            "title": "TRY SOMETHING ON | Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/try-on",
+            "verified_on": "2026-12-19"
+          }
+        ],
+        "term": "try out"
+      }
+    ],
+    "date": "2026-12-19"
+  },
+  "batch_sha256": "a8f6c3b393c481b87af1f06bd27d64aaaf5fed59a019c3b4013e84d4ff5c36dc",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-19T06:06:48.314509Z"
+}
