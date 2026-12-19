@@ -1,0 +1,97 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-19",
+        "au": 1,
+        "ex": "We finally came to an understanding about who would pick the kids up from school.",
+        "exru": "Мы наконец договорились, кто будет забирать детей из школы.",
+        "id": "we-came-to-an-understanding",
+        "note": "Уолт объясняет Джесси, что они с Туко договорились, как будут работать. Оборот come to an understanding часто описывает устную договорённость. В этом выражении перед understanding нужен артикль an. Слово came показывает, что договорённость уже достигнута.",
+        "reg": "нейтральное, сдержанное",
+        "ru": "Мы договорились.",
+        "sources": [
+          {
+            "episode": "S01E07 A No-Rough-Stuff-Type Deal",
+            "locator": "Scene 9, printed p. 9 (PDF p. 12). Walt explains his agreement with Tuco to Jesse.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Peter Gould, Breaking Bad, “A No-Rough-Stuff-Type Deal” — final draft, November 26, 2007",
+            "url": "https://drive.google.com/file/d/1GjWczFDAZrcfIucN5OKQZr0-a_3O358u/view"
+          },
+          {
+            "episode": "S01E07 A No-Rough-Stuff-Type Deal",
+            "locator": "Cue 107, 00:06:54.498–00:06:59.168. Second sentence of Walt’s reply.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Subtitle Cat — Breaking Bad S01E07, English subtitles (Sujaidr)",
+            "url": "https://www.subtitlecat.com/subs/193/Breaking%20Bad%20s01e07%20720p.BRrip.Sujaidr.EN.html"
+          },
+          {
+            "episode": "S01E07 A No-Rough-Stuff-Type Deal",
+            "locator": "Walter answers Jesse’s question about making a deal with Tuco, just before Jesse objects.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Forever Dreaming — Breaking Bad, 1x07, A-No-Rough-Stuff-Type-Deal",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10051"
+          },
+          {
+            "locator": "Collocation for reaching an informal agreement.",
+            "title": "Cambridge Dictionary — come to an understanding",
+            "url": "https://dictionary.cambridge.org/dictionary/english/come-to-an-understanding"
+          }
+        ],
+        "term": "We came to an understanding.",
+        "who": "Уолтер Уайт"
+      },
+      {
+        "added": "2026-12-19",
+        "au": 1,
+        "ex": "Do you happen to know when the last train leaves?",
+        "exru": "Вы случайно не знаете, когда отправляется последний поезд?",
+        "id": "do-you-happen-to-have-a-receipt",
+        "note": "Владелец магазина спрашивает Скайлер, есть ли у неё чек. Оборот Do you happen to…? смягчает вопрос и допускает, что нужной вещи или информации у собеседника может не быть. После happen ставят to и глагол в начальной форме.",
+        "reg": "вежливое, нейтральное",
+        "ru": "У вас случайно не сохранился чек?",
+        "sources": [
+          {
+            "episode": "S01E07 A No-Rough-Stuff-Type Deal",
+            "locator": "Scene 23, printed p. 32 (PDF p. 35). At the counter, the owner examines the tiara Skyler wants to return.",
+            "short_excerpt": true,
+            "speaker": "Jewelry Store Owner",
+            "title": "Peter Gould, Breaking Bad, “A No-Rough-Stuff-Type Deal” — final draft, November 26, 2007",
+            "url": "https://drive.google.com/file/d/1GjWczFDAZrcfIucN5OKQZr0-a_3O358u/view"
+          },
+          {
+            "episode": "S01E07 A No-Rough-Stuff-Type Deal",
+            "locator": "Cue 425, 00:27:47.750–00:27:49.917. The owner asks for the receipt before Skyler explains it was a gift.",
+            "short_excerpt": true,
+            "speaker": "Jewelry Store Owner",
+            "title": "Subtitle Cat — Breaking Bad S01E07, English subtitles (Sujaidr)",
+            "url": "https://www.subtitlecat.com/subs/193/Breaking%20Bad%20s01e07%20720p.BRrip.Sujaidr.EN.html"
+          },
+          {
+            "episode": "S01E07 A No-Rough-Stuff-Type Deal",
+            "locator": "Scene at Gertrude Zachary’s. The character labelled Manager asks Skyler for a receipt at the counter.",
+            "short_excerpt": true,
+            "speaker": "Jewelry Store Owner",
+            "title": "Forever Dreaming — Breaking Bad, 1x07, A-No-Rough-Stuff-Type-Deal",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10051"
+          },
+          {
+            "locator": "Use of happen followed by a to-infinitive in polite requests.",
+            "title": "Cambridge English Grammar Today — Happen",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/happen"
+          }
+        ],
+        "term": "Do you happen to have a receipt?",
+        "who": "Владелец ювелирного магазина"
+      }
+    ],
+    "date": "2026-12-19"
+  },
+  "batch_sha256": "88bad31c7d752102e039f37c46aabb3482a8b15a8543d8cb4530dd809ef75766",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-19T03:11:37.721051Z"
+}
