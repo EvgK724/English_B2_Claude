@@ -1,0 +1,168 @@
+{
+  "batch_sha256": "88bad31c7d752102e039f37c46aabb3482a8b15a8543d8cb4530dd809ef75766",
+  "cards": [
+    {
+      "added": "2026-12-19",
+      "au": 1,
+      "ex": "We finally came to an understanding about who would pick the kids up from school.",
+      "exru": "Мы наконец договорились, кто будет забирать детей из школы.",
+      "id": "we-came-to-an-understanding",
+      "note": "Уолт объясняет Джесси, что они с Туко договорились, как будут работать. Оборот come to an understanding часто описывает устную договорённость. В этом выражении перед understanding нужен артикль an. Слово came показывает, что договорённость уже достигнута.",
+      "reg": "нейтральное, сдержанное",
+      "ru": "Мы договорились.",
+      "sources": [
+        {
+          "episode": "S01E07 A No-Rough-Stuff-Type Deal",
+          "locator": "Scene 9, printed p. 9 (PDF p. 12). Walt explains his agreement with Tuco to Jesse.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Peter Gould, Breaking Bad, “A No-Rough-Stuff-Type Deal” — final draft, November 26, 2007",
+          "url": "https://drive.google.com/file/d/1GjWczFDAZrcfIucN5OKQZr0-a_3O358u/view"
+        },
+        {
+          "episode": "S01E07 A No-Rough-Stuff-Type Deal",
+          "locator": "Cue 107, 00:06:54.498–00:06:59.168. Second sentence of Walt’s reply.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Subtitle Cat — Breaking Bad S01E07, English subtitles (Sujaidr)",
+          "url": "https://www.subtitlecat.com/subs/193/Breaking%20Bad%20s01e07%20720p.BRrip.Sujaidr.EN.html"
+        },
+        {
+          "episode": "S01E07 A No-Rough-Stuff-Type Deal",
+          "locator": "Walter answers Jesse’s question about making a deal with Tuco, just before Jesse objects.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Forever Dreaming — Breaking Bad, 1x07, A-No-Rough-Stuff-Type-Deal",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10051"
+        },
+        {
+          "locator": "Collocation for reaching an informal agreement.",
+          "title": "Cambridge Dictionary — come to an understanding",
+          "url": "https://dictionary.cambridge.org/dictionary/english/come-to-an-understanding"
+        }
+      ],
+      "term": "We came to an understanding.",
+      "who": "Уолтер Уайт"
+    },
+    {
+      "added": "2026-12-19",
+      "au": 1,
+      "ex": "Do you happen to know when the last train leaves?",
+      "exru": "Вы случайно не знаете, когда отправляется последний поезд?",
+      "id": "do-you-happen-to-have-a-receipt",
+      "note": "Владелец магазина спрашивает Скайлер, есть ли у неё чек. Оборот Do you happen to…? смягчает вопрос и допускает, что нужной вещи или информации у собеседника может не быть. После happen ставят to и глагол в начальной форме.",
+      "reg": "вежливое, нейтральное",
+      "ru": "У вас случайно не сохранился чек?",
+      "sources": [
+        {
+          "episode": "S01E07 A No-Rough-Stuff-Type Deal",
+          "locator": "Scene 23, printed p. 32 (PDF p. 35). At the counter, the owner examines the tiara Skyler wants to return.",
+          "short_excerpt": true,
+          "speaker": "Jewelry Store Owner",
+          "title": "Peter Gould, Breaking Bad, “A No-Rough-Stuff-Type Deal” — final draft, November 26, 2007",
+          "url": "https://drive.google.com/file/d/1GjWczFDAZrcfIucN5OKQZr0-a_3O358u/view"
+        },
+        {
+          "episode": "S01E07 A No-Rough-Stuff-Type Deal",
+          "locator": "Cue 425, 00:27:47.750–00:27:49.917. The owner asks for the receipt before Skyler explains it was a gift.",
+          "short_excerpt": true,
+          "speaker": "Jewelry Store Owner",
+          "title": "Subtitle Cat — Breaking Bad S01E07, English subtitles (Sujaidr)",
+          "url": "https://www.subtitlecat.com/subs/193/Breaking%20Bad%20s01e07%20720p.BRrip.Sujaidr.EN.html"
+        },
+        {
+          "episode": "S01E07 A No-Rough-Stuff-Type Deal",
+          "locator": "Scene at Gertrude Zachary’s. The character labelled Manager asks Skyler for a receipt at the counter.",
+          "short_excerpt": true,
+          "speaker": "Jewelry Store Owner",
+          "title": "Forever Dreaming — Breaking Bad, 1x07, A-No-Rough-Stuff-Type-Deal",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10051"
+        },
+        {
+          "locator": "Use of happen followed by a to-infinitive in polite requests.",
+          "title": "Cambridge English Grammar Today — Happen",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/happen"
+        }
+      ],
+      "term": "Do you happen to have a receipt?",
+      "who": "Владелец ювелирного магазина"
+    }
+  ],
+  "clips": {
+    "do-you-happen-to-have-a-receipt-t": {
+      "duration": 1.464,
+      "key": "do-you-happen-to-have-a-receipt-t",
+      "location": [
+        5370768,
+        8784,
+        0.048
+      ],
+      "packed_sha256": "aa718437516d7fe37bc83bbced54ebaf07edcaf555174fe454c4f6d6583c0d93",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "30e751de56f88fec16c32b0106a521b9dfd7d7e4afaa315f6c257240ed94b3d5",
+      "text": "Do you happen to have a receipt?",
+      "text_sha256": "9a5a9d9123edcf046edff3a2a1554e1423881ec50c0ceb80c67f221255c1eab6",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "do-you-happen-to-have-a-receipt-x": {
+      "duration": 2.256,
+      "key": "do-you-happen-to-have-a-receipt-x",
+      "location": [
+        5379552,
+        13536,
+        0.048
+      ],
+      "packed_sha256": "b54eab7af5002ce981f76afdb8e302bae4de45a3e496431b222b45225b485ae5",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "e67b944e1d3098d4bbde42fff88a65acd16347882a1e1736609c694c66345ef5",
+      "text": "Do you happen to know when the last train leaves?",
+      "text_sha256": "d5131b5f23b8f751045f49078b6584c1bb93487d0f3f538efa990596aaadc8d3",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "we-came-to-an-understanding-t": {
+      "duration": 1.56,
+      "key": "we-came-to-an-understanding-t",
+      "location": [
+        5338080,
+        9360,
+        0.048
+      ],
+      "packed_sha256": "dca3c2a3876dccb8fc691a5962c02045fceba6fe943382dd889c266f7496c207",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "2d9648a01f872d8c575db30c2c4afb145e52650241e81f325e7c4b4df67a689c",
+      "text": "We came to an understanding.",
+      "text_sha256": "cf8f69e98673ce9796704f652ead4af2a958ab6fa4cd3a71f3404d26d31fa1d9",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "we-came-to-an-understanding-x": {
+      "duration": 3.888,
+      "key": "we-came-to-an-understanding-x",
+      "location": [
+        5347440,
+        23328,
+        0.048
+      ],
+      "packed_sha256": "319efd072ea6cd2da8e7313f4d78b76bc8bbfc09c14955ef9dc3f37dc3d46b30",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "ec7795dd95f6c012ac2ec91cf7aa7b3d910064d7f587fac9742854f32fb11057",
+      "text": "We finally came to an understanding about who would pick the kids up from school.",
+      "text_sha256": "69884fd30642f32bbce2160e0c92a869d7c5cc0e170d1fd23e66035f67313673",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-19",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}
