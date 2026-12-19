@@ -46105,6 +46105,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "try-out-t": {
+          "duration": 0.84,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "834dcaea4878d988121912bcc54e2d8a1538b370763ac8f23b57cef61b098676",
+          "packed_sha256": "a79006b93ae868cd2f3abe4da102c3cb6c6b16aa7d1906acefdb1ace4ea52a04",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "67aac8299fd994f960696bb78baa62378c27df433cbbc9f4b693be69f31a0180",
+          "signature": "918c3259988e5ddbbd73303a6d415fc09bf6ef89ec2c5d8372d311a5c186abb7",
+          "source": "Microsoft-Edge-TTS",
+          "text": "try out",
+          "text_sha256": "834dcaea4878d988121912bcc54e2d8a1538b370763ac8f23b57cef61b098676",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "try-out-x": {
+          "duration": 4.152,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "f2b23028e13c5b917273f6a55861b5300e81cc7476d23c870ea18efe39a5d8c4",
+          "packed_sha256": "17bce79e46ef1b264a838e494182239e9160c64934f1c3c9bdcfb33b424193c9",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "5c2d3c2d6d05e90c1e153250137ca0b08141f4bff30a56affa45c2788f83d942",
+          "signature": "aae7cb4c7f6adb2ce289320b89b496c67b257580c162f2c3c786f9e32a457e52",
+          "source": "Microsoft-Edge-TTS",
+          "text": "We tried the new microphone out in the empty hall before the guests arrived.",
+          "text_sha256": "f2b23028e13c5b917273f6a55861b5300e81cc7476d23c870ea18efe39a5d8c4",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "turn-down-t": {
           "duration": 1.008,
           "edge_tts": "7.3.1",

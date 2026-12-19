@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "a8f6c3b393c481b87af1f06bd27d64aaaf5fed59a019c3b4013e84d4ff5c36dc",
+  "cards": [
+    {
+      "added": "2026-12-19",
+      "au": 1,
+      "ex": "We tried the new microphone out in the empty hall before the guests arrived.",
+      "exru": "Мы опробовали новый микрофон в пустом зале до прихода гостей.",
+      "id": "try-out",
+      "ipa": "/ˌtraɪ ˈaʊt/ · tried out · tried out",
+      "note": "Можно сказать try out a microphone или try a microphone out. С местоимением говорят try it out. Порядок try out it ошибочен. Для примерки одежды используют try on, как в try on a jacket.",
+      "pos": "phrasal verb · переходный · разделяемый",
+      "ru": "опробовать что-либо, проверить в деле",
+      "sources": [
+        {
+          "evidence": "The B2 entry describes testing something by using it. The headword and equipment example show both positions for a noun object.",
+          "title": "TRY SOMETHING OUT | Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/try-out",
+          "verified_on": "2026-12-19"
+        },
+        {
+          "evidence": "The verb table gives /traɪ/ and lists tried as both the past simple and the past participle.",
+          "title": "try verb | Oxford Advanced Learner’s Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/try_1",
+          "verified_on": "2026-12-19"
+        },
+        {
+          "evidence": "This entry covers putting on clothes to check their fit or see whether you like them.",
+          "title": "TRY SOMETHING ON | Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/try-on",
+          "verified_on": "2026-12-19"
+        }
+      ],
+      "term": "try out"
+    }
+  ],
+  "clips": {
+    "try-out-t": {
+      "duration": 0.84,
+      "key": "try-out-t",
+      "location": [
+        4457232,
+        5040,
+        0.096
+      ],
+      "packed_sha256": "a79006b93ae868cd2f3abe4da102c3cb6c6b16aa7d1906acefdb1ace4ea52a04",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "67aac8299fd994f960696bb78baa62378c27df433cbbc9f4b693be69f31a0180",
+      "text": "try out",
+      "text_sha256": "834dcaea4878d988121912bcc54e2d8a1538b370763ac8f23b57cef61b098676",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "try-out-x": {
+      "duration": 4.152,
+      "key": "try-out-x",
+      "location": [
+        4462272,
+        24912,
+        0.12
+      ],
+      "packed_sha256": "17bce79e46ef1b264a838e494182239e9160c64934f1c3c9bdcfb33b424193c9",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "5c2d3c2d6d05e90c1e153250137ca0b08141f4bff30a56affa45c2788f83d942",
+      "text": "We tried the new microphone out in the empty hall before the guests arrived.",
+      "text_sha256": "f2b23028e13c5b917273f6a55861b5300e81cc7476d23c870ea18efe39a5d8c4",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-19",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
