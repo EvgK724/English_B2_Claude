@@ -188,6 +188,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "apples-and-oranges-t": {
+      "duration": 1.416,
+      "edge_tts": "7.3.1",
+      "key": "apples-and-oranges-t",
+      "ledger": "data/daily/2026-12-20-bbapp.json",
+      "location": [
+        5416128,
+        8496,
+        0.048
+      ],
+      "packed_sha256": "56c352c95230970cb265d6394c45d3fd9bb61f98f57da03c47bbb0b6f01f2381",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "cbe702110d55dddacc387c59cbabfc63b4a9ca77bfbb5f612e06d8c7c26e3e92",
+      "signature": "9e1654fa589cda6cc28d300abdaea8b09cbb2c3c496dbe9c877168a7e5169fcc",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Apples and oranges.",
+      "text_sha256": "9df3ab0813564f3d392e4395fab2022359f92d0bb1c8da8adfac466df5c744fc",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "apples-and-oranges-x": {
+      "duration": 4.56,
+      "edge_tts": "7.3.1",
+      "key": "apples-and-oranges-x",
+      "ledger": "data/daily/2026-12-20-bbapp.json",
+      "location": [
+        5424624,
+        27360,
+        0.048
+      ],
+      "packed_sha256": "4b4d531a17d0a7850f9ef725fc105bbcb4c45df7ac2dba1d3931a7e638fd662c",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "accb555165126cde379e0b7fa996edbd7809d7d8b03f9d4635f8276ee33beb11",
+      "signature": "32ae3d4c8f0b6680fbb8000e21556b42750d24e0976cb1a79641b3bf861ae946",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Your rent includes heating and mine doesn't, so we're comparing apples and oranges.",
+      "text_sha256": "c1250c9474863a17373ec18dff2e304a6693d58a662fff7e1250fa50fbb6d38f",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "apply-yourself-t": {
       "baseline_parameters_verified": false,
       "location": [
@@ -5977,6 +6019,48 @@
       "source": "reviewed-existing-Andrew-baseline",
       "text": "I’ll tell you the results when I get them, not before.",
       "text_sha256": "9dcea5fc0a5aa4aab3cebbbe1da0d10f0795c5fc0a5a34ca318da1a5a6e0366d",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "where-do-you-want-me-to-start-t": {
+      "duration": 1.224,
+      "edge_tts": "7.3.1",
+      "key": "where-do-you-want-me-to-start-t",
+      "ledger": "data/daily/2026-12-20-bbapp.json",
+      "location": [
+        5393088,
+        7344,
+        0.048
+      ],
+      "packed_sha256": "712f4576c12fc8b43c68a59a435836c5855efb83ba6de99b696d18d48c64d5e0",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9831f09efd393456db25c7c1e263ed42877c796a1c95632329c62650d147ff36",
+      "signature": "0eb72066a4e77d482cec960f920e110f7d6bac99fea2310b187a98c12cd36e7b",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Where do you want me to start?",
+      "text_sha256": "a96e6ed9aa920dffbb9d909411a736e0f7ca632ca26e6019bb4683c11c01f51b",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "where-do-you-want-me-to-start-x": {
+      "duration": 2.616,
+      "edge_tts": "7.3.1",
+      "key": "where-do-you-want-me-to-start-x",
+      "ledger": "data/daily/2026-12-20-bbapp.json",
+      "location": [
+        5400432,
+        15696,
+        0.048
+      ],
+      "packed_sha256": "1b61a864934e5e16d0e2a87a929c13793ad3988255ae2782b324e41fa23ab22d",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "231717c91716d209a1ebbecafb44986763ff24f9d69a53a4bfd8801295557434",
+      "signature": "0f4c7ac2530dadffa6937d9734686c80c9b349ac610b5144a01c3fea7888a630",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I can help you pack. Where do you want me to start?",
+      "text_sha256": "21b835382c75acf42fce8510f5c42e15cd027c1142408cb750381a3ee82381e3",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },

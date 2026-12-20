@@ -1,0 +1,168 @@
+{
+  "batch_sha256": "a6dcf7b97b09f65d2144bfd6b848a8f4e14dc64142708b671a13c7712f873804",
+  "cards": [
+    {
+      "added": "2026-12-20",
+      "au": 1,
+      "ex": "I can help you pack. Where do you want me to start?",
+      "exru": "Я могу помочь тебе собрать вещи. С чего мне начать?",
+      "id": "where-do-you-want-me-to-start",
+      "note": "Так можно спросить, за что взяться первым. Уолт говорит это с иронией, когда Скайлер просит назвать изъян в её плане. Он видит сразу несколько. В обороте want me to start слово me указывает, кто начнёт. Перед start нужно to.",
+      "reg": "разговорное, в этой сцене с иронией",
+      "ru": "С чего мне начать?",
+      "sources": [
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "Printed p. 9 (PDF p. 12), White driveway. Walt replies to Skyler after pointing out that there are several flaws.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Sam Catlin and Peter Gould — Breaking Bad, “Half Measures”, As Broadcast",
+          "url": "https://thescriptsavant.com/tv/Breaking_Bad_3x12_-_Half_Measures.pdf#page=12"
+        },
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "Cue 34, 00:05:12.521–00:05:14.147.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "8FLiX dialogue transcript — Breaking Bad 3.12, “Half Measures” (archived text)",
+          "url": "https://github.com/acheamponge/Breaking-Bad-Script-Dataset/blob/0e6863ce2d3466d35f909b6d90fd8173719e0d8d/Season%203/Breaking-Bad-Season-3.txt#L29621-L29623"
+        },
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "White residence. Walt's question immediately after he corrects Skyler's use of the singular.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Forever Dreaming — 3x12, Half Measures",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?f=165&t=10076"
+        },
+        {
+          "locator": "Want meaning ‘wish’ or ‘desire’, object plus to-infinitive.",
+          "title": "Cambridge English Grammar Today — Want",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/want"
+        }
+      ],
+      "term": "Where do you want me to start?",
+      "who": "Уолтер Уайт"
+    },
+    {
+      "added": "2026-12-20",
+      "au": 1,
+      "ex": "Your rent includes heating and mine doesn't, so we're comparing apples and oranges.",
+      "exru": "У тебя отопление входит в арендную плату, а у меня нет, так что мы сравниваем несопоставимые вещи.",
+      "id": "apples-and-oranges",
+      "note": "Джесси сравнивает две ситуации, а Уолт считает, что между ними слишком большая разница. Короткая реплика работает сама по себе. Если нужен глагол, скажи compare apples and oranges. Оба существительных стоят во множественном числе без артикля.",
+      "reg": "разговорное, американское",
+      "ru": "Это несопоставимые вещи.",
+      "sources": [
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "Printed p. 16 (PDF p. 19). Walt's first reply to Jesse's comparison with Tuco.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Sam Catlin and Peter Gould — Breaking Bad, “Half Measures”, As Broadcast",
+          "url": "https://thescriptsavant.com/tv/Breaking_Bad_3x12_-_Half_Measures.pdf#page=19"
+        },
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "First occurrence, cue 141, 00:12:39.968–00:12:42.761. First speaker in the cue, before Jesse resumes.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "8FLiX dialogue transcript — Breaking Bad 3.12, “Half Measures” (archived text)",
+          "url": "https://github.com/acheamponge/Breaking-Bad-Script-Dataset/blob/0e6863ce2d3466d35f909b6d90fd8173719e0d8d/Season%203/Breaking-Bad-Season-3.txt#L30245-L30248"
+        },
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "Walt's first use of the expression when Jesse compares the present situation to Tuco.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Forever Dreaming — 3x12, Half Measures",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?f=165&t=10076"
+        },
+        {
+          "locator": "Idiom for comparing two things that differ too much for the comparison to be useful.",
+          "title": "Cambridge Dictionary — to compare apples and/with oranges",
+          "url": "https://dictionary.cambridge.org/dictionary/english/to-compare-apples-and-with-oranges"
+        }
+      ],
+      "term": "Apples and oranges.",
+      "who": "Уолтер Уайт"
+    }
+  ],
+  "clips": {
+    "apples-and-oranges-t": {
+      "duration": 1.416,
+      "key": "apples-and-oranges-t",
+      "location": [
+        5416128,
+        8496,
+        0.048
+      ],
+      "packed_sha256": "56c352c95230970cb265d6394c45d3fd9bb61f98f57da03c47bbb0b6f01f2381",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "cbe702110d55dddacc387c59cbabfc63b4a9ca77bfbb5f612e06d8c7c26e3e92",
+      "text": "Apples and oranges.",
+      "text_sha256": "9df3ab0813564f3d392e4395fab2022359f92d0bb1c8da8adfac466df5c744fc",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "apples-and-oranges-x": {
+      "duration": 4.56,
+      "key": "apples-and-oranges-x",
+      "location": [
+        5424624,
+        27360,
+        0.048
+      ],
+      "packed_sha256": "4b4d531a17d0a7850f9ef725fc105bbcb4c45df7ac2dba1d3931a7e638fd662c",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "accb555165126cde379e0b7fa996edbd7809d7d8b03f9d4635f8276ee33beb11",
+      "text": "Your rent includes heating and mine doesn't, so we're comparing apples and oranges.",
+      "text_sha256": "c1250c9474863a17373ec18dff2e304a6693d58a662fff7e1250fa50fbb6d38f",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "where-do-you-want-me-to-start-t": {
+      "duration": 1.224,
+      "key": "where-do-you-want-me-to-start-t",
+      "location": [
+        5393088,
+        7344,
+        0.048
+      ],
+      "packed_sha256": "712f4576c12fc8b43c68a59a435836c5855efb83ba6de99b696d18d48c64d5e0",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9831f09efd393456db25c7c1e263ed42877c796a1c95632329c62650d147ff36",
+      "text": "Where do you want me to start?",
+      "text_sha256": "a96e6ed9aa920dffbb9d909411a736e0f7ca632ca26e6019bb4683c11c01f51b",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "where-do-you-want-me-to-start-x": {
+      "duration": 2.616,
+      "key": "where-do-you-want-me-to-start-x",
+      "location": [
+        5400432,
+        15696,
+        0.048
+      ],
+      "packed_sha256": "1b61a864934e5e16d0e2a87a929c13793ad3988255ae2782b324e41fa23ab22d",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "231717c91716d209a1ebbecafb44986763ff24f9d69a53a4bfd8801295557434",
+      "text": "I can help you pack. Where do you want me to start?",
+      "text_sha256": "21b835382c75acf42fce8510f5c42e15cd027c1142408cb750381a3ee82381e3",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-20",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}
