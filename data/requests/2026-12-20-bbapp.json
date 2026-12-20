@@ -1,0 +1,97 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-20",
+        "au": 1,
+        "ex": "I can help you pack. Where do you want me to start?",
+        "exru": "Я могу помочь тебе собрать вещи. С чего мне начать?",
+        "id": "where-do-you-want-me-to-start",
+        "note": "Так можно спросить, за что взяться первым. Уолт говорит это с иронией, когда Скайлер просит назвать изъян в её плане. Он видит сразу несколько. В обороте want me to start слово me указывает, кто начнёт. Перед start нужно to.",
+        "reg": "разговорное, в этой сцене с иронией",
+        "ru": "С чего мне начать?",
+        "sources": [
+          {
+            "episode": "S03E12 Half Measures",
+            "locator": "Printed p. 9 (PDF p. 12), White driveway. Walt replies to Skyler after pointing out that there are several flaws.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Sam Catlin and Peter Gould — Breaking Bad, “Half Measures”, As Broadcast",
+            "url": "https://thescriptsavant.com/tv/Breaking_Bad_3x12_-_Half_Measures.pdf#page=12"
+          },
+          {
+            "episode": "S03E12 Half Measures",
+            "locator": "Cue 34, 00:05:12.521–00:05:14.147.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "8FLiX dialogue transcript — Breaking Bad 3.12, “Half Measures” (archived text)",
+            "url": "https://github.com/acheamponge/Breaking-Bad-Script-Dataset/blob/0e6863ce2d3466d35f909b6d90fd8173719e0d8d/Season%203/Breaking-Bad-Season-3.txt#L29621-L29623"
+          },
+          {
+            "episode": "S03E12 Half Measures",
+            "locator": "White residence. Walt's question immediately after he corrects Skyler's use of the singular.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Forever Dreaming — 3x12, Half Measures",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?f=165&t=10076"
+          },
+          {
+            "locator": "Want meaning ‘wish’ or ‘desire’, object plus to-infinitive.",
+            "title": "Cambridge English Grammar Today — Want",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/want"
+          }
+        ],
+        "term": "Where do you want me to start?",
+        "who": "Уолтер Уайт"
+      },
+      {
+        "added": "2026-12-20",
+        "au": 1,
+        "ex": "Your rent includes heating and mine doesn't, so we're comparing apples and oranges.",
+        "exru": "У тебя отопление входит в арендную плату, а у меня нет, так что мы сравниваем несопоставимые вещи.",
+        "id": "apples-and-oranges",
+        "note": "Джесси сравнивает две ситуации, а Уолт считает, что между ними слишком большая разница. Короткая реплика работает сама по себе. Если нужен глагол, скажи compare apples and oranges. Оба существительных стоят во множественном числе без артикля.",
+        "reg": "разговорное, американское",
+        "ru": "Это несопоставимые вещи.",
+        "sources": [
+          {
+            "episode": "S03E12 Half Measures",
+            "locator": "Printed p. 16 (PDF p. 19). Walt's first reply to Jesse's comparison with Tuco.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Sam Catlin and Peter Gould — Breaking Bad, “Half Measures”, As Broadcast",
+            "url": "https://thescriptsavant.com/tv/Breaking_Bad_3x12_-_Half_Measures.pdf#page=19"
+          },
+          {
+            "episode": "S03E12 Half Measures",
+            "locator": "First occurrence, cue 141, 00:12:39.968–00:12:42.761. First speaker in the cue, before Jesse resumes.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "8FLiX dialogue transcript — Breaking Bad 3.12, “Half Measures” (archived text)",
+            "url": "https://github.com/acheamponge/Breaking-Bad-Script-Dataset/blob/0e6863ce2d3466d35f909b6d90fd8173719e0d8d/Season%203/Breaking-Bad-Season-3.txt#L30245-L30248"
+          },
+          {
+            "episode": "S03E12 Half Measures",
+            "locator": "Walt's first use of the expression when Jesse compares the present situation to Tuco.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Forever Dreaming — 3x12, Half Measures",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?f=165&t=10076"
+          },
+          {
+            "locator": "Idiom for comparing two things that differ too much for the comparison to be useful.",
+            "title": "Cambridge Dictionary — to compare apples and/with oranges",
+            "url": "https://dictionary.cambridge.org/dictionary/english/to-compare-apples-and-with-oranges"
+          }
+        ],
+        "term": "Apples and oranges.",
+        "who": "Уолтер Уайт"
+      }
+    ],
+    "date": "2026-12-20"
+  },
+  "batch_sha256": "a6dcf7b97b09f65d2144bfd6b848a8f4e14dc64142708b671a13c7712f873804",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-20T03:44:34.520208Z"
+}
