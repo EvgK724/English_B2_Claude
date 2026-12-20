@@ -44651,6 +44651,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "get-by-t": {
+          "duration": 0.768,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "c8eeccddcb77e0fb7082f089638d78d51574657873da0c3953f8c90272bf2e9b",
+          "packed_sha256": "7be8195f6707b06c3a648a1df05f8224fc54d60c332e8a85e29a3cf96d46ebdd",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "e2982ccf292bd0c2cf0890b6aa302978864544c3dcbb5ecd1007a1526adb1a4e",
+          "signature": "a18812fc2207176619a518bdcf1ae699d811959bc233797827efb3d9a8f2908d",
+          "source": "Microsoft-Edge-TTS",
+          "text": "get by",
+          "text_sha256": "c8eeccddcb77e0fb7082f089638d78d51574657873da0c3953f8c90272bf2e9b",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "get-by-x": {
+          "duration": 4.08,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "4071bb9dddb26abe31dc05810616c815a35c28df945c32ef3c560d112059b3f9",
+          "packed_sha256": "cc53d31030ca58a1b5a46025c53926b558375f90bd0df8be168c658552007ebf",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "43d39db846148d420d50b5e0b98f822b3347326a0cc8df016b037d62f0a13d22",
+          "signature": "74272a8876aa39e7b9d87b50ff635eba2225d47cd477b90f910cf927234a3d10",
+          "source": "Microsoft-Edge-TTS",
+          "text": "Our cooker broke, but we got by with a kettle and a microwave for a week.",
+          "text_sha256": "4071bb9dddb26abe31dc05810616c815a35c28df945c32ef3c560d112059b3f9",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "get-over-t": {
           "baseline_parameters_verified": false,
           "normalized_text_sha256": "2e2347ac534b88e94b57e71d1b2bbc223b0792d34b3bf4e9b7ada02d6cbbe4ba",

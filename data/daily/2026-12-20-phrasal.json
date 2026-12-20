@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "08d63d037a82b7170cb2a6c57b10253b5162e3a87d3ae6a8919fc0abd6b4cfa6",
+  "cards": [
+    {
+      "added": "2026-12-20",
+      "au": 1,
+      "ex": "Our cooker broke, but we got by with a kettle and a microwave for a week.",
+      "exru": "У нас сломалась плита, но неделю мы обходились чайником и микроволновкой.",
+      "id": "get-by",
+      "ipa": "/ˌɡet ˈbaɪ/ · got by · got by",
+      "note": "Get by with a kettle означает «обходиться чайником», а do without a kettle — «обходиться без чайника». В первом выражении нельзя пропускать with. О доходе говорят get by on a small salary.",
+      "pos": "phrasal verb · непереходный · неразделяемый",
+      "ru": "обходиться тем, что есть, справляться при нехватке средств",
+      "sources": [
+        {
+          "evidence": "The entry lists got for both British past forms. Its examples use on for income and with for available equipment.",
+          "title": "GET BY | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/get-by",
+          "verified_on": "2026-12-20"
+        },
+        {
+          "evidence": "The construction allows on, in or with to introduce the limited resources or knowledge a person can manage with.",
+          "title": "get by phrasal verb | Oxford Advanced Learner’s Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/get-by",
+          "verified_on": "2026-12-20"
+        },
+        {
+          "evidence": "The object names something the person manages without.",
+          "title": "DO WITHOUT (SOMETHING) - Cambridge English Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/do-without",
+          "verified_on": "2026-12-20"
+        }
+      ],
+      "term": "get by"
+    }
+  ],
+  "clips": {
+    "get-by-t": {
+      "duration": 0.768,
+      "key": "get-by-t",
+      "location": [
+        4487184,
+        4608,
+        0.12
+      ],
+      "packed_sha256": "7be8195f6707b06c3a648a1df05f8224fc54d60c332e8a85e29a3cf96d46ebdd",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "e2982ccf292bd0c2cf0890b6aa302978864544c3dcbb5ecd1007a1526adb1a4e",
+      "text": "get by",
+      "text_sha256": "c8eeccddcb77e0fb7082f089638d78d51574657873da0c3953f8c90272bf2e9b",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "get-by-x": {
+      "duration": 4.08,
+      "key": "get-by-x",
+      "location": [
+        4491792,
+        24480,
+        0.096
+      ],
+      "packed_sha256": "cc53d31030ca58a1b5a46025c53926b558375f90bd0df8be168c658552007ebf",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "43d39db846148d420d50b5e0b98f822b3347326a0cc8df016b037d62f0a13d22",
+      "text": "Our cooker broke, but we got by with a kettle and a microwave for a week.",
+      "text_sha256": "4071bb9dddb26abe31dc05810616c815a35c28df945c32ef3c560d112059b3f9",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-20",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
