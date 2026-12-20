@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-20",
+        "au": 1,
+        "ex": "Our cooker broke, but we got by with a kettle and a microwave for a week.",
+        "exru": "У нас сломалась плита, но неделю мы обходились чайником и микроволновкой.",
+        "id": "get-by",
+        "ipa": "/ˌɡet ˈbaɪ/ · got by · got by",
+        "note": "Get by with a kettle означает «обходиться чайником», а do without a kettle — «обходиться без чайника». В первом выражении нельзя пропускать with. О доходе говорят get by on a small salary.",
+        "pos": "phrasal verb · непереходный · неразделяемый",
+        "ru": "обходиться тем, что есть, справляться при нехватке средств",
+        "sources": [
+          {
+            "evidence": "The entry lists got for both British past forms. Its examples use on for income and with for available equipment.",
+            "title": "GET BY | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/get-by",
+            "verified_on": "2026-12-20"
+          },
+          {
+            "evidence": "The construction allows on, in or with to introduce the limited resources or knowledge a person can manage with.",
+            "title": "get by phrasal verb | Oxford Advanced Learner’s Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/get-by",
+            "verified_on": "2026-12-20"
+          },
+          {
+            "evidence": "The object names something the person manages without.",
+            "title": "DO WITHOUT (SOMETHING) - Cambridge English Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/do-without",
+            "verified_on": "2026-12-20"
+          }
+        ],
+        "term": "get by"
+      }
+    ],
+    "date": "2026-12-20"
+  },
+  "batch_sha256": "08d63d037a82b7170cb2a6c57b10253b5162e3a87d3ae6a8919fc0abd6b4cfa6",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-20T06:14:05.600323Z"
+}
