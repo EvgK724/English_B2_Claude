@@ -1,0 +1,97 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-21",
+        "au": 1,
+        "ex": "If you can stay an extra hour tonight, we'll make it worth your while.",
+        "exru": "Если сможешь сегодня вечером остаться ещё на час, мы хорошо заплатим за это время.",
+        "id": "well-make-it-worth-your-while",
+        "note": "Лидия предлагает Уолту вознаграждение за несколько дней работы. Так говорят, когда обещают, что чужие усилия окупятся. В выражении make it worth your while слово your указывает, кому это выгодно. Пиши worth и while раздельно.",
+        "reg": "разговорное, при обсуждении условий",
+        "ru": "Мы хорошо заплатим за помощь.",
+        "sources": [
+          {
+            "episode": "S05E09 Blood Money",
+            "locator": "00:10:09.966–00:10:11.217, English manual captions. At the car wash, Lydia makes Walt an offer. Betsy Brandt reads Lydia at the table.",
+            "short_excerpt": true,
+            "speaker": "Lydia Rodarte-Quayle",
+            "title": "Breaking Bad: The Final Season — “Blood Money” cast table read of Peter Gould’s script (Movies Flicker upload)",
+            "url": "https://www.youtube.com/watch?v=HuNbdWSF2eE&t=609s"
+          },
+          {
+            "episode": "S05E09 Blood Money",
+            "locator": "Cue 123, 00:12:59.654–00:13:04.826, final sentence.",
+            "short_excerpt": true,
+            "speaker": "Lydia Rodarte-Quayle",
+            "title": "8FLiX dialogue transcript — Breaking Bad 5.09, “Blood Money”",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-5-09-Blood-Money.pdf"
+          },
+          {
+            "episode": "S05E09 Blood Money",
+            "locator": "Lydia at the car-wash counter, immediately before Walt quotes the price of a wash.",
+            "short_excerpt": true,
+            "speaker": "Lydia Rodarte-Quayle",
+            "title": "Subtitle Cat — Breaking Bad S05E09, “Blood Money”, English closed captions",
+            "url": "https://www.subtitlecat.com/subs/878/Breaking%20Bad_S05E09_Blood%20Money.English%20%28CC%29.html"
+          },
+          {
+            "locator": "The construction make it worth someone's while, compensating someone for time or effort.",
+            "title": "Dictionary.com — worth one's while",
+            "url": "https://www.dictionary.com/browse/worth-ones-while"
+          }
+        ],
+        "term": "We'll make it worth your while.",
+        "who": "Лидия Родарт-Куэйл"
+      },
+      {
+        "added": "2026-12-21",
+        "au": 1,
+        "ex": "Let's meet at the station. Scratch that. The library is closer.",
+        "exru": "Давай встретимся на вокзале. Хотя нет, забудь. Библиотека ближе.",
+        "id": "scratch-that",
+        "note": "Сол начинает расспрашивать Джесси и тут же снимает свой вопрос. Так можно поправить и собственные слова. That отсылает к тому, что ты только что сказал. Убирать его не стоит: одно scratch уже не передаёт этот смысл.",
+        "reg": "неформальное, разговорное",
+        "ru": "Хотя нет, забудь, что я сказал.",
+        "sources": [
+          {
+            "episode": "S05E09 Blood Money",
+            "locator": "00:19:37.355–00:19:38.523, English manual captions. Saul drops his question about Drew Sharp’s parents. The reading has an introductory hesitation.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "Breaking Bad: The Final Season — “Blood Money” cast table read of Peter Gould’s script (Movies Flicker upload)",
+            "url": "https://www.youtube.com/watch?v=HuNbdWSF2eE&t=1177s"
+          },
+          {
+            "episode": "S05E09 Blood Money",
+            "locator": "Cue 239, 00:23:43.047–00:23:47.092, first sentence.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "8FLiX dialogue transcript — Breaking Bad 5.09, “Blood Money”",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-5-09-Blood-Money.pdf"
+          },
+          {
+            "episode": "S05E09 Blood Money",
+            "locator": "Saul’s office. First sentence after he breaks off his question about Jesse’s plan.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "Subtitle Cat — Breaking Bad S05E09, “Blood Money”, English closed captions",
+            "url": "https://www.subtitlecat.com/subs/878/Breaking%20Bad_S05E09_Blood%20Money.English%20%28CC%29.html"
+          },
+          {
+            "locator": "Entry scratch that, under the STOP sense of the verb.",
+            "title": "Cambridge Dictionary — scratch",
+            "url": "https://dictionary.cambridge.org/dictionary/english/scratch"
+          }
+        ],
+        "term": "Scratch that.",
+        "who": "Сол Гудман"
+      }
+    ],
+    "date": "2026-12-21"
+  },
+  "batch_sha256": "e25512f4c4fe0cbc522f77f23f89cdd3ad840657085117e02a48b77385b7843b",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-21T03:55:36.613317Z"
+}
