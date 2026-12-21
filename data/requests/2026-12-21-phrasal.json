@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-21",
+        "au": 1,
+        "ex": "Mum says I take after my grandad because I can make anyone laugh.",
+        "exru": "Мама говорит, что я весь в деда, потому что могу рассмешить кого угодно.",
+        "id": "take-after",
+        "ipa": "/ˌteɪk ˈɑːftə/ · took after · taken after",
+        "note": "Имя или местоимение ставят после after. Верно take after her, ошибочно take her after. Look like her описывает внешнее сходство, а take after her подходит и для общей черты характера.",
+        "pos": "phrasal verb · переходный · неразделяемый",
+        "ru": "пойти в кого-то из старших родственников внешностью или характером",
+        "sources": [
+          {
+            "evidence": "Cambridge marks family resemblance as B2, shows the object after after, and gives took and taken as the past forms.",
+            "title": "TAKE AFTER SOMEONE | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/take-after",
+            "verified_on": "2026-12-21"
+          },
+          {
+            "evidence": "The family sense covers appearance and behaviour. The entry illustrates the order of the verb, after and a personal pronoun.",
+            "title": "take after phrasal verb | Oxford Advanced Learner’s Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/take-after",
+            "verified_on": "2026-12-21"
+          },
+          {
+            "evidence": "The appearance sense describes a visible resemblance to another person or thing.",
+            "title": "LOOK LIKE SOMETHING definition | Cambridge English Dictionary",
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/look-like",
+            "verified_on": "2026-12-21"
+          }
+        ],
+        "term": "take after"
+      }
+    ],
+    "date": "2026-12-21"
+  },
+  "batch_sha256": "554b87c07f57a20385914311cf31f9356eea8f1f4e37bb12f6ffc0eba31bdb0e",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-21T06:19:37.009337Z"
+}
