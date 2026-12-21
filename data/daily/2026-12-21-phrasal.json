@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "554b87c07f57a20385914311cf31f9356eea8f1f4e37bb12f6ffc0eba31bdb0e",
+  "cards": [
+    {
+      "added": "2026-12-21",
+      "au": 1,
+      "ex": "Mum says I take after my grandad because I can make anyone laugh.",
+      "exru": "Мама говорит, что я весь в деда, потому что могу рассмешить кого угодно.",
+      "id": "take-after",
+      "ipa": "/ˌteɪk ˈɑːftə/ · took after · taken after",
+      "note": "Имя или местоимение ставят после after. Верно take after her, ошибочно take her after. Look like her описывает внешнее сходство, а take after her подходит и для общей черты характера.",
+      "pos": "phrasal verb · переходный · неразделяемый",
+      "ru": "пойти в кого-то из старших родственников внешностью или характером",
+      "sources": [
+        {
+          "evidence": "Cambridge marks family resemblance as B2, shows the object after after, and gives took and taken as the past forms.",
+          "title": "TAKE AFTER SOMEONE | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/take-after",
+          "verified_on": "2026-12-21"
+        },
+        {
+          "evidence": "The family sense covers appearance and behaviour. The entry illustrates the order of the verb, after and a personal pronoun.",
+          "title": "take after phrasal verb | Oxford Advanced Learner’s Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/take-after",
+          "verified_on": "2026-12-21"
+        },
+        {
+          "evidence": "The appearance sense describes a visible resemblance to another person or thing.",
+          "title": "LOOK LIKE SOMETHING definition | Cambridge English Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/look-like",
+          "verified_on": "2026-12-21"
+        }
+      ],
+      "term": "take after"
+    }
+  ],
+  "clips": {
+    "take-after-t": {
+      "duration": 0.864,
+      "key": "take-after-t",
+      "location": [
+        4516272,
+        5184,
+        0.096
+      ],
+      "packed_sha256": "84ae235c28bbdb086de22b5af8e8d61870c0c91d28c28e8a7d464c037a6c4a0f",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "60088f6b29c2d18c2aae179894055952783016d34e7ebc1dfc873e1618608948",
+      "text": "take after",
+      "text_sha256": "d0abe4af6867307a8db7bc84ec66f29b917a022a22d3f9ed9d4a8c1888c83477",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "take-after-x": {
+      "duration": 3.912,
+      "key": "take-after-x",
+      "location": [
+        4521456,
+        23472,
+        0.096
+      ],
+      "packed_sha256": "215755313ae8676072be89a03cb87a9a40cc5420e5e421a5a08bfb489892b57b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "b210760c8da75d6df4dd74b9ec7a259979049b0698ceabcd08a58561bdf1ddea",
+      "text": "Mum says I take after my grandad because I can make anyone laugh.",
+      "text_sha256": "5a42b844bdb8e9ac3a0dec8b21a9764b8b9c0579340889181a7df0d043a447bd",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-21",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
