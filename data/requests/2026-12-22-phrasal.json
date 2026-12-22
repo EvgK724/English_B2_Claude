@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-22",
+        "au": 1,
+        "ex": "The younger players look up to Maya because she stays calm even when the team is losing.",
+        "exru": "Младшие игроки уважают Майю за то, что она сохраняет спокойствие, даже когда команда проигрывает.",
+        "id": "look-up-to",
+        "ipa": "/ˌlʊk ˈʌp tə/ · looked up to · looked up to",
+        "note": "О человеке, которым восхищаешься, говорят I look up to her. Ошибка — поставить her перед up. У выражения look her up другой смысл: навестить давнюю знакомую, когда окажешься в её городе.",
+        "pos": "phrasal verb · переходный · неразделяемый",
+        "ru": "уважать кого-то и восхищаться им",
+        "sources": [
+          {
+            "evidence": "This B2 entry covers admiration for a person and shows the person after to.",
+            "title": "LOOK UP TO SOMEONE | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/look-up-to",
+            "verified_on": "2026-12-22"
+          },
+          {
+            "evidence": "Collins gives the B2 verb pattern and illustrates a personal pronoun after both particles.",
+            "title": "LOOK UP TO definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/look-up-to",
+            "verified_on": "2026-12-22"
+          },
+          {
+            "evidence": "The informal look someone up entry describes visiting an old acquaintance when in their area.",
+            "title": "LOOK UP | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/look-up",
+            "verified_on": "2026-12-22"
+          }
+        ],
+        "term": "look up to"
+      }
+    ],
+    "date": "2026-12-22"
+  },
+  "batch_sha256": "fbdbad74db7fb5c7c97db4da015527085cbf8cc15ca4f6ca26ec9afb255f006c",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-22T06:17:18.236459Z"
+}
