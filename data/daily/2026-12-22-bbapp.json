@@ -1,0 +1,168 @@
+{
+  "batch_sha256": "b47cc2a12b22eab6eb1b6cde70a544341471eae035e48e32676757cdcc6b070e",
+  "cards": [
+    {
+      "added": "2026-12-22",
+      "au": 1,
+      "ex": "The hall is free on Friday. What's stopping us from holding the concert there?",
+      "exru": "В пятницу зал свободен. Что мешает нам провести там концерт?",
+      "id": "whats-stopping-us",
+      "note": "Эллиотт предлагает Уолту снова работать вместе. Таким вопросом можно подбодрить собеседника, когда план кажется вполне реальным. What's здесь означает what is. Если хочешь назвать само действие, добавь from и глагол с окончанием -ing.",
+      "reg": "нейтральное, разговорное",
+      "ru": "Что нам мешает?",
+      "sources": [
+        {
+          "episode": "S01E05 Gray Matter",
+          "locator": "Printed page 16, PDF page 18. Elliott proposes working together again. The draft is numbered 104, the aired episode is S01E05.",
+          "short_excerpt": true,
+          "speaker": "Elliott Schwartz",
+          "title": "Patty Lin — Breaking Bad, “Gray Matter”, writer’s draft dated October 9, 2007",
+          "url": "https://internationalactingstudio.com/wp-content/uploads/2022/10/Breaking-Bad-8211_-Season-1-Episode-4-8211_-Gray-Matter.pdf#page=18"
+        },
+        {
+          "episode": "S01E05 Gray Matter",
+          "locator": "During Elliott's birthday party, his next line after Walt asks whether he will teach high school.",
+          "short_excerpt": true,
+          "speaker": "Elliott Schwartz",
+          "title": "Forever Dreaming — Breaking Bad 1x05, “Grey Matter”, speaker-labelled transcript",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?f=165&t=10049"
+        },
+        {
+          "episode": "S01E05 Gray Matter",
+          "locator": "The question between Walt’s joke about teaching high school and his question about joining Gray Matter.",
+          "short_excerpt": true,
+          "speaker": "Elliott Schwartz",
+          "title": "Subtitle Cat — Breaking Bad S01E05, English subtitles, 720p BrRip",
+          "url": "https://www.subtitlecat.com/subs/39/Breaking.Bad.S01E05.720p.BrRip.2CH.x265.html"
+        },
+        {
+          "locator": "Verb, PREVENT sense. Includes stop someone (from) doing something.",
+          "title": "Cambridge Dictionary — stop",
+          "url": "https://dictionary.cambridge.org/dictionary/english/stop"
+        }
+      ],
+      "term": "What's stopping us?",
+      "who": "Эллиотт Шварц"
+    },
+    {
+      "added": "2026-12-22",
+      "au": 1,
+      "ex": "I'm in charge of food for the picnic, and Leo is bringing the blankets.",
+      "exru": "Я отвечаю за еду для пикника, а Лео принесёт пледы.",
+      "id": "skinny-youre-in-charge-of-supplies",
+      "note": "Джесси распределяет работу между друзьями. Be in charge of указывает, кто отвечает за дело, даже если помогают другие. После of можно назвать задачу одним словом или поставить глагол с окончанием -ing. Перед charge в этом выражении артикля нет.",
+      "reg": "нейтральное, при распределении обязанностей",
+      "ru": "Тощий, за припасы отвечаешь ты.",
+      "sources": [
+        {
+          "episode": "S03E06 Sunset",
+          "locator": "Printed page 15, PDF page 18. Jesse assigns supplies to Skinny Pete, then promises him a list. A full stop separates the name in the script.",
+          "short_excerpt": true,
+          "speaker": "Jesse Pinkman",
+          "title": "John Shiban — Breaking Bad, “Sunset”, script as broadcast",
+          "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-306-sunset-2010.pdf#page=18"
+        },
+        {
+          "episode": "S03E06 Sunset",
+          "locator": "Cue 133, 00:11:09.419–00:11:11.754. The aired caption includes the name and the assignment in one sentence.",
+          "short_excerpt": true,
+          "speaker": "Jesse Pinkman",
+          "title": "8FLiX — Breaking Bad 3.06, “Sunset”, dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-06-Sunset.pdf#page=13"
+        },
+        {
+          "episode": "S03E06 Sunset",
+          "locator": "At Jesse’s house, Jesse assigns Skinny Pete his task after talking to Badger about the RV.",
+          "short_excerpt": true,
+          "speaker": "Jesse Pinkman",
+          "title": "Forever Dreaming — Breaking Bad 3x06, “Sunset”, speaker-labelled transcript",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?f=165&t=10070"
+        },
+        {
+          "locator": "The B1 phrase for having responsibility for someone or something, including in charge of followed by a noun or an -ing form.",
+          "title": "Cambridge Dictionary — in charge",
+          "url": "https://dictionary.cambridge.org/dictionary/english/in-charge"
+        }
+      ],
+      "term": "Skinny, you're in charge of supplies.",
+      "who": "Джесси Пинкман"
+    }
+  ],
+  "clips": {
+    "skinny-youre-in-charge-of-supplies-t": {
+      "duration": 2.328,
+      "key": "skinny-youre-in-charge-of-supplies-t",
+      "location": [
+        5546016,
+        13968,
+        0.048
+      ],
+      "packed_sha256": "cda21a6240f7533ea2cc7ce86f1caf46bdbc18d99f7b72b53e419bb31b9a5079",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "1e3d277821be08a59d0138e79adfab6ca36a296e7e0de07f404fb18f88ef6169",
+      "text": "Skinny, you're in charge of supplies.",
+      "text_sha256": "a4e5f99d54e9698fd2e2cb6bad141d65d118563139ac148044064500a4c34695",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "skinny-youre-in-charge-of-supplies-x": {
+      "duration": 3.96,
+      "key": "skinny-youre-in-charge-of-supplies-x",
+      "location": [
+        5559984,
+        23760,
+        0.048
+      ],
+      "packed_sha256": "d486458ae732e4fb06568d76b12fb3d77e2056c564f8d2e908e7da0286c4e028",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "1aa46ae8d46f5bc84837142573923f6564f731e66a430c5182018e121bdc77cc",
+      "text": "I'm in charge of food for the picnic, and Leo is bringing the blankets.",
+      "text_sha256": "89e3da80385b511da0c52eef152867d1f7ec4142488f141690d7b4f659722d97",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "whats-stopping-us-t": {
+      "duration": 1.2,
+      "key": "whats-stopping-us-t",
+      "location": [
+        5513328,
+        7200,
+        0.048
+      ],
+      "packed_sha256": "c300c3b5a71f20257928bfc470926cba067d4479d080ece991e33fbb83c56862",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "114806a636ebb5eb5292400de8018c1a32027097742898622e6ffa8964d7165c",
+      "text": "What's stopping us?",
+      "text_sha256": "2735ed54724d08899f8c53ad152c9825391b023c767809e26043c141dbc0148b",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "whats-stopping-us-x": {
+      "duration": 4.248,
+      "key": "whats-stopping-us-x",
+      "location": [
+        5520528,
+        25488,
+        0.048
+      ],
+      "packed_sha256": "5e6733955dd51acbfa842a7678b7fe6495be6e1fc65ef3a17d3d22e41d6dbefa",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "d4bd809fe82705d361392ddd5fd8cce08733d7b2517e46de51224321187f8d69",
+      "text": "The hall is free on Friday. What's stopping us from holding the concert there?",
+      "text_sha256": "b8cb5073b4386148fa5fb6102645d61628c1446d57e20765dbf8dd7df2c6b0b1",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-22",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}

@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "fbdbad74db7fb5c7c97db4da015527085cbf8cc15ca4f6ca26ec9afb255f006c",
+  "cards": [
+    {
+      "added": "2026-12-22",
+      "au": 1,
+      "ex": "The younger players look up to Maya because she stays calm even when the team is losing.",
+      "exru": "Младшие игроки уважают Майю за то, что она сохраняет спокойствие, даже когда команда проигрывает.",
+      "id": "look-up-to",
+      "ipa": "/ˌlʊk ˈʌp tə/ · looked up to · looked up to",
+      "note": "О человеке, которым восхищаешься, говорят I look up to her. Ошибка — поставить her перед up. У выражения look her up другой смысл: навестить давнюю знакомую, когда окажешься в её городе.",
+      "pos": "phrasal verb · переходный · неразделяемый",
+      "ru": "уважать кого-то и восхищаться им",
+      "sources": [
+        {
+          "evidence": "This B2 entry covers admiration for a person and shows the person after to.",
+          "title": "LOOK UP TO SOMEONE | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/look-up-to",
+          "verified_on": "2026-12-22"
+        },
+        {
+          "evidence": "Collins gives the B2 verb pattern and illustrates a personal pronoun after both particles.",
+          "title": "LOOK UP TO definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/look-up-to",
+          "verified_on": "2026-12-22"
+        },
+        {
+          "evidence": "The informal look someone up entry describes visiting an old acquaintance when in their area.",
+          "title": "LOOK UP | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/look-up",
+          "verified_on": "2026-12-22"
+        }
+      ],
+      "term": "look up to"
+    }
+  ],
+  "clips": {
+    "look-up-to-t": {
+      "duration": 0.792,
+      "key": "look-up-to-t",
+      "location": [
+        4544928,
+        4752,
+        0.096
+      ],
+      "packed_sha256": "50bca1bab073c394652718e4e097ed9cb8c8829df3cc3b8459ac67ea05cf5300",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "e70fb54d3989c451380d55bf9687c376fea82f9f95c6973c48a15a4c54db7cca",
+      "text": "look up to",
+      "text_sha256": "e64bef04711a4dca0ff85aec26b4d08f3f7c1b21dce8b9fd39a633003f055a93",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "look-up-to-x": {
+      "duration": 4.704,
+      "key": "look-up-to-x",
+      "location": [
+        4549680,
+        28224,
+        0.0
+      ],
+      "packed_sha256": "fb6c7ef871a3b9356e81d9bf10afe74cd7341e9f286fbe00ad63dde22ba5f356",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "ab6b11ca23e4b21ccbd019c16e24ce7a335b3e896b226fae08b182a498551f01",
+      "text": "The younger players look up to Maya because she stays calm even when the team is losing.",
+      "text_sha256": "289236660c2b17abc21b4ec8b0816794d3a7498c33c5081e5d36264da2502561",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-22",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}

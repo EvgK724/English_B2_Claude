@@ -45148,6 +45148,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "look-up-to-t": {
+          "duration": 0.792,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "e64bef04711a4dca0ff85aec26b4d08f3f7c1b21dce8b9fd39a633003f055a93",
+          "packed_sha256": "50bca1bab073c394652718e4e097ed9cb8c8829df3cc3b8459ac67ea05cf5300",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "e70fb54d3989c451380d55bf9687c376fea82f9f95c6973c48a15a4c54db7cca",
+          "signature": "d9a187cfcc5617dbf7a8c76f10f5b81c6c20c11237cb1f40ebb1fed227d0100f",
+          "source": "Microsoft-Edge-TTS",
+          "text": "look up to",
+          "text_sha256": "e64bef04711a4dca0ff85aec26b4d08f3f7c1b21dce8b9fd39a633003f055a93",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "look-up-to-x": {
+          "duration": 4.704,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "289236660c2b17abc21b4ec8b0816794d3a7498c33c5081e5d36264da2502561",
+          "packed_sha256": "fb6c7ef871a3b9356e81d9bf10afe74cd7341e9f286fbe00ad63dde22ba5f356",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "ab6b11ca23e4b21ccbd019c16e24ce7a335b3e896b226fae08b182a498551f01",
+          "signature": "9665229a1874012903dd717ebd2f2a369f7c48f579689f747690374733e63e0d",
+          "source": "Microsoft-Edge-TTS",
+          "text": "The younger players look up to Maya because she stays calm even when the team is losing.",
+          "text_sha256": "289236660c2b17abc21b4ec8b0816794d3a7498c33c5081e5d36264da2502561",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "look-up-x": {
           "duration": 5.52,
           "edge_tts": "7.3.1",
