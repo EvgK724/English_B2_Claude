@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-23",
+        "au": 1,
+        "ex": "Nina's yellow suitcase stood out from the others on the luggage belt, so she spotted it straight away.",
+        "exru": "Жёлтый чемодан Нины выделялся среди остальных на багажной ленте, поэтому она сразу его заметила.",
+        "id": "stand-out",
+        "ipa": "/stænd ˈaʊt/ · stood out · stood out",
+        "note": "Когда называете группу, говорите stand out from the rest. Ошибка — пропустить from. The bag stands out означает «сумка бросается в глаза», а I can pick it out — «я могу узнать её среди других».",
+        "pos": "phrasal verb · непереходный · неразделяемый",
+        "ru": "выделяться, бросаться в глаза",
+        "sources": [
+          {
+            "evidence": "The B2 entry covers visual prominence and gives stood for both past forms.",
+            "title": "STAND OUT | meaning - Cambridge Learner's Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/learner-english/stand-out",
+            "verified_on": "2026-12-23"
+          },
+          {
+            "evidence": "The entry shows how from introduces the group or background against which something is noticeable.",
+            "title": "stand out phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/stand-out",
+            "verified_on": "2026-12-23"
+          },
+          {
+            "evidence": "The recognition sense takes the person or thing that an observer distinguishes in a group as its object.",
+            "title": "PICK OUT definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/pick-out",
+            "verified_on": "2026-12-23"
+          }
+        ],
+        "term": "stand out"
+      }
+    ],
+    "date": "2026-12-23"
+  },
+  "batch_sha256": "e06da9b21f787f2f187a0b01c9df49c32d80f5a6b6b290799fd892ceb084dabd",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-23T06:26:23.232366Z"
+}
