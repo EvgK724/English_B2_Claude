@@ -1,0 +1,89 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-23",
+        "au": 1,
+        "ex": "Once we get the permit, we're home free.",
+        "exru": "Как только получим разрешение, можно считать, что дело сделано.",
+        "id": "youre-home-free",
+        "note": "Сол уверяет Джесси, что неприятности с агентами позади. Be home free говорят, когда главное препятствие уже пройдено и можно рассчитывать на успех. После be ставь home free целиком, без предлога перед home.",
+        "reg": "разговорное, американское",
+        "ru": "Всё, теперь ты можешь выдохнуть.",
+        "sources": [
+          {
+            "episode": "S03E07 One Minute",
+            "locator": "Printed page 8, PDF page 11. Saul speaks to Jesse in the hospital after explaining why the DEA will keep its distance.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "Thomas Schnauz — Breaking Bad, “One Minute”, script as broadcast",
+            "url": "https://f004.backblazeb2.com/file/screenplays/posts/breaking-bad-2008/episodes/Breaking%20Bad%20307%20-%20Release.pdf#page=11"
+          },
+          {
+            "episode": "S03E07 One Minute",
+            "locator": "Cue 53, 00:07:28.782–00:07:29.991. Saul reassures Jesse at his bedside.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "8FLiX — Breaking Bad 3.07, “One Minute”, dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-07-One-Minute.pdf#page=7"
+          },
+          {
+            "locator": "US informal idiom describing success after the hardest part is over.",
+            "title": "Cambridge Dictionary — be home free",
+            "url": "https://dictionary.cambridge.org/dictionary/english/be-home-free"
+          }
+        ],
+        "term": "You're home free.",
+        "who": "Сол Гудман"
+      },
+      {
+        "added": "2026-12-23",
+        "au": 1,
+        "ex": "Let's call Maya. We haven't talked to her in forever.",
+        "exru": "Давай позвоним Майе. Мы с ней сто лет не разговаривали.",
+        "id": "we-havent-been-there-in-forever",
+        "note": "Уолт предлагает съездить туда, где семья давно не бывала. In forever здесь означает «целую вечность». Haven't been there даёт понять, что они уже бывали в этом месте. Если хочется сказать «мы там вообще никогда не были», подойдёт we've never been there.",
+        "reg": "разговорное, американское",
+        "ru": "Мы там сто лет не были.",
+        "sources": [
+          {
+            "episode": "S05E14 Ozymandias",
+            "locator": "Scene 3, printed page 6, PDF page 9. Skyler answers Walt's suggestion to visit Tinkertown and Madrid. The script joins her preceding exclamation to the sentence.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Moira Walley-Beckett — Breaking Bad, “Ozymandias”, final production draft dated April 1, 2013",
+            "url": "https://thescriptsavant.com/tv/Breaking_Bad_5x14_-_Ozymandias.pdf#page=9"
+          },
+          {
+            "episode": "S05E14 Ozymandias",
+            "locator": "Cue 95, 00:04:28.691–00:04:32.027. Skyler's sentence follows a separate exclamation in the aired phone call.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Subtitle Cat — S05-E14 Ozymandias, English subtitles",
+            "url": "https://www.subtitlecat.com/subs/89/S05-E14%20Ozymandias.html"
+          },
+          {
+            "episode": "S05E14 Ozymandias",
+            "locator": "Opening phone call, immediately after Walt suggests stopping for lunch in Madrid.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Forever Dreaming — Breaking Bad 5x14, “Ozymandias”, episode transcript",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10104"
+          },
+          {
+            "locator": "Informal sense 2, expressing a very long time.",
+            "title": "Oxford Advanced Learner’s Dictionary — forever",
+            "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/forever"
+          }
+        ],
+        "term": "We haven't been there in forever.",
+        "who": "Скайлер Уайт"
+      }
+    ],
+    "date": "2026-12-23"
+  },
+  "batch_sha256": "b433b5b382fab57a55c29d65415f62971fe18ee79b2eced8a1468418154e31a6",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-23T03:41:51.949893Z"
+}
