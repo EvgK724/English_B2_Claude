@@ -1,0 +1,160 @@
+{
+  "batch_sha256": "b433b5b382fab57a55c29d65415f62971fe18ee79b2eced8a1468418154e31a6",
+  "cards": [
+    {
+      "added": "2026-12-23",
+      "au": 1,
+      "ex": "Once we get the permit, we're home free.",
+      "exru": "Как только получим разрешение, можно считать, что дело сделано.",
+      "id": "youre-home-free",
+      "note": "Сол уверяет Джесси, что неприятности с агентами позади. Be home free говорят, когда главное препятствие уже пройдено и можно рассчитывать на успех. После be ставь home free целиком, без предлога перед home.",
+      "reg": "разговорное, американское",
+      "ru": "Всё, теперь ты можешь выдохнуть.",
+      "sources": [
+        {
+          "episode": "S03E07 One Minute",
+          "locator": "Printed page 8, PDF page 11. Saul speaks to Jesse in the hospital after explaining why the DEA will keep its distance.",
+          "short_excerpt": true,
+          "speaker": "Saul Goodman",
+          "title": "Thomas Schnauz — Breaking Bad, “One Minute”, script as broadcast",
+          "url": "https://f004.backblazeb2.com/file/screenplays/posts/breaking-bad-2008/episodes/Breaking%20Bad%20307%20-%20Release.pdf#page=11"
+        },
+        {
+          "episode": "S03E07 One Minute",
+          "locator": "Cue 53, 00:07:28.782–00:07:29.991. Saul reassures Jesse at his bedside.",
+          "short_excerpt": true,
+          "speaker": "Saul Goodman",
+          "title": "8FLiX — Breaking Bad 3.07, “One Minute”, dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-07-One-Minute.pdf#page=7"
+        },
+        {
+          "locator": "US informal idiom describing success after the hardest part is over.",
+          "title": "Cambridge Dictionary — be home free",
+          "url": "https://dictionary.cambridge.org/dictionary/english/be-home-free"
+        }
+      ],
+      "term": "You're home free.",
+      "who": "Сол Гудман"
+    },
+    {
+      "added": "2026-12-23",
+      "au": 1,
+      "ex": "Let's call Maya. We haven't talked to her in forever.",
+      "exru": "Давай позвоним Майе. Мы с ней сто лет не разговаривали.",
+      "id": "we-havent-been-there-in-forever",
+      "note": "Уолт предлагает съездить туда, где семья давно не бывала. In forever здесь означает «целую вечность». Haven't been there даёт понять, что они уже бывали в этом месте. Если хочется сказать «мы там вообще никогда не были», подойдёт we've never been there.",
+      "reg": "разговорное, американское",
+      "ru": "Мы там сто лет не были.",
+      "sources": [
+        {
+          "episode": "S05E14 Ozymandias",
+          "locator": "Scene 3, printed page 6, PDF page 9. Skyler answers Walt's suggestion to visit Tinkertown and Madrid. The script joins her preceding exclamation to the sentence.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Moira Walley-Beckett — Breaking Bad, “Ozymandias”, final production draft dated April 1, 2013",
+          "url": "https://thescriptsavant.com/tv/Breaking_Bad_5x14_-_Ozymandias.pdf#page=9"
+        },
+        {
+          "episode": "S05E14 Ozymandias",
+          "locator": "Cue 95, 00:04:28.691–00:04:32.027. Skyler's sentence follows a separate exclamation in the aired phone call.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Subtitle Cat — S05-E14 Ozymandias, English subtitles",
+          "url": "https://www.subtitlecat.com/subs/89/S05-E14%20Ozymandias.html"
+        },
+        {
+          "episode": "S05E14 Ozymandias",
+          "locator": "Opening phone call, immediately after Walt suggests stopping for lunch in Madrid.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Forever Dreaming — Breaking Bad 5x14, “Ozymandias”, episode transcript",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10104"
+        },
+        {
+          "locator": "Informal sense 2, expressing a very long time.",
+          "title": "Oxford Advanced Learner’s Dictionary — forever",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/forever"
+        }
+      ],
+      "term": "We haven't been there in forever.",
+      "who": "Скайлер Уайт"
+    }
+  ],
+  "clips": {
+    "we-havent-been-there-in-forever-t": {
+      "duration": 1.656,
+      "key": "we-havent-been-there-in-forever-t",
+      "location": [
+        5605200,
+        9936,
+        0.048
+      ],
+      "packed_sha256": "3979559d306dc474aeba6e5fd50b98b022521f0b6c4a0ec92c9a582d3188ad79",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "d12c519c63ec0d132a957e67cb06dad8a248df265442c6bd4c8c43ed1d0aa816",
+      "text": "We haven't been there in forever.",
+      "text_sha256": "28443c81f4b5cacf3155e36b069b5f8a7987973abecc76617e8f377ba479e264",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "we-havent-been-there-in-forever-x": {
+      "duration": 3.048,
+      "key": "we-havent-been-there-in-forever-x",
+      "location": [
+        5615136,
+        18288,
+        0.048
+      ],
+      "packed_sha256": "3b6235d3a841201a5d7d2e3301877e159d91647c4d1747e27dcd8f396aedf433",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4f0d37057f3acd922aca592e606fc54f1eb19345538145b922310e9898d5999c",
+      "text": "Let's call Maya. We haven't talked to her in forever.",
+      "text_sha256": "b80308a6cdc2d39c32e8a635b0df03bb7e4dc47c3e52366f46c2ec4eb13eefc5",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "youre-home-free-t": {
+      "duration": 1.128,
+      "key": "youre-home-free-t",
+      "location": [
+        5583744,
+        6768,
+        0.048
+      ],
+      "packed_sha256": "a191aabb8f52d1448a9d008018a471f4842fa51ce3a5e265277daba6fe698189",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "f81ffeee2561e1a143afc7f83e9c796d2e551a444685ca32f52bf8a2ee0f85bd",
+      "text": "You're home free.",
+      "text_sha256": "769a4c2ff34922b576485dc30cc34cc277a910cc4c6923293decadb63461f711",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "youre-home-free-x": {
+      "duration": 2.448,
+      "key": "youre-home-free-x",
+      "location": [
+        5590512,
+        14688,
+        0.048
+      ],
+      "packed_sha256": "c0aee33e6c2bcbceed844b89bb45877ad2d92ef2a65401029030a0dfe22d3f1b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "be66c555c574d31675f3cb812d7a1652709e4ed8e12f3e0ac80664fd961c77cc",
+      "text": "Once we get the permit, we're home free.",
+      "text_sha256": "dad4e5d26ee115f2bb2dd9673c14bc952215f86a4872b635e9e286dc6681eb4a",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-23",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}

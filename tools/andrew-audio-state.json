@@ -5838,6 +5838,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "we-havent-been-there-in-forever-t": {
+      "duration": 1.656,
+      "edge_tts": "7.3.1",
+      "key": "we-havent-been-there-in-forever-t",
+      "ledger": "data/daily/2026-12-23-bbapp.json",
+      "location": [
+        5605200,
+        9936,
+        0.048
+      ],
+      "packed_sha256": "3979559d306dc474aeba6e5fd50b98b022521f0b6c4a0ec92c9a582d3188ad79",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "d12c519c63ec0d132a957e67cb06dad8a248df265442c6bd4c8c43ed1d0aa816",
+      "signature": "61f7474e39eae94c7f0ccbbc12e064c4df469eeaff8b116e47ae9391cde88d43",
+      "source": "Microsoft-Edge-TTS",
+      "text": "We haven't been there in forever.",
+      "text_sha256": "28443c81f4b5cacf3155e36b069b5f8a7987973abecc76617e8f377ba479e264",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "we-havent-been-there-in-forever-x": {
+      "duration": 3.048,
+      "edge_tts": "7.3.1",
+      "key": "we-havent-been-there-in-forever-x",
+      "ledger": "data/daily/2026-12-23-bbapp.json",
+      "location": [
+        5615136,
+        18288,
+        0.048
+      ],
+      "packed_sha256": "3b6235d3a841201a5d7d2e3301877e159d91647c4d1747e27dcd8f396aedf433",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4f0d37057f3acd922aca592e606fc54f1eb19345538145b922310e9898d5999c",
+      "signature": "80fb919eb552feea25e43b31334fb962a5b2d66f37a430b057c9ff64d42259c4",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Let's call Maya. We haven't talked to her in forever.",
+      "text_sha256": "b80308a6cdc2d39c32e8a635b0df03bb7e4dc47c3e52366f46c2ec4eb13eefc5",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "we-should-hang-out-more-often-t": {
       "duration": 1.56,
       "edge_tts": "7.3.1",
@@ -7021,6 +7063,48 @@
       "source": "reviewed-existing-Andrew-baseline",
       "text": "You think we should have ordered the MRI sooner? You're damn right we should have.",
       "text_sha256": "c3b3e534cb3959b7de46f50743daaef8fee269e06cf1484e16b09113abb8af42",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "youre-home-free-t": {
+      "duration": 1.128,
+      "edge_tts": "7.3.1",
+      "key": "youre-home-free-t",
+      "ledger": "data/daily/2026-12-23-bbapp.json",
+      "location": [
+        5583744,
+        6768,
+        0.048
+      ],
+      "packed_sha256": "a191aabb8f52d1448a9d008018a471f4842fa51ce3a5e265277daba6fe698189",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "f81ffeee2561e1a143afc7f83e9c796d2e551a444685ca32f52bf8a2ee0f85bd",
+      "signature": "8317e9f30c4bc862dd2d771561a90eb152793326476bbaea3cf4026557cd75a3",
+      "source": "Microsoft-Edge-TTS",
+      "text": "You're home free.",
+      "text_sha256": "769a4c2ff34922b576485dc30cc34cc277a910cc4c6923293decadb63461f711",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "youre-home-free-x": {
+      "duration": 2.448,
+      "edge_tts": "7.3.1",
+      "key": "youre-home-free-x",
+      "ledger": "data/daily/2026-12-23-bbapp.json",
+      "location": [
+        5590512,
+        14688,
+        0.048
+      ],
+      "packed_sha256": "c0aee33e6c2bcbceed844b89bb45877ad2d92ef2a65401029030a0dfe22d3f1b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "be66c555c574d31675f3cb812d7a1652709e4ed8e12f3e0ac80664fd961c77cc",
+      "signature": "c9aac0643afc8c0366b7fbe91e2f7601c1b5a29844be039b12a6a4ef4345ebb7",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Once we get the permit, we're home free.",
+      "text_sha256": "dad4e5d26ee115f2bb2dd9673c14bc952215f86a4872b635e9e286dc6681eb4a",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
