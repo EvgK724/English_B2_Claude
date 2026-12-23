@@ -45903,6 +45903,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "stand-out-t": {
+          "duration": 0.96,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "b7bffce5b9705a0667d950e78ae1424fd1938e9deda586f2506b074b993447c8",
+          "packed_sha256": "0249698d8883ccc682ac5a5266de3d6abd39ffef9dc18054a2e53ff611f9952a",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "4c03a407f4ba82c44795fe46e4f16e4abb3a3981e87ad3f5841477b4fa070e2c",
+          "signature": "b3bd7c75e6a214881e7980cde7fb8962547b05b8c8c24db63c17243886d0c737",
+          "source": "Microsoft-Edge-TTS",
+          "text": "stand out",
+          "text_sha256": "b7bffce5b9705a0667d950e78ae1424fd1938e9deda586f2506b074b993447c8",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "stand-out-x": {
+          "duration": 5.424,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "531efca7ea5ad313afe050b5f0f7826e2dd712fbe432eabdba0864bdfb6d111c",
+          "packed_sha256": "9f61743e013badc87cbc1372d863a190e30d3b3495f6ca69b24faa8dcaa8547b",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "e7b6276f088efaf942092fb90b9c4af7acb578da1cdcef64dfe8f65bcc551bb0",
+          "signature": "bc71ad7b198102f660c8f8d3523e95b5e7c6c3b66ce70b0ab1eea36623227b5e",
+          "source": "Microsoft-Edge-TTS",
+          "text": "Nina's yellow suitcase stood out from the others on the luggage belt, so she spotted it straight away.",
+          "text_sha256": "531efca7ea5ad313afe050b5f0f7826e2dd712fbe432eabdba0864bdfb6d111c",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "step-in-t": {
           "duration": 0.888,
           "edge_tts": "7.3.1",

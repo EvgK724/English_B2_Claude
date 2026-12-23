@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "e06da9b21f787f2f187a0b01c9df49c32d80f5a6b6b290799fd892ceb084dabd",
+  "cards": [
+    {
+      "added": "2026-12-23",
+      "au": 1,
+      "ex": "Nina's yellow suitcase stood out from the others on the luggage belt, so she spotted it straight away.",
+      "exru": "Жёлтый чемодан Нины выделялся среди остальных на багажной ленте, поэтому она сразу его заметила.",
+      "id": "stand-out",
+      "ipa": "/stænd ˈaʊt/ · stood out · stood out",
+      "note": "Когда называете группу, говорите stand out from the rest. Ошибка — пропустить from. The bag stands out означает «сумка бросается в глаза», а I can pick it out — «я могу узнать её среди других».",
+      "pos": "phrasal verb · непереходный · неразделяемый",
+      "ru": "выделяться, бросаться в глаза",
+      "sources": [
+        {
+          "evidence": "The B2 entry covers visual prominence and gives stood for both past forms.",
+          "title": "STAND OUT | meaning - Cambridge Learner's Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/stand-out",
+          "verified_on": "2026-12-23"
+        },
+        {
+          "evidence": "The entry shows how from introduces the group or background against which something is noticeable.",
+          "title": "stand out phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/stand-out",
+          "verified_on": "2026-12-23"
+        },
+        {
+          "evidence": "The recognition sense takes the person or thing that an observer distinguishes in a group as its object.",
+          "title": "PICK OUT definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/pick-out",
+          "verified_on": "2026-12-23"
+        }
+      ],
+      "term": "stand out"
+    }
+  ],
+  "clips": {
+    "stand-out-t": {
+      "duration": 0.96,
+      "key": "stand-out-t",
+      "location": [
+        4577904,
+        5760,
+        0.096
+      ],
+      "packed_sha256": "0249698d8883ccc682ac5a5266de3d6abd39ffef9dc18054a2e53ff611f9952a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4c03a407f4ba82c44795fe46e4f16e4abb3a3981e87ad3f5841477b4fa070e2c",
+      "text": "stand out",
+      "text_sha256": "b7bffce5b9705a0667d950e78ae1424fd1938e9deda586f2506b074b993447c8",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "stand-out-x": {
+      "duration": 5.424,
+      "key": "stand-out-x",
+      "location": [
+        4583664,
+        32544,
+        0.12
+      ],
+      "packed_sha256": "9f61743e013badc87cbc1372d863a190e30d3b3495f6ca69b24faa8dcaa8547b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "e7b6276f088efaf942092fb90b9c4af7acb578da1cdcef64dfe8f65bcc551bb0",
+      "text": "Nina's yellow suitcase stood out from the others on the luggage belt, so she spotted it straight away.",
+      "text_sha256": "531efca7ea5ad313afe050b5f0f7826e2dd712fbe432eabdba0864bdfb6d111c",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-23",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
