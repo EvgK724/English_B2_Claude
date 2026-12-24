@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-24",
+        "au": 1,
+        "ex": "The desk wouldn't fit through the door, so we took it apart and carried the pieces upstairs.",
+        "exru": "Письменный стол не проходил в дверь, поэтому мы разобрали его и подняли детали наверх.",
+        "id": "take-apart",
+        "ipa": "/teɪk əˈpɑːt/ · took apart · taken apart",
+        "note": "Можно сказать take the desk apart или take apart the desk. Местоимение ставьте между словами: take it apart. Ошибка — take apart it. Если стол сам развалился, скажите the desk fell apart.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "разобрать на части",
+        "sources": [
+          {
+            "evidence": "The entry gives the forms took and taken and illustrates noun objects on both sides of apart in the dismantling sense.",
+            "title": "TAKE SOMETHING APART - Cambridge English Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/take-apart",
+            "verified_on": "2026-12-24"
+          },
+          {
+            "evidence": "The grammar entry explains why a personal pronoun precedes the particle in a separable phrasal verb.",
+            "title": "Phrasal verbs and multi-word verbs – Cambridge Grammar",
+            "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/verbs-phrasal-verbs",
+            "verified_on": "2026-12-24"
+          },
+          {
+            "evidence": "The physical sense describes an object coming to pieces. The object itself is the subject of fall apart.",
+            "title": "fall apart phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/fall-apart",
+            "verified_on": "2026-12-24"
+          }
+        ],
+        "term": "take apart"
+      }
+    ],
+    "date": "2026-12-24"
+  },
+  "batch_sha256": "6a4398fe67bc214ef19dd9cdbe7e3e86a62b08dab91221c2cf89b75e636c73b7",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-24T06:23:01.427781Z"
+}
