@@ -1,0 +1,97 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-24",
+        "au": 1,
+        "ex": "Our neighbor came through for us when the babysitter canceled.",
+        "exru": "Сосед нас выручил, когда няня сказала, что не придёт.",
+        "id": "i-mean-marie-really-came-through-for-us",
+        "note": "Мари помогла Уолту попасть на приём к врачу. Come through for someone значит «выручить кого-то в нужный момент». После for ставь того, кому помогли: for me, for us. I mean в начале можно передать интонацией.",
+        "reg": "разговорное, с благодарностью",
+        "ru": "Мари нас и правда выручила.",
+        "sources": [
+          {
+            "episode": "S01E04 Cancer Man",
+            "locator": "Scene 21, printed p. 20, White dining room. Skyler tells Walt who helped secure the appointment. The draft omits the opening discourse marker and the final for us heard in the episode.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Vince Gilligan — Breaking Bad, ‘Cancer Man’, final draft, October 19, 2007",
+            "url": "https://www.scribd.com/document/510484628/1x04-CANCER-MAN-Vince-Gilligan-10-19-2007"
+          },
+          {
+            "episode": "S01E04 Cancer Man",
+            "locator": "PDF p. 21, cue 220, 00:17:53.322–00:17:55.575. The complete aired sentence follows the news of the Friday appointment.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "8FLiX — Breaking Bad 1.04, ‘Cancer Man’, dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-1-04-Cancer-Man.pdf#page=21"
+          },
+          {
+            "episode": "S01E04 Cancer Man",
+            "locator": "Dining-room conversation, after Skyler names Dr. Delcavoli and before she mentions Marie's boss calling.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Subtitle Cat — Breaking Bad S01E04, English Blu-ray subtitles",
+            "url": "https://www.subtitlecat.com/subs/39/BrBa.S01E04.720p.BrRip.x264.html"
+          },
+          {
+            "locator": "Synonyms panel, come through (for somebody), somewhat informal sense of helping someone in difficulty.",
+            "title": "Oxford Advanced American Dictionary — come through",
+            "url": "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/come-through"
+          }
+        ],
+        "term": "I mean, Marie really came through for us.",
+        "who": "Скайлер Уайт"
+      },
+      {
+        "added": "2026-12-24",
+        "au": 1,
+        "ex": "I think the museum is free on Fridays, but don't quote me on that.",
+        "exru": "Кажется, по пятницам вход в музей бесплатный, но я за это не ручаюсь.",
+        "id": "dont-quote-me-on-that",
+        "note": "Уолт объясняет Гусу, как работает память, но сомневается, что верно помнит детали. Так можно оговориться после ответа, в котором ты не уверен. В выражении quote someone on something нужен предлог on: that отсылает к тому, что ты только что сказал.",
+        "reg": "разговорное, оговорка",
+        "ru": "Только на меня не ссылайся.",
+        "sources": [
+          {
+            "episode": "S03E11 Abiquiu",
+            "locator": "Printed p. 46, dinner at Gus's house. Walt qualifies his explanation of relational memory before saying his biology is rusty.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Thomas Schnauz and John Shiban — Breaking Bad, ‘Abiquiu’, script as broadcast",
+            "url": "https://f004.backblazeb2.com/file/screenplays/posts/breaking-bad-2008/episodes/Breaking%20Bad%20311%20-%20Release.pdf#page=49"
+          },
+          {
+            "episode": "S03E11 Abiquiu",
+            "locator": "PDF p. 49, opening clause of cue 560, 00:42:55.323–00:42:57.450. The subtitle continues with a false start on the next thought.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "8FLiX — Breaking Bad 3.11, ‘Abiquiu’, dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-11-Abiquiu.pdf#page=49"
+          },
+          {
+            "episode": "S03E11 Abiquiu",
+            "locator": "Scene: Gus’s House, Walt's answer to Gus's question about the smell of the stew and childhood memories.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Forever Dreaming — Breaking Bad 3x11, ‘Abiquiu’, episode transcript",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10075"
+          },
+          {
+            "locator": "Verb, SAY sense, construction quote someone on something.",
+            "title": "Cambridge Dictionary — quote",
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/quote"
+          }
+        ],
+        "term": "Don't quote me on that.",
+        "who": "Уолтер Уайт"
+      }
+    ],
+    "date": "2026-12-24"
+  },
+  "batch_sha256": "4588d490b35320a26d27592b3e4eb202840eabe3051bc9e956ffbfa24f957690",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-24T03:51:47.428972Z"
+}
