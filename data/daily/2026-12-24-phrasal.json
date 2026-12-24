@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "6a4398fe67bc214ef19dd9cdbe7e3e86a62b08dab91221c2cf89b75e636c73b7",
+  "cards": [
+    {
+      "added": "2026-12-24",
+      "au": 1,
+      "ex": "The desk wouldn't fit through the door, so we took it apart and carried the pieces upstairs.",
+      "exru": "Письменный стол не проходил в дверь, поэтому мы разобрали его и подняли детали наверх.",
+      "id": "take-apart",
+      "ipa": "/teɪk əˈpɑːt/ · took apart · taken apart",
+      "note": "Можно сказать take the desk apart или take apart the desk. Местоимение ставьте между словами: take it apart. Ошибка — take apart it. Если стол сам развалился, скажите the desk fell apart.",
+      "pos": "phrasal verb · переходный · разделяемый",
+      "ru": "разобрать на части",
+      "sources": [
+        {
+          "evidence": "The entry gives the forms took and taken and illustrates noun objects on both sides of apart in the dismantling sense.",
+          "title": "TAKE SOMETHING APART - Cambridge English Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/take-apart",
+          "verified_on": "2026-12-24"
+        },
+        {
+          "evidence": "The grammar entry explains why a personal pronoun precedes the particle in a separable phrasal verb.",
+          "title": "Phrasal verbs and multi-word verbs – Cambridge Grammar",
+          "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/verbs-phrasal-verbs",
+          "verified_on": "2026-12-24"
+        },
+        {
+          "evidence": "The physical sense describes an object coming to pieces. The object itself is the subject of fall apart.",
+          "title": "fall apart phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/fall-apart",
+          "verified_on": "2026-12-24"
+        }
+      ],
+      "term": "take apart"
+    }
+  ],
+  "clips": {
+    "take-apart-t": {
+      "duration": 0.936,
+      "key": "take-apart-t",
+      "location": [
+        4616208,
+        5616,
+        0.096
+      ],
+      "packed_sha256": "4cef4c385fa7b588405fc60ca3a0f308294385cf1203be8efb1376661622efa9",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "717c7ee1a270d532641184f655e1b8dd550399754093389fad5e380c5dc9f182",
+      "text": "take apart",
+      "text_sha256": "e7e64a7a13371a6e1aaee438ba5b4aef76140655685a1b7efe8923e65390dfc5",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "take-apart-x": {
+      "duration": 4.92,
+      "key": "take-apart-x",
+      "location": [
+        4621824,
+        29520,
+        0.096
+      ],
+      "packed_sha256": "c5d007a258740a38ed656c575556518d19ce5d6ba0f6d6fbaf9a70027c4bba6d",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "843a32b2f49b319c18d6a2d28bde5387b7fdb5dd4e2595dd82eec01726b8d6c0",
+      "text": "The desk wouldn't fit through the door, so we took it apart and carried the pieces upstairs.",
+      "text_sha256": "2454c6b464929273090dd3bbeaa4ea25a4c59da71b887e6535470af01f52d040",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-24",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}

@@ -1072,6 +1072,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "dont-quote-me-on-that-t": {
+      "duration": 1.32,
+      "edge_tts": "7.3.1",
+      "key": "dont-quote-me-on-that-t",
+      "ledger": "data/daily/2026-12-24-bbapp.json",
+      "location": [
+        5668128,
+        7920,
+        0.048
+      ],
+      "packed_sha256": "3c67342914324457d74af7c2114442527b439a794b4981c2b7f0d56c0a7d3b60",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9fdf54847e1920c99e19428509ac99b4f8dd3d533783242c64b105d5a3c17b7a",
+      "signature": "84f8179e0c4dbad089a69a43273c110e98f4a6b25bc98867714d065374f2ee9e",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Don't quote me on that.",
+      "text_sha256": "0edc642b683a4bdc57c3ccd17a10ed406a9d419f01de774a69e0ef1b29d7bde9",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "dont-quote-me-on-that-x": {
+      "duration": 3.888,
+      "edge_tts": "7.3.1",
+      "key": "dont-quote-me-on-that-x",
+      "ledger": "data/daily/2026-12-24-bbapp.json",
+      "location": [
+        5676048,
+        23328,
+        0.048
+      ],
+      "packed_sha256": "f98b24c1e10f2eba021db141ff504762e7d36ac279880a5a8fba887c06601223",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "c0f224b22fd1e1e679b7971967dccbf8e944dbf3bbf4ad650c297c01bcb21b40",
+      "signature": "909694a971588f69cc8b69ca7c1b8bd57c3c6e89234e4c4c75fa01d2cb23c2f3",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I think the museum is free on Fridays, but don't quote me on that.",
+      "text_sha256": "aad637fbbac02363fae1dd36ae16558593ca25b6580c472fe9c6cdaf38b42ccf",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "either-or-t": {
       "baseline_parameters_verified": false,
       "location": [
@@ -2293,6 +2335,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "My mom taught me to fix bikes. I learned from the best.",
       "text_sha256": "89122a16f0be8e827db726640692951197bd530cca2201cda0cdd3fd175fb0dd",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "i-mean-marie-really-came-through-for-us-t": {
+      "duration": 2.736,
+      "edge_tts": "7.3.1",
+      "key": "i-mean-marie-really-came-through-for-us-t",
+      "ledger": "data/daily/2026-12-24-bbapp.json",
+      "location": [
+        5633424,
+        16416,
+        0.048
+      ],
+      "packed_sha256": "85d27e88b1da52a72283823b0ee3e50c430b711cfb89911449aa43de825ca3f0",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "2dd71be0a6cc1aa790f8ca88154adc2c940565188ea752868a936198e674ce9d",
+      "signature": "316d88e878a3152f4739e0d7249f1363166e19fce4c0badd070814ada15253c2",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I mean, Marie really came through for us.",
+      "text_sha256": "653032ddaf17e8cfbb12ae4ffe72370eda7e83c7f7889e25ec731da7f89ed90f",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "i-mean-marie-really-came-through-for-us-x": {
+      "duration": 3.048,
+      "edge_tts": "7.3.1",
+      "key": "i-mean-marie-really-came-through-for-us-x",
+      "ledger": "data/daily/2026-12-24-bbapp.json",
+      "location": [
+        5649840,
+        18288,
+        0.048
+      ],
+      "packed_sha256": "800c3ec57874b5634e7e73ffae1da1301bc37c4036f99ee23a59512f0667f5b6",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4fef00d755effffcdfc37083a221ade69aa6683a0d7ed56c8c0d6d26ab7c3300",
+      "signature": "e6fd99f84bad8f13f348b39f4879e9ff1d1caef8debfea7582deb579c0f7f20d",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Our neighbor came through for us when the babysitter canceled.",
+      "text_sha256": "c5c8fa1e721966706b070487547ed3f468ceafb5eb8c51e5e87c4411ab6df021",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
