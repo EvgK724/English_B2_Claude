@@ -45593,6 +45593,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "put-together-t": {
+          "duration": 0.792,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "3a3c8086399c7ee0180bc07817eedd34f292dbf49e54bf5df2ff73ff4efcac64",
+          "packed_sha256": "d29c2535a96c7a828a9db3d9aeb319802870272bfe6e274edb0e297c76e1c411",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "1e9bd350e714c3a27230c09c06932a292ddc463b29eddcbe4e12f8b1dc970e5f",
+          "signature": "a61c2c31e2afa315b6baafc5c054a37c16a8d64db95c65eac1bf5241196dd22c",
+          "source": "Microsoft-Edge-TTS",
+          "text": "put together",
+          "text_sha256": "3a3c8086399c7ee0180bc07817eedd34f292dbf49e54bf5df2ff73ff4efcac64",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "put-together-x": {
+          "duration": 4.056,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "ecd3d5f831efec128f5c196618ba6a12223a49452716b863a27bcf0ca5d3e955",
+          "packed_sha256": "163bb19967617ecd87d34330207f414c68be6e0dcb8c5c45573e02f2b18e5c6e",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "49481455adf650929da6c3cbe601c7ed9420e7873b9a83a28b702728c5a41fd8",
+          "signature": "d4057177188c2b9ef74ef81f0760eb55a99077b29ff9928336b436cd18e07434",
+          "source": "Microsoft-Edge-TTS",
+          "text": "The bookcase arrived in two boxes, but we put it together before lunch.",
+          "text_sha256": "ecd3d5f831efec128f5c196618ba6a12223a49452716b863a27bcf0ca5d3e955",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "put-up-with-t": {
           "duration": 0.84,
           "edge_tts": "7.3.1",

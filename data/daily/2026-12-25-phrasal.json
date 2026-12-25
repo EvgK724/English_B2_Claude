@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "cab987e66ec06323d566ef2b412cc6efe65a3bfb3a4eec601d31e747d6b72261",
+  "cards": [
+    {
+      "added": "2026-12-25",
+      "au": 1,
+      "ex": "The bookcase arrived in two boxes, but we put it together before lunch.",
+      "exru": "Книжный шкаф привезли в двух коробках, но мы успели собрать его до обеда.",
+      "id": "put-together",
+      "ipa": "/pʊt təˈɡeðə/ · put together · put together",
+      "note": "О сборке мебели или модели можно сказать put the bookcase together или put together the bookcase. С местоимением верно put it together. Порядок put together it ошибочен. Глагол assemble означает то же самое и звучит более формально.",
+      "pos": "phrasal verb · переходный · разделяемый",
+      "ru": "собрать из деталей",
+      "sources": [
+        {
+          "evidence": "Cambridge marks the physical assembly sense as B2 and transitive, gives both past forms as put and shows it between the verb and together.",
+          "title": "PUT STH TOGETHER | meaning - Cambridge Learner's Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/put-sth-together",
+          "verified_on": "2026-12-25"
+        },
+        {
+          "evidence": "Collins illustrates both positions for a noun object in the sense of joining parts to make a usable object.",
+          "title": "PUT TOGETHER definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/put-together",
+          "verified_on": "2026-12-25"
+        },
+        {
+          "evidence": "The furniture sense of assemble means fitting parts together, and the synonyms panel labels it rather formal.",
+          "title": "assemble verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/assemble",
+          "verified_on": "2026-12-25"
+        }
+      ],
+      "term": "put together"
+    }
+  ],
+  "clips": {
+    "put-together-t": {
+      "duration": 0.792,
+      "key": "put-together-t",
+      "location": [
+        4651344,
+        4752,
+        0.096
+      ],
+      "packed_sha256": "d29c2535a96c7a828a9db3d9aeb319802870272bfe6e274edb0e297c76e1c411",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "1e9bd350e714c3a27230c09c06932a292ddc463b29eddcbe4e12f8b1dc970e5f",
+      "text": "put together",
+      "text_sha256": "3a3c8086399c7ee0180bc07817eedd34f292dbf49e54bf5df2ff73ff4efcac64",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "put-together-x": {
+      "duration": 4.056,
+      "key": "put-together-x",
+      "location": [
+        4656096,
+        24336,
+        0.12
+      ],
+      "packed_sha256": "163bb19967617ecd87d34330207f414c68be6e0dcb8c5c45573e02f2b18e5c6e",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "49481455adf650929da6c3cbe601c7ed9420e7873b9a83a28b702728c5a41fd8",
+      "text": "The bookcase arrived in two boxes, but we put it together before lunch.",
+      "text_sha256": "ecd3d5f831efec128f5c196618ba6a12223a49452716b863a27bcf0ca5d3e955",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-25",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
