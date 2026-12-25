@@ -1,0 +1,97 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-25",
+        "au": 1,
+        "ex": "Don't cancel dinner on my account. I can join you later.",
+        "exru": "Не отменяйте ужин из-за меня. Я могу присоединиться позже.",
+        "id": "dont-ignore-it-on-my-account",
+        "note": "У Уолта звонит телефон. Хэнк даёт понять, что при нём можно ответить. On my account здесь значит «из-за меня» или «ради меня». Чтобы сказать «ради неё», замени my на her и сохрани предлог on.",
+        "reg": "разговорное, чуть нетерпеливо",
+        "ru": "Если ты из-за меня не берёшь трубку, то ответь.",
+        "sources": [
+          {
+            "episode": "S01E06 Crazy Handful of Nothin'",
+            "locator": "Scene 27, printed p. 23, high-school storage room. Hank speaks while Walt lets his phone ring. The card quotes the complete imperative after Hank's interjection.",
+            "short_excerpt": true,
+            "speaker": "Hank Schrader",
+            "title": "George Mastras — Breaking Bad 1.06, Crazy Handful of Nothin’, final draft, November 12, 2007",
+            "url": "https://www.scribd.com/document/510484619/1x06-Crazy-Handful-of-Nothin-George-Mastras-11-12-2007"
+          },
+          {
+            "episode": "S01E06 Crazy Handful of Nothin'",
+            "locator": "PDF p. 24, cue 262, 00:23:36.332–00:23:40.336. First sentence, after the opening interjection and before Hank tells Walt to answer.",
+            "short_excerpt": true,
+            "speaker": "Hank Schrader",
+            "title": "8FLiX — Breaking Bad 1.06, Crazy Handful of Nothin’, dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-1-06-Crazy-Handful-of-Nothin.pdf#page=24"
+          },
+          {
+            "episode": "S01E06 Crazy Handful of Nothin'",
+            "locator": "Hank's turn after he suggests the caller might be Skyler and before Walt answers Jesse. The speaker-labelled transcript prints the imperative as a separate sentence.",
+            "short_excerpt": true,
+            "speaker": "Hank Schrader",
+            "title": "Forever Dreaming — Breaking Bad 1x06, Crazy Handful of Nothin’",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10050"
+          },
+          {
+            "locator": "American Dictionary entry, the sense ‘because of’ a person.",
+            "title": "Cambridge Dictionary — on someone's account",
+            "url": "https://dictionary.cambridge.org/dictionary/english/on-account"
+          }
+        ],
+        "term": "Don't ignore it on my account.",
+        "who": "Хэнк Шрейдер"
+      },
+      {
+        "added": "2026-12-25",
+        "au": 1,
+        "ex": "Our team finished last this year. We've got nowhere to go but up.",
+        "exru": "В этом году наша команда заняла последнее место. Теперь нам остаётся только подниматься в таблице.",
+        "id": "weve-got-nowhere-to-go-but-up",
+        "note": "Молодой Уолт уверен, что со временем семья сможет позволить себе дом побольше. Так говорят, когда ждут улучшения. В обороте nowhere to go but up слово but значит «кроме», а go up передаёт идею роста.",
+        "reg": "разговорное, с оптимизмом",
+        "ru": "Дальше у нас всё пойдёт только в гору.",
+        "sources": [
+          {
+            "episode": "S03E13 Full Measure",
+            "locator": "Printed p. 6 (PDF p. 9), final speech of the teaser. Walt and Skyler are viewing their future house, and Walt answers her joke about the lottery.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Vince Gilligan — Breaking Bad, ‘Full Measure’, script as broadcast",
+            "url": "https://internationalactingstudio.com/wp-content/uploads/2022/10/Breaking-Bad-8211_-Season-3-Episode-13-8211_-Full-Measures.pdf#page=9"
+          },
+          {
+            "episode": "S03E13 Full Measure",
+            "locator": "PDF p. 7, cue 54, 00:03:36.800–00:03:39.678. The whole cue is Walt's last sentence during the house tour.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "8FLiX — Breaking Bad 3.13, ‘Full Measure’, dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-13-Full-Measure.pdf#page=7"
+          },
+          {
+            "episode": "S03E13 Full Measure",
+            "locator": "Closing line of the opening house-tour flashback, immediately before the episode title.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Subtitle Cat — Breaking Bad 3x13, Full Measure (English)",
+            "url": "https://www.subtitlecat.com/subs/108/Breaking%20Bad%203x13%20-%20Full%20Measure%20%28English%29.html"
+          },
+          {
+            "locator": "Section on but in the sense of except after a negative expression.",
+            "title": "Cambridge Dictionary — But, English Grammar Today",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/but"
+          }
+        ],
+        "term": "We've got nowhere to go but up.",
+        "who": "Уолтер Уайт"
+      }
+    ],
+    "date": "2026-12-25"
+  },
+  "batch_sha256": "69b3644a8835001b52285f89ba67dc920eb291159e5e6f92b866c93ca6689c11",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-25T03:26:12.133459Z"
+}
