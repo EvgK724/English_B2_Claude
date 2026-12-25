@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-25",
+        "au": 1,
+        "ex": "The bookcase arrived in two boxes, but we put it together before lunch.",
+        "exru": "Книжный шкаф привезли в двух коробках, но мы успели собрать его до обеда.",
+        "id": "put-together",
+        "ipa": "/pʊt təˈɡeðə/ · put together · put together",
+        "note": "О сборке мебели или модели можно сказать put the bookcase together или put together the bookcase. С местоимением верно put it together. Порядок put together it ошибочен. Глагол assemble означает то же самое и звучит более формально.",
+        "pos": "phrasal verb · переходный · разделяемый",
+        "ru": "собрать из деталей",
+        "sources": [
+          {
+            "evidence": "Cambridge marks the physical assembly sense as B2 and transitive, gives both past forms as put and shows it between the verb and together.",
+            "title": "PUT STH TOGETHER | meaning - Cambridge Learner's Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/learner-english/put-sth-together",
+            "verified_on": "2026-12-25"
+          },
+          {
+            "evidence": "Collins illustrates both positions for a noun object in the sense of joining parts to make a usable object.",
+            "title": "PUT TOGETHER definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/put-together",
+            "verified_on": "2026-12-25"
+          },
+          {
+            "evidence": "The furniture sense of assemble means fitting parts together, and the synonyms panel labels it rather formal.",
+            "title": "assemble verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+            "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/assemble",
+            "verified_on": "2026-12-25"
+          }
+        ],
+        "term": "put together"
+      }
+    ],
+    "date": "2026-12-25"
+  },
+  "batch_sha256": "cab987e66ec06323d566ef2b412cc6efe65a3bfb3a4eec601d31e747d6b72261",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-25T06:44:32.908986Z"
+}
