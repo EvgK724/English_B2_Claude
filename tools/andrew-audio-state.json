@@ -1030,6 +1030,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "dont-ignore-it-on-my-account-t": {
+      "duration": 1.56,
+      "edge_tts": "7.3.1",
+      "key": "dont-ignore-it-on-my-account-t",
+      "ledger": "data/daily/2026-12-25-bbapp.json",
+      "location": [
+        5699376,
+        9360,
+        0.048
+      ],
+      "packed_sha256": "935dee9635ed8c2fb0e52f42edd81932846fbd01bf7a370b1d0d01804842779d",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "958eebfdc92d40b1454f5c570dd81ce0c56855b6c74d051893e85a2f267336d3",
+      "signature": "656d13c2d4e91f722fb9d0c9ab3498b6f3cb45843b9fa34e9164b57dd91c3f4b",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Don't ignore it on my account.",
+      "text_sha256": "f1350bb14a5fe5857a2f11df4b7e43c7420e1e19bd6e2f6784caec1f24496250",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "dont-ignore-it-on-my-account-x": {
+      "duration": 3.336,
+      "edge_tts": "7.3.1",
+      "key": "dont-ignore-it-on-my-account-x",
+      "ledger": "data/daily/2026-12-25-bbapp.json",
+      "location": [
+        5708736,
+        20016,
+        0.048
+      ],
+      "packed_sha256": "d6c9f43d82ec8ce29438b214832b6b2cc3e14c0a1125b7836feb9cb99245195c",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "d77950b82cb49e98649e96896fbfc5cba315cf00ea247f6b32bf5a4dd182bead",
+      "signature": "e5b1335933982a3a5af27ebf2d2e710277a928580a5b9c5560c923b1bae50f3b",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Don't cancel dinner on my account. I can join you later.",
+      "text_sha256": "91b90bd18f6b7ba166b7edf8903df9ea1ebccdfe907705a51585f766270be20d",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "dont-push-it-t": {
       "duration": 0.888,
       "edge_tts": "7.3.1",
@@ -6129,6 +6171,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "They say we can't use the meeting room, even though we booked it. We'll see about that.",
       "text_sha256": "cbb89b00f2ab79d38e1fdf31497ded83ae507c9c30ec9567187a439b8e133c79",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "weve-got-nowhere-to-go-but-up-t": {
+      "duration": 1.752,
+      "edge_tts": "7.3.1",
+      "key": "weve-got-nowhere-to-go-but-up-t",
+      "ledger": "data/daily/2026-12-25-bbapp.json",
+      "location": [
+        5728752,
+        10512,
+        0.048
+      ],
+      "packed_sha256": "e025c5f50563f010aee926c07a317c8a019ab55ce28ffeeef519e479828cbfec",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "55e76f81e35c85e9a379cbc7ac768aa1341aafa866ccb88773f1826e02debb4c",
+      "signature": "803c0d9b08e2258877abb0960df72ad236fcea33923eb7dccf67b72ef09ec1dd",
+      "source": "Microsoft-Edge-TTS",
+      "text": "We've got nowhere to go but up.",
+      "text_sha256": "ee1a969434be0662c0443e053b84a6de51ee9bd1fa3827be26d67e76f38c6386",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "weve-got-nowhere-to-go-but-up-x": {
+      "duration": 3.792,
+      "edge_tts": "7.3.1",
+      "key": "weve-got-nowhere-to-go-but-up-x",
+      "ledger": "data/daily/2026-12-25-bbapp.json",
+      "location": [
+        5739264,
+        22752,
+        0.048
+      ],
+      "packed_sha256": "f803d0ed7cca7e0e0e5c39eaf04f9e015290831d7fc3e14c3d630cb2530c40e4",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "595be2fe9281397f546f1f41ac9f09754211b37098d74eda9c43542f149fcaa5",
+      "signature": "c8fb87666044c70c343abd4ca47f754c0807df5d5e25ce393be0730d8bd2f012",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Our team finished last this year. We've got nowhere to go but up.",
+      "text_sha256": "d5ce5e2029ff81d532a2a013b4c2ef2288890f004d63f31284f3b496ad42d596",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
