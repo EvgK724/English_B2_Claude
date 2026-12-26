@@ -44487,6 +44487,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "fall-out-t": {
+          "duration": 0.84,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "d8cdc66739002f25141453ea341ffdbeb1c45cb82c75f1a1194319df2146c2ba",
+          "packed_sha256": "da52a02a6d03038e41fdf504126104922cdc9c9d81431eac181211814b417777",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "353a9cf49800b4c99f50abb684ed3691685964770d4cf4414663720f79c3f374",
+          "signature": "a6894130c27406f77ebc1aec4d3e9e60c186d320c7f72ae953cee8ab16ce7db6",
+          "source": "Microsoft-Edge-TTS",
+          "text": "fall out",
+          "text_sha256": "d8cdc66739002f25141453ea341ffdbeb1c45cb82c75f1a1194319df2146c2ba",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "fall-out-x": {
+          "duration": 4.464,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "535c87910e97caad1ffdfd57bcc8e675b0c309eda463e75f5f642a7df10d3171",
+          "packed_sha256": "5348345cea2c1da07a28459b36aaa2e4d616cd4a4a36aaf72685291cede76c83",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "97a1199d76251b9b882d2f20ce10de924bc2d9b16e20510a90705b1bb3732415",
+          "signature": "8db7509a68c78115d57caea80b6c4a14c9c7f5f941032fcc924b95b75cb6a622",
+          "source": "Microsoft-Edge-TTS",
+          "text": "Maya fell out with her brother over the cost of their trip, and they didn't speak for a week.",
+          "text_sha256": "535c87910e97caad1ffdfd57bcc8e675b0c309eda463e75f5f642a7df10d3171",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "figure-out-t": {
           "baseline_parameters_verified": false,
           "normalized_text_sha256": "f9c3d3f7e8aa76024a34bab0d32eab7e9c08b7f7018c7b2840ed14ece20b3416",

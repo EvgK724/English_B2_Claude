@@ -1,0 +1,168 @@
+{
+  "batch_sha256": "893f129037e7ec37b29baf61ac3ffbd8f9088d0c190dbdbe78848f61732dcbb3",
+  "cards": [
+    {
+      "added": "2026-12-26",
+      "au": 1,
+      "ex": "I wrote down the wrong date, and you never checked it. There's blame on both sides.",
+      "exru": "Я записал не ту дату, а ты её так и не проверил. Мы оба виноваты.",
+      "id": "there-is-blame-on-both-sides",
+      "note": "Гус говорит Джесси, что ответственность за конфликт лежит на обеих сторонах. Blame в значении «вина» неисчисляемое, поэтому перед ним нет артикля a. В сочетании on both sides после both нужно множественное число.",
+      "reg": "нейтральное, сдержанно",
+      "ru": "В этом виноваты обе стороны.",
+      "sources": [
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "Printed p. 35 (PDF p. 38). At the meeting with Jesse and the dealers, Gus assesses the part each side played.",
+          "short_excerpt": true,
+          "speaker": "Gus Fring",
+          "title": "Breaking Bad 3.12 — Half Measures, as-broadcast teleplay",
+          "url": "https://thescriptsavant.com/tv/Breaking_Bad_3x12_-_Half_Measures.pdf#page=38"
+        },
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "S03E12, cue 368, 00:31:14.247–00:31:16.792. Gus addresses both sides at the table.",
+          "short_excerpt": true,
+          "speaker": "Gus Fring",
+          "title": "Breaking Bad Script Dataset — Season 3, English timed transcript",
+          "url": "https://github.com/acheamponge/Breaking-Bad-Script-Dataset/blob/0e6863ce2d3466d35f909b6d90fd8173719e0d8d/Season%203/Breaking-Bad-Season-3.txt#L31451-L31453"
+        },
+        {
+          "episode": "S03E12 Half Measures",
+          "locator": "Gus's meeting with Jesse and his employees, after his remark about territory and before he orders an end to the dispute.",
+          "short_excerpt": true,
+          "speaker": "Gus Fring",
+          "title": "Subtitle Cat — Breaking Bad 3x12, Half Measures, English subtitles",
+          "url": "https://www.subtitlecat.com/subs/108/Breaking%20Bad%203x12%20-%20Half%20Measures%20%28English%29%20%281%29.html"
+        },
+        {
+          "locator": "Uncountable noun entry for responsibility for something bad.",
+          "title": "Cambridge Learner’s Dictionary — blame",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/blame?q=blame_1"
+        }
+      ],
+      "term": "There is blame on both sides.",
+      "who": "Гус Фринг"
+    },
+    {
+      "added": "2026-12-26",
+      "au": 1,
+      "ex": "We still have two apartments to see, but the one near the park is a front-runner.",
+      "exru": "Нам ещё предстоит посмотреть две квартиры, но та, что у парка, уже в числе лучших вариантов.",
+      "id": "well-its-a-front-runner-for-sure",
+      "note": "Скайлер предлагает назвать дочь Холли. Уолту нравится имя, хотя выбор ещё открыт. A front-runner — один из главных претендентов, а the front-runner — главный претендент. For sure здесь значит «точно».",
+      "reg": "разговорное, одобрительно",
+      "ru": "Ну, это точно один из лучших вариантов.",
+      "sources": [
+        {
+          "episode": "S05E14 Ozymandias",
+          "locator": "Scene 3, printed p. 5 (PDF p. 8). Walt answers Skyler about the name Holly. The script omits the spoken opening Well and spells frontrunner as one word.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Breaking Bad 5.14 — Ozymandias, final teleplay, April 1, 2013",
+          "url": "https://thescriptsavant.com/tv/Breaking_Bad_5x14_-_Ozymandias.pdf#page=8"
+        },
+        {
+          "episode": "S05E14 Ozymandias",
+          "locator": "S05E14, cue 51, 00:03:33.380–00:03:35.674. Full aired turn, including Well, during Walt's call to Skyler.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Breaking Bad Script Dataset — Season 5, English timed transcript",
+          "url": "https://github.com/acheamponge/Breaking-Bad-Script-Dataset/blob/0e6863ce2d3466d35f909b6d90fd8173719e0d8d/Season%205/Breaking-Bad-Season-5.txt#L37252-L37254"
+        },
+        {
+          "episode": "S05E14 Ozymandias",
+          "locator": "Opening flashback, phone call. Walt answers after Skyler names her new favorite and before he suggests a family weekend.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Subtitle Cat — Breaking Bad 05x14, Ozymandias, English Blu-ray subtitles",
+          "url": "https://www.subtitlecat.com/subs/1313/Breaking%20Bad%20-%2005x14%20-%20Ozymandias.Blu-ray.English.C.updated.Addic7ed.com.html"
+        },
+        {
+          "locator": "Countable noun. The American Dictionary sense also covers a promising idea or product.",
+          "title": "Cambridge Dictionary — front-runner",
+          "url": "https://dictionary.cambridge.org/dictionary/english/front-runner"
+        }
+      ],
+      "term": "Well, it's a front-runner, for sure.",
+      "who": "Уолтер Уайт"
+    }
+  ],
+  "clips": {
+    "there-is-blame-on-both-sides-t": {
+      "duration": 1.848,
+      "key": "there-is-blame-on-both-sides-t",
+      "location": [
+        5762016,
+        11088,
+        0.048
+      ],
+      "packed_sha256": "db409694291a41075607daa0a785fbe44986fa20320b9f1c921dc3012ff8d9b5",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "2236814a91b192b987dd472bc50f6f6a926beb9d89ee1dbaac17eaf595ab3579",
+      "text": "There is blame on both sides.",
+      "text_sha256": "e848e27623e13b0b58fba5e97f129b36050415190c6fadde0ce298315ca9c846",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "there-is-blame-on-both-sides-x": {
+      "duration": 4.848,
+      "key": "there-is-blame-on-both-sides-x",
+      "location": [
+        5773104,
+        29088,
+        0.048
+      ],
+      "packed_sha256": "6c0212130357c3e981d4b15c7cbc097fc8e7cefd502772f64fdcefe2f4791276",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "928394c3f4b56676a088bbabdc3bedf40a5f2b61ca87b9ccbd20876ffd750315",
+      "text": "I wrote down the wrong date, and you never checked it. There's blame on both sides.",
+      "text_sha256": "73cebc2541f188c887903793cdfa51347a9dfe018759b236157c75189ea364ea",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "well-its-a-front-runner-for-sure-t": {
+      "duration": 2.328,
+      "key": "well-its-a-front-runner-for-sure-t",
+      "location": [
+        5802192,
+        13968,
+        0.048
+      ],
+      "packed_sha256": "8b073f2e9d7cc4a5451e8893fb17d644f24d0446f739fbc89a8247fbdc412e88",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "c21c1b98a01d339d029f8586b7dbf3b3920bf62c34e8e0c1f8a5e721e62d26a6",
+      "text": "Well, it's a front-runner, for sure.",
+      "text_sha256": "23d168a3db66c0a0038462ab97ab468d9e41024cf616e6ad0517e2615e32b17e",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "well-its-a-front-runner-for-sure-x": {
+      "duration": 4.44,
+      "key": "well-its-a-front-runner-for-sure-x",
+      "location": [
+        5816160,
+        26640,
+        0.048
+      ],
+      "packed_sha256": "f712213e97a20620396ca7af72fff743bbd89f93a949ff3efd9ab0d7e0a73340",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "843f3fc23f641fcbec877abd09ce5095db13a45a1b2aeb0d8329dfc455276407",
+      "text": "We still have two apartments to see, but the one near the park is a front-runner.",
+      "text_sha256": "834f548887a3d8d6bd4f18aeb8507b5a86d259a70d592ada94b769b6d133adf3",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-26",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}

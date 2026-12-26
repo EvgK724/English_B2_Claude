@@ -5584,6 +5584,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "there-is-blame-on-both-sides-t": {
+      "duration": 1.848,
+      "edge_tts": "7.3.1",
+      "key": "there-is-blame-on-both-sides-t",
+      "ledger": "data/daily/2026-12-26-bbapp.json",
+      "location": [
+        5762016,
+        11088,
+        0.048
+      ],
+      "packed_sha256": "db409694291a41075607daa0a785fbe44986fa20320b9f1c921dc3012ff8d9b5",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "2236814a91b192b987dd472bc50f6f6a926beb9d89ee1dbaac17eaf595ab3579",
+      "signature": "759678cc79a5a38b0bfd6c1e3900acc9c72730785679931762dda8e1d530d8ed",
+      "source": "Microsoft-Edge-TTS",
+      "text": "There is blame on both sides.",
+      "text_sha256": "e848e27623e13b0b58fba5e97f129b36050415190c6fadde0ce298315ca9c846",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "there-is-blame-on-both-sides-x": {
+      "duration": 4.848,
+      "edge_tts": "7.3.1",
+      "key": "there-is-blame-on-both-sides-x",
+      "ledger": "data/daily/2026-12-26-bbapp.json",
+      "location": [
+        5773104,
+        29088,
+        0.048
+      ],
+      "packed_sha256": "6c0212130357c3e981d4b15c7cbc097fc8e7cefd502772f64fdcefe2f4791276",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "928394c3f4b56676a088bbabdc3bedf40a5f2b61ca87b9ccbd20876ffd750315",
+      "signature": "990ff4382d4c3a0364f5892b4ed4f19290e8e1707d816ab288fdcc53cd75e9b9",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I wrote down the wrong date, and you never checked it. There's blame on both sides.",
+      "text_sha256": "73cebc2541f188c887903793cdfa51347a9dfe018759b236157c75189ea364ea",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "things-have-a-way-of-working-themselves-out-t": {
       "duration": 2.232,
       "edge_tts": "7.3.1",
@@ -6045,6 +6087,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "Now that we live on the same street, we should hang out more often.",
       "text_sha256": "6c0fb0e7af3f9b58a7658c11bb8c8b59d8ef3e1bb547e50cdbf1dd4e496db265",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "well-its-a-front-runner-for-sure-t": {
+      "duration": 2.328,
+      "edge_tts": "7.3.1",
+      "key": "well-its-a-front-runner-for-sure-t",
+      "ledger": "data/daily/2026-12-26-bbapp.json",
+      "location": [
+        5802192,
+        13968,
+        0.048
+      ],
+      "packed_sha256": "8b073f2e9d7cc4a5451e8893fb17d644f24d0446f739fbc89a8247fbdc412e88",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "c21c1b98a01d339d029f8586b7dbf3b3920bf62c34e8e0c1f8a5e721e62d26a6",
+      "signature": "7d36568039ee3d2875792a8d8ca5a444a93a4c8940658f5b4671fc4587ca051b",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Well, it's a front-runner, for sure.",
+      "text_sha256": "23d168a3db66c0a0038462ab97ab468d9e41024cf616e6ad0517e2615e32b17e",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "well-its-a-front-runner-for-sure-x": {
+      "duration": 4.44,
+      "edge_tts": "7.3.1",
+      "key": "well-its-a-front-runner-for-sure-x",
+      "ledger": "data/daily/2026-12-26-bbapp.json",
+      "location": [
+        5816160,
+        26640,
+        0.048
+      ],
+      "packed_sha256": "f712213e97a20620396ca7af72fff743bbd89f93a949ff3efd9ab0d7e0a73340",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "843f3fc23f641fcbec877abd09ce5095db13a45a1b2aeb0d8329dfc455276407",
+      "signature": "8918af3f7542b836e8ab1be33752707068a0a47570e5b570539d371cde24fa10",
+      "source": "Microsoft-Edge-TTS",
+      "text": "We still have two apartments to see, but the one near the park is a front-runner.",
+      "text_sha256": "834f548887a3d8d6bd4f18aeb8507b5a86d259a70d592ada94b769b6d133adf3",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },

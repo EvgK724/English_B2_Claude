@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "b999ccf897a7aaac7d6bb0149f47398c7bca069b5c5cf39160babaf1f7d740a4",
+  "cards": [
+    {
+      "added": "2026-12-26",
+      "au": 1,
+      "ex": "Maya fell out with her brother over the cost of their trip, and they didn't speak for a week.",
+      "exru": "Майя поссорилась с братом из-за стоимости их поездки, и они неделю не разговаривали.",
+      "id": "fall-out",
+      "ipa": "/ˌfɔːl ˈaʊt/ · fell out · fallen out",
+      "note": "В разговоре fall out with someone значит поссориться с человеком. Причину ссоры вводит over. В сочетании fell out her brother пропущено with. Disagree with someone означает расходиться во мнениях, даже если отношения остаются дружескими.",
+      "pos": "phrasal verb · непереходный · неразделяемый",
+      "ru": "поссориться с кем-либо",
+      "sources": [
+        {
+          "evidence": "The informal B2 argument sense uses with for a person and over for the cause. The entry also lists fell and fallen.",
+          "title": "FALL OUT | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/fall-out",
+          "verified_on": "2026-12-26"
+        },
+        {
+          "evidence": "The B2 entry shows both a plural subject without an object and the pattern with a person. It also supplies British pronunciation.",
+          "title": "FALL OUT definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/fall-out",
+          "verified_on": "2026-12-26"
+        },
+        {
+          "evidence": "The core opinion sense describes people holding different views.",
+          "title": "DISAGREE | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/disagree",
+          "verified_on": "2026-12-26"
+        }
+      ],
+      "term": "fall out"
+    }
+  ],
+  "clips": {
+    "fall-out-t": {
+      "duration": 0.84,
+      "key": "fall-out-t",
+      "location": [
+        4680432,
+        5040,
+        0.12
+      ],
+      "packed_sha256": "da52a02a6d03038e41fdf504126104922cdc9c9d81431eac181211814b417777",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "353a9cf49800b4c99f50abb684ed3691685964770d4cf4414663720f79c3f374",
+      "text": "fall out",
+      "text_sha256": "d8cdc66739002f25141453ea341ffdbeb1c45cb82c75f1a1194319df2146c2ba",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "fall-out-x": {
+      "duration": 4.464,
+      "key": "fall-out-x",
+      "location": [
+        4685472,
+        26784,
+        0.12
+      ],
+      "packed_sha256": "5348345cea2c1da07a28459b36aaa2e4d616cd4a4a36aaf72685291cede76c83",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "97a1199d76251b9b882d2f20ce10de924bc2d9b16e20510a90705b1bb3732415",
+      "text": "Maya fell out with her brother over the cost of their trip, and they didn't speak for a week.",
+      "text_sha256": "535c87910e97caad1ffdfd57bcc8e675b0c309eda463e75f5f642a7df10d3171",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-26",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
