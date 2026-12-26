@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-26",
+        "au": 1,
+        "ex": "Maya fell out with her brother over the cost of their trip, and they didn't speak for a week.",
+        "exru": "Майя поссорилась с братом из-за стоимости их поездки, и они неделю не разговаривали.",
+        "id": "fall-out",
+        "ipa": "/ˌfɔːl ˈaʊt/ · fell out · fallen out",
+        "note": "В разговоре fall out with someone значит поссориться с человеком. Причину ссоры вводит over. В сочетании fell out her brother пропущено with. Disagree with someone означает расходиться во мнениях, даже если отношения остаются дружескими.",
+        "pos": "phrasal verb · непереходный · неразделяемый",
+        "ru": "поссориться с кем-либо",
+        "sources": [
+          {
+            "evidence": "The informal B2 argument sense uses with for a person and over for the cause. The entry also lists fell and fallen.",
+            "title": "FALL OUT | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/fall-out",
+            "verified_on": "2026-12-26"
+          },
+          {
+            "evidence": "The B2 entry shows both a plural subject without an object and the pattern with a person. It also supplies British pronunciation.",
+            "title": "FALL OUT definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/fall-out",
+            "verified_on": "2026-12-26"
+          },
+          {
+            "evidence": "The core opinion sense describes people holding different views.",
+            "title": "DISAGREE | English meaning - Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/disagree",
+            "verified_on": "2026-12-26"
+          }
+        ],
+        "term": "fall out"
+      }
+    ],
+    "date": "2026-12-26"
+  },
+  "batch_sha256": "b999ccf897a7aaac7d6bb0149f47398c7bca069b5c5cf39160babaf1f7d740a4",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-26T06:16:52.875958Z"
+}
