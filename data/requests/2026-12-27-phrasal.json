@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-27",
+        "au": 1,
+        "ex": "By the time the train reached York, Anna had made up with her sister.",
+        "exru": "К тому времени, когда поезд прибыл в Йорк, Анна уже помирилась с сестрой.",
+        "id": "make-up",
+        "ipa": "/ˌmeɪk ˈʌp/ · made up · made up",
+        "note": "Если оба участника уже названы, достаточно they made up. Перед именем или местоимением нужен with. В сочетании made up her sister в значении «помирилась с сестрой» пропущено with. Похожее make up for lost time означает «наверстать упущенное время».",
+        "pos": "phrasal verb · непереходный · неразделяемый в этом значении",
+        "ru": "помириться после ссоры",
+        "sources": [
+          {
+            "evidence": "The entry gives the past tense and past participle made and illustrates the reconciliation sense with a person introduced by with.",
+            "title": "MAKE UP | meaning - Cambridge Learner's Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/learner-english/make-up",
+            "verified_on": "2026-12-27"
+          },
+          {
+            "evidence": "Sense 6 illustrates both a plural subject followed by make up and the pattern make up with another person after a disagreement.",
+            "title": "MAKE UP definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/make-up",
+            "verified_on": "2026-12-27"
+          },
+          {
+            "evidence": "This separate phrasal verb describes compensation for a loss, including time.",
+            "title": "MAKE UP FOR SOMETHING - Cambridge English Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/make-up-for",
+            "verified_on": "2026-12-27"
+          }
+        ],
+        "term": "make up"
+      }
+    ],
+    "date": "2026-12-27"
+  },
+  "batch_sha256": "cc6299fb6d01fa8366e05e7a8f38d98f0a99c64999c3a7e1e9022544d47d6367",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-27T06:41:35.033459Z"
+}
