@@ -4910,6 +4910,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "so-be-it-well-figure-it-out-t": {
+      "duration": 2.016,
+      "edge_tts": "7.3.1",
+      "key": "so-be-it-well-figure-it-out-t",
+      "ledger": "data/daily/2026-12-27-bbapp.json",
+      "location": [
+        5842800,
+        12096,
+        0.048
+      ],
+      "packed_sha256": "0ee23b1dc589d9c614965925776864e33cb2c98fb39a2b4a434cdafa3d525167",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9b8a3dcf47fece9f3f9879a0324120ad0741d91f940905e0259874e71ca699a0",
+      "signature": "b4174fa4ca3a2f6472f60f1a2b384348b72f8f3cb0d5210418ce48561d89fe05",
+      "source": "Microsoft-Edge-TTS",
+      "text": "So be it, we'll figure it out.",
+      "text_sha256": "30eddd0e795f8fae1639ddc6cf2a65f4ed926df85bfce5a6e029d63c6abad0a0",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "so-be-it-well-figure-it-out-x": {
+      "duration": 4.992,
+      "edge_tts": "7.3.1",
+      "key": "so-be-it-well-figure-it-out-x",
+      "ledger": "data/daily/2026-12-27-bbapp.json",
+      "location": [
+        5854896,
+        29952,
+        0.048
+      ],
+      "packed_sha256": "bcaff8d2d04b593b34db7011477241497955b8e4821083d1296a9e15505204aa",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "8511a0660ac12a64ca1707b6a1f9d231c0f3a2f0852d04b1ecdd55c4ecc40e45",
+      "signature": "3dbfcd4584b4fd940af27513484efaf2bc010f699666f9c44218c4a3927cd1c9",
+      "source": "Microsoft-Edge-TTS",
+      "text": "If we have to take the early train, so be it. We'll figure out how to get to the station.",
+      "text_sha256": "bb94a2cb063cb1a2ca9665e95f53b3c40ae23a6cee9a5cb214524647657d716a",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "sorry-for-your-loss-t": {
       "duration": 1.248,
       "edge_tts": "7.3.1",
@@ -5623,6 +5665,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "I wrote down the wrong date, and you never checked it. There's blame on both sides.",
       "text_sha256": "73cebc2541f188c887903793cdfa51347a9dfe018759b236157c75189ea364ea",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "they-want-nothing-to-do-with-you-t": {
+      "duration": 1.488,
+      "edge_tts": "7.3.1",
+      "key": "they-want-nothing-to-do-with-you-t",
+      "ledger": "data/daily/2026-12-27-bbapp.json",
+      "location": [
+        5884848,
+        8928,
+        0.048
+      ],
+      "packed_sha256": "ece25ceb4ac54ce038f74df45075adf5e42cec626483580833dac98ec96968f0",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "e0f156cbbfe9cf589261b2de82a6acf3e2bf65fa364637c3bc8a804f6f088dac",
+      "signature": "9a02c25b2a2cf0b3b43f62016149f17d611ea221f7df5b97e09ff439b43937f4",
+      "source": "Microsoft-Edge-TTS",
+      "text": "They want nothing to do with you.",
+      "text_sha256": "a82c95665cbb71bae30caccfe61ea9afa1da15e34e61562e5cbe858e49fd7c40",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "they-want-nothing-to-do-with-you-x": {
+      "duration": 3.504,
+      "edge_tts": "7.3.1",
+      "key": "they-want-nothing-to-do-with-you-x",
+      "ledger": "data/daily/2026-12-27-bbapp.json",
+      "location": [
+        5893776,
+        21024,
+        0.048
+      ],
+      "packed_sha256": "cb85f2eacc693b0bab99404734c88198ba43caeda633eefb144e1a5485190c6a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "6e73cfad2022b6a979b7a266bab4c716c4ca130d07c71cf97ab9c9cc50ed2d3d",
+      "signature": "b1eda79dbbc05b581e53e7c01b41097c78592d5682c4774f9bff82bb528c1655",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I want nothing to do with their argument. I'm friends with both of them.",
+      "text_sha256": "74f490ae8b4cd09448d7555b68c1ba6fe52d9aa17c171615d12b42d71bc8d7b8",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },

@@ -1,0 +1,173 @@
+{
+  "batch_sha256": "554452f3c9c7f8196fa663e69849fb1df1c8b0c250a11a7c9f2e388c838cf5ef",
+  "cards": [
+    {
+      "added": "2026-12-27",
+      "au": 1,
+      "ex": "If we have to take the early train, so be it. We'll figure out how to get to the station.",
+      "exru": "Если придётся ехать ранним поездом, ну и пусть. Придумаем, как добраться до вокзала.",
+      "id": "so-be-it-well-figure-it-out",
+      "note": "Скайлер узнала, что страховка не покрывает приём у врача. So be it говорят, когда готовы принять неприятное условие. Дальше она обещает найти решение. В figure it out местоимение it стоит между глаголом и out.",
+      "reg": "разговорное, решительно",
+      "ru": "Ну и пусть. Разберёмся.",
+      "sources": [
+        {
+          "episode": "S01E04 Cancer Man",
+          "locator": "Production script #103, scene 21, printed p. 21. Skyler answers Walt about the out-of-network doctor's deposit at home.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Breaking Bad — Cancer Man, Vince Gilligan's final draft, October 19, 2007",
+          "url": "https://www.scribd.com/document/510484628/1x04-CANCER-MAN-Vince-Gilligan-10-19-2007"
+        },
+        {
+          "episode": "S01E04 Cancer Man",
+          "locator": "Cue 232, 00:18:33.779–00:18:36.657. Skyler's next sentence after mentioning their HMO.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Breaking Bad Script Dataset — Season 1, English timed transcript",
+          "url": "https://github.com/acheamponge/Breaking-Bad-Script-Dataset/blob/0e6863ce2d3466d35f909b6d90fd8173719e0d8d/Season%201/Breaking-Bad-Season-1.txt#L9163-L9165"
+        },
+        {
+          "episode": "S01E04 Cancer Man",
+          "locator": "Cue 232, 00:18:36.017–00:18:38.854 in the DVD subtitles. Skyler responds to Walt about the cost.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Subtitle Cat — Breaking Bad 1x04, Cancer Man, English DVD subtitles",
+          "url": "https://www.subtitlecat.com/subs/73/Breaking%20Bad%20-%201x04%20-%20Cancer%20Man.DVDRip.ORPHEUS.en.html"
+        },
+        {
+          "locator": "Idiom for accepting a situation as it stands.",
+          "title": "Cambridge Dictionary — so be it",
+          "url": "https://dictionary.cambridge.org/dictionary/english/so-be-it?topic=accepting-and-agreeing"
+        },
+        {
+          "locator": "The phrasal verb in its problem-solving sense.",
+          "title": "Cambridge Dictionary — figure something out",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/figure-out"
+        }
+      ],
+      "term": "So be it, we'll figure it out.",
+      "who": "Скайлер Уайт"
+    },
+    {
+      "added": "2026-12-27",
+      "au": 1,
+      "ex": "I want nothing to do with their argument. I'm friends with both of them.",
+      "exru": "Я не хочу вмешиваться в их спор. Я дружу с ними обоими.",
+      "id": "they-want-nothing-to-do-with-you",
+      "note": "Сол объясняет Джесси, что с ним не хотят связываться. После want nothing to do with можно назвать человека или дело, от которого хочется держаться подальше. Nothing уже выражает отрицание, поэтому глаголу want не нужно второе отрицание.",
+      "reg": "разговорное, категорично",
+      "ru": "Они не хотят иметь с тобой ничего общего.",
+      "sources": [
+        {
+          "episode": "S03E07 One Minute",
+          "locator": "Printed p. 10 (PDF p. 13). At Jesse's hospital bed, Saul explains the consequences of going after Hank.",
+          "short_excerpt": true,
+          "speaker": "Saul Goodman",
+          "title": "Breaking Bad 3.07 — One Minute, Thomas Schnauz's as-broadcast teleplay",
+          "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-307-one-minute-2010.pdf?v=1729114878#page=13"
+        },
+        {
+          "episode": "S03E07 One Minute",
+          "locator": "Cue 97, about 00:10:26. The sentence is on line 15569, as Saul advises Jesse in hospital.",
+          "short_excerpt": true,
+          "speaker": "Saul Goodman",
+          "title": "Breaking Bad Script Dataset — Season 3, English timed transcript",
+          "url": "https://github.com/acheamponge/Breaking-Bad-Script-Dataset/blob/0e6863ce2d3466d35f909b6d90fd8173719e0d8d/Season%203/Breaking-Bad-Season-3.txt#L15560-L15569"
+        },
+        {
+          "episode": "S03E07 One Minute",
+          "locator": "Cue 97, second sentence, shortly before 00:10:31. Saul addresses Jesse before warning him about retaliation.",
+          "short_excerpt": true,
+          "speaker": "Saul Goodman",
+          "title": "Subtitle Cat — Breaking Bad S03E07, One Minute, English Blu-ray subtitles",
+          "url": "https://www.subtitlecat.com/subs/3/Breaking.Bad.S03E07.720p.BluRay.X264-REWARD.html"
+        },
+        {
+          "locator": "The idiom for wanting no involvement with a person or situation.",
+          "title": "Cambridge Dictionary — have/want nothing to do with someone/something",
+          "url": "https://dictionary.cambridge.org/dictionary/english/have-want-nothing-to-do-with"
+        }
+      ],
+      "term": "They want nothing to do with you.",
+      "who": "Сол Гудман"
+    }
+  ],
+  "clips": {
+    "so-be-it-well-figure-it-out-t": {
+      "duration": 2.016,
+      "key": "so-be-it-well-figure-it-out-t",
+      "location": [
+        5842800,
+        12096,
+        0.048
+      ],
+      "packed_sha256": "0ee23b1dc589d9c614965925776864e33cb2c98fb39a2b4a434cdafa3d525167",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9b8a3dcf47fece9f3f9879a0324120ad0741d91f940905e0259874e71ca699a0",
+      "text": "So be it, we'll figure it out.",
+      "text_sha256": "30eddd0e795f8fae1639ddc6cf2a65f4ed926df85bfce5a6e029d63c6abad0a0",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "so-be-it-well-figure-it-out-x": {
+      "duration": 4.992,
+      "key": "so-be-it-well-figure-it-out-x",
+      "location": [
+        5854896,
+        29952,
+        0.048
+      ],
+      "packed_sha256": "bcaff8d2d04b593b34db7011477241497955b8e4821083d1296a9e15505204aa",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "8511a0660ac12a64ca1707b6a1f9d231c0f3a2f0852d04b1ecdd55c4ecc40e45",
+      "text": "If we have to take the early train, so be it. We'll figure out how to get to the station.",
+      "text_sha256": "bb94a2cb063cb1a2ca9665e95f53b3c40ae23a6cee9a5cb214524647657d716a",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "they-want-nothing-to-do-with-you-t": {
+      "duration": 1.488,
+      "key": "they-want-nothing-to-do-with-you-t",
+      "location": [
+        5884848,
+        8928,
+        0.048
+      ],
+      "packed_sha256": "ece25ceb4ac54ce038f74df45075adf5e42cec626483580833dac98ec96968f0",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "e0f156cbbfe9cf589261b2de82a6acf3e2bf65fa364637c3bc8a804f6f088dac",
+      "text": "They want nothing to do with you.",
+      "text_sha256": "a82c95665cbb71bae30caccfe61ea9afa1da15e34e61562e5cbe858e49fd7c40",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "they-want-nothing-to-do-with-you-x": {
+      "duration": 3.504,
+      "key": "they-want-nothing-to-do-with-you-x",
+      "location": [
+        5893776,
+        21024,
+        0.048
+      ],
+      "packed_sha256": "cb85f2eacc693b0bab99404734c88198ba43caeda633eefb144e1a5485190c6a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "6e73cfad2022b6a979b7a266bab4c716c4ca130d07c71cf97ab9c9cc50ed2d3d",
+      "text": "I want nothing to do with their argument. I'm friends with both of them.",
+      "text_sha256": "74f490ae8b4cd09448d7555b68c1ba6fe52d9aa17c171615d12b42d71bc8d7b8",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-27",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}
