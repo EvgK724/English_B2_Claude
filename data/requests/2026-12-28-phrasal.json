@@ -1,0 +1,49 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-28",
+        "au": 1,
+        "ex": "Of all the photos we took that weekend, Ben picked out two for the album.",
+        "exru": "Из всех фотографий, которые мы сделали в те выходные, Бен выбрал две для альбома.",
+        "id": "pick-out",
+        "ipa": "/ˌpɪk ˈaʊt/ · picked out · picked out",
+        "note": "Можно сказать pick out a photo или pick a photo out. С местоимением говорят pick it out. Ставить it после out — ошибка. В фотосалоне pick up the photos значит «забрать снимки».",
+        "pos": "phrasal verb · переходный · разделяемый · нейтральный",
+        "ru": "выбрать кого-то или что-то из нескольких вариантов",
+        "sources": [
+          {
+            "evidence": "Sense 2 covers choosing from a group and shows both object positions. The British English section identifies the verb as transitive and gives its pronunciation.",
+            "title": "PICK OUT definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/pick-out",
+            "verified_on": "2026-12-28"
+          },
+          {
+            "evidence": "The first sense describes selecting a person or thing and illustrates a noun following the particle.",
+            "title": "pick out phrasal verb | Oxford Advanced Learner's Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/pick-out",
+            "verified_on": "2026-12-28"
+          },
+          {
+            "evidence": "The verb forms list gives picked for both the simple past and the past participle.",
+            "title": "PICK definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/pick",
+            "verified_on": "2026-12-28"
+          },
+          {
+            "evidence": "The British English entry includes collecting goods, the meaning used in the comparison about collecting photographs.",
+            "title": "PICK UP definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/pick-up",
+            "verified_on": "2026-12-28"
+          }
+        ],
+        "term": "pick out"
+      }
+    ],
+    "date": "2026-12-28"
+  },
+  "batch_sha256": "19bbf2512ff04d37bfd4c615be19dfc702985fe991965f778f0ce34df27b9455",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-28T06:26:28.674832Z"
+}
