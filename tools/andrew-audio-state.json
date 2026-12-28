@@ -1368,6 +1368,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "from-here-on-out-im-mr-low-profile-t": {
+      "duration": 2.52,
+      "edge_tts": "7.3.1",
+      "key": "from-here-on-out-im-mr-low-profile-t",
+      "ledger": "data/daily/2026-12-28-bbapp.json",
+      "location": [
+        5953248,
+        15120,
+        0.048
+      ],
+      "packed_sha256": "e7de6d0e98e1823a2f476c565c6b20df83826eca2fdedbcc2835bf56b79f2697",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "1355b64d59e82009f427998324ca6cbbf2d8be253d36869107bb6f4c2073bf41",
+      "signature": "581f340d1d9a00a66427bbf1c3c5270b6a5f40b1bfbdc2dda27fa89c63ede559",
+      "source": "Microsoft-Edge-TTS",
+      "text": "From here on out, I'm Mr. Low-Profile.",
+      "text_sha256": "c0ed505efb1cbe4800e2000609c1ecbf1f184d97d6c6e0f9aa732b7017c62907",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "from-here-on-out-im-mr-low-profile-x": {
+      "duration": 3.072,
+      "edge_tts": "7.3.1",
+      "key": "from-here-on-out-im-mr-low-profile-x",
+      "ledger": "data/daily/2026-12-28-bbapp.json",
+      "location": [
+        5968368,
+        18432,
+        0.048
+      ],
+      "packed_sha256": "a588d187c130d1c413e18827610b54b58988d31ffda4188be7d7b256b2dc0358",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "69bd585c46ef45e558cbf209a541ffdd12466da5f91d9bf4e00536754759a5a2",
+      "signature": "fce0bb0a46f1da2f1194346bfd9189e7ba51fe6a3622e643484b18d0da8f3421",
+      "source": "Microsoft-Edge-TTS",
+      "text": "From here on out, let's keep all the receipts in one folder.",
+      "text_sha256": "82310b06f4815513b05d13878425ada5e22d6a29bd3ef3d069173e562224d1ff",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "get-away-with-it-t": {
       "baseline_parameters_verified": false,
       "location": [
@@ -2697,6 +2739,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "You said you had an idea for our next project. I'm all ears.",
       "text_sha256": "dd4740724d4a72620d6909ca3189bdcb1abc28c79c1e67a3a14c9a2ca0026b4b",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "im-gonna-go-out-on-a-limb-and-say-yeah-t": {
+      "duration": 2.4,
+      "edge_tts": "7.3.1",
+      "key": "im-gonna-go-out-on-a-limb-and-say-yeah-t",
+      "ledger": "data/daily/2026-12-28-bbapp.json",
+      "location": [
+        5914800,
+        14400,
+        0.048
+      ],
+      "packed_sha256": "ef52e6a08c7169cb652bbb39bd9da02b19d9c4aa43acf14928dfc3ea068e877c",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "8f7ecfc8f44d0e4ebd7ab53c9c6f918ee40c978ee59436774aaf8b8e32551fc1",
+      "signature": "2e96510d01fc069ac35e3414f11fed9766f70f39402485c909af3dab74a64b6b",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I'm gonna go out on a limb and say yeah.",
+      "text_sha256": "799561427ceb39c72677442b40aeadf30276ff0c298494a2524c8ca2b2ef8749",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "im-gonna-go-out-on-a-limb-and-say-yeah-x": {
+      "duration": 4.008,
+      "edge_tts": "7.3.1",
+      "key": "im-gonna-go-out-on-a-limb-and-say-yeah-x",
+      "ledger": "data/daily/2026-12-28-bbapp.json",
+      "location": [
+        5929200,
+        24048,
+        0.048
+      ],
+      "packed_sha256": "05e7db32871698e10a7a8ada52503faa6949a5663617da8f60e24dd8b0158c78",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "ab105aa2812addc3e1cca39b045da9034c48ef0b166e3fe33fa1ed54c7fc4a69",
+      "signature": "f4c3071ebabc120b86acf74b4a31359758482d6b2157774b869baade16a8e162",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I'm going to go out on a limb and say the little café will win the award.",
+      "text_sha256": "df6c945d086b9062e6c05eff59100bbf9ea53f45578cffe0865a2e3e02dc8573",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },

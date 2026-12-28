@@ -45429,6 +45429,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "pick-out-t": {
+          "duration": 0.744,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "19cee0e17d2a5a7d7689713157506f4291d7cb2fc44f2fcc01cafa7003081381",
+          "packed_sha256": "8844c3d931758e8e010b2b029da4dc90bce25ad61458f65d1328a4a25cfe3934",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "736f593bc8434e7e85e65831a8d0157b628a1894451bd6b550c40380ab93998a",
+          "signature": "3ffad2ac45c90f445c830f9021fe993e3dd25a90c7de4d7c56ea2a4ec051e24c",
+          "source": "Microsoft-Edge-TTS",
+          "text": "pick out",
+          "text_sha256": "19cee0e17d2a5a7d7689713157506f4291d7cb2fc44f2fcc01cafa7003081381",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "pick-out-x": {
+          "duration": 3.936,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "50cfd83e23f6d9f43a837391afd284f72544d076cf18b5e48213d0cd778f8810",
+          "packed_sha256": "689d624d0af4c7593015568e00f808a8ea414699af9af093902d2682975e870a",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "1dabb3e85fc0ed286e6adda340963e079cdd49931bb8aad70a6ef676ab9e277b",
+          "signature": "3463abb38f9bd963fb2c96bbdd406ed61bdca695c150d422159a56a7bd636d87",
+          "source": "Microsoft-Edge-TTS",
+          "text": "Of all the photos we took that weekend, Ben picked out two for the album.",
+          "text_sha256": "50cfd83e23f6d9f43a837391afd284f72544d076cf18b5e48213d0cd778f8810",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "pick-up-t": {
           "baseline_parameters_verified": false,
           "normalized_text_sha256": "b771b19589eb64f86b6ed7730c0ac97f59da89be67b7c35695afaf3a06fc8cf2",
