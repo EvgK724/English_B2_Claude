@@ -1,0 +1,110 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-28",
+        "au": 1,
+        "ex": "I'm going to go out on a limb and say the little café will win the award.",
+        "exru": "Рискну предположить, что награду получит это маленькое кафе.",
+        "id": "im-gonna-go-out-on-a-limb-and-say-yeah",
+        "note": "Уолт спрашивает, хватит ли им ловушек. Джесси видит, что их уже полно, и шутит. Go out on a limb and say означает «рискнуть высказать своё мнение». Здесь ответ очевиден, отсюда ирония. В этой идиоме перед limb нужен артикль a.",
+        "reg": "разговорное, с иронией",
+        "ru": "Рискну предположить, что да.",
+        "sources": [
+          {
+            "episode": "S03E10 Fly",
+            "locator": "Printed p. 30 (PDF p. 33). Jesse answers Walt about the fly traps. The teleplay includes a hesitation before the final word.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman",
+            "title": "Breaking Bad — Fly, as-broadcast teleplay by Sam Catlin and Moira Walley-Beckett",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-310-fly-2010.pdf#page=33"
+          },
+          {
+            "episode": "S03E10 Fly",
+            "locator": "Cue 264, 00:24:38.476–00:24:42.356. The card follows the aired subtitle wording.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman",
+            "title": "8FLiX — Breaking Bad 3.10, Fly, timed dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-10-Fly.pdf"
+          },
+          {
+            "episode": "S03E10 Fly",
+            "locator": "Jesse's reply between Walt's question about the supply of fly traps and his question about spotting the fly.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman",
+            "title": "SimpleRemix — Breaking Bad S3E10, speaker-labelled dialogue",
+            "url": "https://transcripts.simpleremix.com/script.php/breaking-bad-2008-3n6Z/s3/e10"
+          },
+          {
+            "locator": "The entry illustrates going out on a limb to express an opinion.",
+            "title": "Cambridge Dictionary — out on a limb",
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/out-on-a-limb"
+          }
+        ],
+        "term": "I'm gonna go out on a limb and say yeah.",
+        "who": "Джесси Пинкман"
+      },
+      {
+        "added": "2026-12-28",
+        "au": 1,
+        "ex": "From here on out, let's keep all the receipts in one folder.",
+        "exru": "Давай с этого момента хранить все чеки в одной папке.",
+        "id": "from-here-on-out-im-mr-low-profile",
+        "note": "Сол говорит Уолту, что теперь ему придётся жить незаметно. From here on out значит «с этого момента и дальше» и указывает на время. Mr. Low-Profile — шуточное прозвище, которое Сол даёт себе. Обычное выражение — keep a low profile, «не привлекать к себе внимания».",
+        "reg": "разговорное, с самоиронией",
+        "ru": "С этого момента я — мистер «Не высовывайся».",
+        "sources": [
+          {
+            "episode": "S05E15 Granite State",
+            "locator": "Saul's farewell to Walt, in the speech about his future. The store named later in the draft changed before broadcast.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "Peter Gould — page from an early draft of Granite State",
+            "url": "https://bsky.app/profile/petergould.bsky.social/post/3l5i6voxkmi2s"
+          },
+          {
+            "episode": "S05E15 Granite State",
+            "locator": "Paragraph quoting Saul's speech directly from Peter Gould's draft, before the reference to a job in Omaha.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "Uproxx — Post-Breaking Bad Saul Goodman Nearly Worked at Hot Topic",
+            "url": "https://uproxx.com/tv/breaking-bad-better-call-saul-hot-topic-cinnabon/"
+          },
+          {
+            "episode": "S05E15 Granite State",
+            "locator": "Cue 156, 00:11:57.508–00:12:02.263, final sentence. Saul explains that he is leaving his life as a lawyer behind.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "8FLiX — Breaking Bad 5.15, Granite State, timed dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-5-15-Granite-State.pdf"
+          },
+          {
+            "episode": "S05E15 Granite State",
+            "locator": "Saul's farewell to Walt, immediately before he describes an ordinary job and mentions his clothes.",
+            "short_excerpt": true,
+            "speaker": "Saul Goodman",
+            "title": "Subtitle Cat — Breaking Bad S05E15 Granite State, English closed captions",
+            "url": "https://www.subtitlecat.com/subs/878/Breaking%20Bad_S05E15_Granite%20State.English%20%28CC%29.html"
+          },
+          {
+            "locator": "Temporal use meaning from now on.",
+            "title": "Wiktionary — from here on out",
+            "url": "https://en.wiktionary.org/wiki/from_here_on_out"
+          },
+          {
+            "locator": "The expression for avoiding attention.",
+            "title": "Cambridge Dictionary — keep a low profile",
+            "url": "https://dictionary.cambridge.org/dictionary/english/keep-a-low-profile"
+          }
+        ],
+        "term": "From here on out, I'm Mr. Low-Profile.",
+        "who": "Сол Гудман"
+      }
+    ],
+    "date": "2026-12-28"
+  },
+  "batch_sha256": "422322981f73e1f9bf331ade7e3df179cdc577b931f2e4c4aa747f9c5d1ea9fe",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-28T03:56:26.729756Z"
+}
