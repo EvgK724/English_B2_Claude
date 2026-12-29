@@ -44879,6 +44879,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "hand-out-t": {
+          "duration": 0.792,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "b6828c83a9c2d833742d1a05ac2596177c7a1b2e015862a22a74cca71880d540",
+          "packed_sha256": "c5ceba5cbf7d4628c16a9fea491aa45892898dd2e87d228d3f4faf13c8ec7714",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "692da827d6065471a2e94892c052ad987743a553b680c8847398f3ec534f1f13",
+          "signature": "4c3512702367e84c2c1188ff2bf1b34c0a3806e69721692da364ce3ea3cc4da0",
+          "source": "Microsoft-Edge-TTS",
+          "text": "hand out",
+          "text_sha256": "b6828c83a9c2d833742d1a05ac2596177c7a1b2e015862a22a74cca71880d540",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "hand-out-x": {
+          "duration": 3.576,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "9f8a7cc22f88c5f7b3b35b69f1f88f62ec0c774e44a12d5eb0b589acfbcb373b",
+          "packed_sha256": "15c0626681393f42e0f0cd0fc07fc65c5f67c66544e4dc03254a25ed6ed1791e",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "131b0a41f1d392142547ff58af931c6be06d55b10c717a1c441352f7ac8a0a4e",
+          "signature": "f8d90311e074838d3b1e777716b1fa17a1cb4a63648b154dba2a57a659625c54",
+          "source": "Microsoft-Edge-TTS",
+          "text": "I printed the maps at home and handed them out at the start of the walk.",
+          "text_sha256": "9f8a7cc22f88c5f7b3b35b69f1f88f62ec0c774e44a12d5eb0b589acfbcb373b",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "hand-over-t": {
           "baseline_parameters_verified": false,
           "normalized_text_sha256": "8bdcdc24aa7b9bafb60401c32e4929ddaa04c6d821328f3d4eefa328908d8335",
