@@ -1,0 +1,168 @@
+{
+  "batch_sha256": "5eb6e8fd49d153ac51010e06388726408cbbb42b1e8fa1adc670abdddd088657",
+  "cards": [
+    {
+      "added": "2026-12-29",
+      "au": 1,
+      "ex": "Who wants to take notes today? Don't all speak at once!",
+      "exru": "Кто хочет сегодня вести записи? Только не все сразу!",
+      "id": "dont-all-speak-at-once",
+      "note": "Ведущий предлагает новичкам представиться, но все молчат. Он шутит, будто желающих слишком много. В конструкции don't all speak слово all относится ко всем слушателям, а at once здесь значит «одновременно». Если сказать это резко, шутка прозвучит как упрёк.",
+      "reg": "разговорное, с иронией",
+      "ru": "Только не все сразу.",
+      "sources": [
+        {
+          "episode": "S03E09 Kafkaesque",
+          "locator": "Printed p. 43, start of Act Four, meeting room. The group leader breaks the silence after inviting the newcomers to introduce themselves.",
+          "short_excerpt": true,
+          "speaker": "Group Leader",
+          "title": "Breaking Bad — Kafkaesque, as-broadcast teleplay by George Mastras and Peter Gould",
+          "url": "https://8flix.com/assets/teleplays/b/tt0903747/Breaking-Bad-309-Kafkaesque-script-teleplay-written-by-Peter-Gould-and-George-Mastras.pdf#page=46"
+        },
+        {
+          "episode": "S03E09 Kafkaesque",
+          "locator": "Cue 492, 00:37:07.726–00:37:09.978, before Badger introduces himself.",
+          "short_excerpt": true,
+          "speaker": "Group Leader",
+          "title": "8FLiX — Breaking Bad 3.09, Kafkaesque, timed dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-09-Kafkaesque.pdf#page=44"
+        },
+        {
+          "episode": "S03E09 Kafkaesque",
+          "locator": "Speaker-labelled clip of the group leader inviting newcomers to introduce themselves.",
+          "short_excerpt": true,
+          "speaker": "Group Leader",
+          "title": "Clip.Cafe — Breaking Bad S03E09, group introductions",
+          "url": "https://clip.cafe/breaking-bad-2008/pub-i-see-a-couple-new-faces/"
+        },
+        {
+          "locator": "Simultaneous actions sense of at once, illustrated with people speaking.",
+          "title": "Collins English Dictionary — at once",
+          "url": "https://www.collinsdictionary.com/dictionary/english/at-once"
+        }
+      ],
+      "term": "Don't all speak at once.",
+      "who": "Ведущий группы поддержки"
+    },
+    {
+      "added": "2026-12-29",
+      "au": 1,
+      "ex": "Swapping shifts is a win-win situation. I get Friday off and Sam gets Monday off.",
+      "exru": "Поменяться сменами выгодно нам обоим. У меня будет выходной в пятницу, а у Сэма — в понедельник.",
+      "id": "this-is-a-win-win-situation",
+      "note": "Уолт убеждает Лидию и Тодда, что сделка выгодна всем. Так можно сказать и о бытовой договорённости. Win-win пишется через дефис. В сочетании a win-win situation артикль a нужен перед всей группой слов, потому что речь идёт об одной ситуации.",
+      "reg": "нейтральное, часто в переговорах",
+      "ru": "От этого выиграют обе стороны.",
+      "sources": [
+        {
+          "episode": "S05E16 Felina",
+          "locator": "Scene 23 at the Grove restaurant, printed p. 24. Walt calls the deal a win-win just before the waiter arrives. The draft uses the noun alone. The aired line adds situation.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Vince Gilligan — Breaking Bad 5.16, Felina, final production draft",
+          "url": "https://thescriptsavant.com/tv/Breaking_Bad_5x16_-_Felina.pdf"
+        },
+        {
+          "episode": "S05E16 Felina",
+          "locator": "Cue 228, 00:24:24.380–00:24:27.383, immediately before the waiter interrupts Walt. The card follows this aired wording.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "8FLiX — Breaking Bad 5.16, Felina, timed dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-5-16-Felina.pdf#page=21"
+        },
+        {
+          "episode": "S05E16 Felina",
+          "locator": "Restaurant conversation with Lydia and Todd. Walt proposes speaking to Jack, then sums up the deal.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Subtitle Cat — Breaking Bad S05E16, Felina, English closed captions",
+          "url": "https://www.subtitlecat.com/subs/878/Breaking%20Bad_S05E16_Felina.English%20%28CC%29.html"
+        },
+        {
+          "locator": "Adjective before a noun for a result that benefits everyone involved.",
+          "title": "Cambridge Dictionary — win-win",
+          "url": "https://dictionary.cambridge.org/dictionary/english/win-win"
+        }
+      ],
+      "term": "This is a win-win situation.",
+      "who": "Уолтер Уайт"
+    }
+  ],
+  "clips": {
+    "dont-all-speak-at-once-t": {
+      "duration": 1.464,
+      "key": "dont-all-speak-at-once-t",
+      "location": [
+        5986800,
+        8784,
+        0.048
+      ],
+      "packed_sha256": "280cd68507c9166f653254f24e53869ec73435324480e1f4c9840913a102d272",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "a4822b5945c083e90a7814fcc67ad0c56c9d8f634d8fd8554fc206da4cf21338",
+      "text": "Don't all speak at once.",
+      "text_sha256": "03def374809a7ab32e083f82a069573f9bc29e14633f90416cd15f1998fa8b0a",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "dont-all-speak-at-once-x": {
+      "duration": 3.048,
+      "key": "dont-all-speak-at-once-x",
+      "location": [
+        5995584,
+        18288,
+        0.048
+      ],
+      "packed_sha256": "c65780738e271a27b858e29b749fc32d6eb6d1b31dd53799b25a6ff0ac056c1b",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "49ed3051c8cefb892043c450f673dce91656180011ab6c83e54b5bc516dd8a3c",
+      "text": "Who wants to take notes today? Don't all speak at once!",
+      "text_sha256": "61e75d340712d77ad14457cfbf0542280fc18acc8dd5e8de11ceb2a78d0877a8",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "this-is-a-win-win-situation-t": {
+      "duration": 1.848,
+      "key": "this-is-a-win-win-situation-t",
+      "location": [
+        6013872,
+        11088,
+        0.048
+      ],
+      "packed_sha256": "d25a0ffff1ac8b0bbfe8a1e5aa39e9fa07ec3be30c5c6e4bf008ce51ef6ba034",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "acef8d806c2f606cd454b7ef33548875df0c7e393a8833a2e9420d67561e3728",
+      "text": "This is a win-win situation.",
+      "text_sha256": "643f95293532af4c06423c179f868c8b5480e78ef24ee7048d3f439a67a927c7",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "this-is-a-win-win-situation-x": {
+      "duration": 5.448,
+      "key": "this-is-a-win-win-situation-x",
+      "location": [
+        6024960,
+        32688,
+        0.048
+      ],
+      "packed_sha256": "67480618a3fd0e077f4852426ef20f79d288021429ff153b34c2e313c7fd5ee4",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "7c52708cb6e3021e0d67b84d6b82745a4b4d89c8469995430b562bf738840fbb",
+      "text": "Swapping shifts is a win-win situation. I get Friday off and Sam gets Monday off.",
+      "text_sha256": "43f894fe595aa96a6eb91892c152a86b0d4d8f3040691941fee0f9f61684463e",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-29",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}
