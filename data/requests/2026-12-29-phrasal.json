@@ -1,0 +1,49 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-29",
+        "au": 1,
+        "ex": "I printed the maps at home and handed them out at the start of the walk.",
+        "exru": "Я распечатал карты дома и раздал их в начале прогулки.",
+        "id": "hand-out",
+        "ipa": "/ˌhænd ˈaʊt/ · handed out · handed out",
+        "note": "Можно сказать hand out the maps или hand the maps out. С местоимением говорят hand them out. Ставить them после out — ошибка. Учитель раздаёт бланки (hands them out), а ученики сдают заполненные бланки (hand them in).",
+        "pos": "phrasal verb · переходный · разделяемый · нейтральный",
+        "ru": "раздавать что-либо людям в группе",
+        "sources": [
+          {
+            "evidence": "The first sense covers distribution to members of a group and illustrates both noun positions and the recipient introduced by to.",
+            "title": "hand out phrasal verb | Oxford Advanced Learner's Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/hand-out",
+            "verified_on": "2026-12-29"
+          },
+          {
+            "evidence": "The distribution sense is transitive. The grammar labels distinguish a noun after the particle from a pronoun.",
+            "title": "HAND OUT definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/hand-out",
+            "verified_on": "2026-12-29"
+          },
+          {
+            "evidence": "The entry gives the British pronunciation of hand and lists handed for the past tense and past participle.",
+            "title": "hand verb | Oxford Advanced Learner's Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/hand_2",
+            "verified_on": "2026-12-29"
+          },
+          {
+            "evidence": "The article contrasts distributing items with handing in work or a completed form.",
+            "title": "Handing down and passing on (Phrasal verbs that mean ‘give’) | Cambridge Dictionary Blog",
+            "url": "https://dictionaryblog.cambridge.org/2019/12/11/handing-down-and-passing-on-phrasal-verbs-that-mean-give/",
+            "verified_on": "2026-12-29"
+          }
+        ],
+        "term": "hand out"
+      }
+    ],
+    "date": "2026-12-29"
+  },
+  "batch_sha256": "884c1ec228343348e7a9dc976da0826853dcebeffe0c119d61d400688bab57e5",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-29T06:38:32.045043Z"
+}
