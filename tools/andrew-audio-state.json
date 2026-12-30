@@ -2380,6 +2380,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "i-have-an-easy-fix-for-that-t": {
+      "duration": 1.632,
+      "edge_tts": "7.3.1",
+      "key": "i-have-an-easy-fix-for-that-t",
+      "ledger": "data/daily/2026-12-30-bbapp.json",
+      "location": [
+        6057648,
+        9792,
+        0.048
+      ],
+      "packed_sha256": "be2345924b92209a88f8dc479f81ee038d60fbf40b221501d8b99acf6cbef26d",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "7e72792b79f2452cdf086d326830f99f07c0ee0a61b9c971181b50c5aa78ada0",
+      "signature": "5cef11ff03d2272c2362eadcbc63663ffa00eb57eaf0bce1e92ea96959b0560d",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I have an easy fix for that.",
+      "text_sha256": "b87a34290423c8191233580cc7a057f388dc602eb8d15e471e2c9e01d421a0b3",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "i-have-an-easy-fix-for-that-x": {
+      "duration": 4.968,
+      "edge_tts": "7.3.1",
+      "key": "i-have-an-easy-fix-for-that-x",
+      "ledger": "data/daily/2026-12-30-bbapp.json",
+      "location": [
+        6067440,
+        29808,
+        0.048
+      ],
+      "packed_sha256": "98842950e425e50b4fcba5fbaca5c458a37474c10f258c191619275f5ae35613",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "1446396aeb54a9d484d60703ac241c16fa0e28124615ed7048e49970cdc4e263",
+      "signature": "4cadcd87062b90d6c6a58cd26549aff2608b93cb33215c47a0461f83422efe2f",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Your rug keeps slipping? I have an easy fix for that. Put a rubber mat underneath.",
+      "text_sha256": "da58a3979f30db3ef55cc30ae6b19c36baec5f42635f7195788e16d22f574ca5",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "i-hope-you-know-that-t": {
       "duration": 1.152,
       "edge_tts": "7.3.1",
@@ -7087,6 +7129,48 @@
       "source": "reviewed-existing-Andrew-baseline",
       "text": "I did send you the results yesterday — check your spam folder.",
       "text_sha256": "8e5c039d2bf3bd8f25c259c4ef5de8e813186aab54ab089dc05b6c9394de4a40",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-dont-have-to-go-through-this-alone-t": {
+      "duration": 2.064,
+      "edge_tts": "7.3.1",
+      "key": "you-dont-have-to-go-through-this-alone-t",
+      "ledger": "data/daily/2026-12-30-bbapp.json",
+      "location": [
+        6097248,
+        12384,
+        0.048
+      ],
+      "packed_sha256": "57de45b315e21cc1f621bfcb4363a9814d0219c1ae0c34ca342702caadeb6bf1",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9c6207b97c900b9b3cb2d439526488b5e94c353ae348b7a7cb5818cdc5d7185b",
+      "signature": "15e0be2c381865a0271d06a3e2ec1590b93bbe926710659c9ba4f63f768f57ca",
+      "source": "Microsoft-Edge-TTS",
+      "text": "You don't have to go through this alone.",
+      "text_sha256": "5b8a5b3892182680eb0f857deba3c87b08c30bcf3d0ff82ccd93664ccf142b1c",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-dont-have-to-go-through-this-alone-x": {
+      "duration": 3.672,
+      "edge_tts": "7.3.1",
+      "key": "you-dont-have-to-go-through-this-alone-x",
+      "ledger": "data/daily/2026-12-30-bbapp.json",
+      "location": [
+        6109632,
+        22032,
+        0.048
+      ],
+      "packed_sha256": "a3858681e6df0d3c8c39b991e5c05b0a8b9b1ce905d273d8f02d569a6b510461",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4d26f366c9b053ecb44eda0f8a8f1152d58b9aebd04aa9cb6b3806f30869267a",
+      "signature": "41ab6bf5877f1136b9c861107a0dd0a58036f94362978d7910cd0037669c58a9",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Losing your job is hard. You don't have to go through it alone.",
+      "text_sha256": "eedf175cbec2a613b7024c5b7cedf9d4b982fe802da3e5adf1f0497f4972f1ce",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },

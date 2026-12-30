@@ -45021,6 +45021,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "keep-up-with-t": {
+          "duration": 0.816,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "07f7fb7e5eb7df7ca517d5f6fa5ee68eb58c61d95058543e8f46e9220084c723",
+          "packed_sha256": "2838e668454f3b57f6e1699ba4282d0ecd97c317f4d6ca1f9863f1e6ef91bbd7",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "e81a2fa3b0d749f43d97b1132050c1ddd29de5f300d3a9028f8a3c9da7957217",
+          "signature": "078703c631432322b8d354c1e6e7e86aa67e10cab509ba129aaca2b626746582",
+          "source": "Microsoft-Edge-TTS",
+          "text": "keep up with",
+          "text_sha256": "07f7fb7e5eb7df7ca517d5f6fa5ee68eb58c61d95058543e8f46e9220084c723",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "keep-up-with-x": {
+          "duration": 4.272,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "c4eb0fefd9d9bd4faee8686d027c4eb89321ca7011703c812e5c85f7cf55b6b6",
+          "packed_sha256": "405357b4ac1bab001d3f459d0033997e9c8ed582ed7b40fce876d1995bd27a09",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "c3d6cc5602067342b8246bdd27a43d77572a7e714c89a4ddd7afba072f96c2b4",
+          "signature": "6eac06e08212fc28142fcd9bc5db9ed63190d88c1230e49a7e0f553030e99ed8",
+          "source": "Microsoft-Edge-TTS",
+          "text": "On flat ground I could keep up with Anna, but on the hills she had to wait for me.",
+          "text_sha256": "c4eb0fefd9d9bd4faee8686d027c4eb89321ca7011703c812e5c85f7cf55b6b6",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "leave-out-t": {
           "duration": 0.96,
           "edge_tts": "7.3.1",

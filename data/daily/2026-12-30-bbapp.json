@@ -1,0 +1,168 @@
+{
+  "batch_sha256": "f71d2ac70eb7b8c5b5a9d49eb34e5bad42ed203d11e7277159d1fefcdbea3ee9",
+  "cards": [
+    {
+      "added": "2026-12-30",
+      "au": 1,
+      "ex": "Your rug keeps slipping? I have an easy fix for that. Put a rubber mat underneath.",
+      "exru": "У тебя коврик всё время скользит? Я знаю, как это легко исправить. Подложи под него резиновую подложку.",
+      "id": "i-have-an-easy-fix-for-that",
+      "note": "Сын жалуется, что утром ему не хватило горячей воды. Скайлер предлагает вставать раньше. Здесь fix — существительное со значением «решение». Перед easy fix нужен артикль an, а проблему называют после for.",
+      "reg": "разговорное",
+      "ru": "Я знаю, как это легко исправить.",
+      "sources": [
+        {
+          "episode": "S01E01 Pilot",
+          "locator": "White family kitchen at breakfast, immediately after Walter Jr. complains about the hot water. The draft uses an impersonal opening. The card follows the aired wording.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Vince Gilligan — Breaking Bad, Pilot, 2007 script draft",
+          "url": "https://www.scribd.com/document/251431674/Breaking-Bad-1x01-Pilot-Script-2007-Draft-Dig-m"
+        },
+        {
+          "episode": "S01E01 Pilot",
+          "locator": "Cue 38, 00:05:49.432–00:05:51.309. Skyler answers Walter Jr. before suggesting that he get up earlier.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "8FLiX — Breaking Bad 1.01, Pilot, timed dialogue transcript",
+          "url": "https://www.8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-1-01-Pilot.pdf#page=6"
+        },
+        {
+          "episode": "S01E01 Pilot",
+          "locator": "Breakfast dialogue, between Walter Jr.'s complaint about hot water and his suggestion to buy a water heater.",
+          "short_excerpt": true,
+          "speaker": "Skyler White",
+          "title": "Forever Dreaming — Breaking Bad 1x01, The Pilot, speaker-labelled transcript",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?f=165&t=10044"
+        },
+        {
+          "locator": "Countable informal noun, fix for something, in the sense of a solution to a problem.",
+          "title": "Oxford Advanced Learner’s Dictionary — fix (noun)",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/fix_2"
+        }
+      ],
+      "term": "I have an easy fix for that.",
+      "who": "Скайлер Уайт"
+    },
+    {
+      "added": "2026-12-30",
+      "au": 1,
+      "ex": "Losing your job is hard. You don't have to go through it alone.",
+      "exru": "Потерять работу тяжело. Тебе не нужно переживать это в одиночку.",
+      "id": "you-dont-have-to-go-through-this-alone",
+      "note": "Мари предлагает Хэнку поговорить о том, что его тревожит. Go through something значит «переживать что-то трудное». Даже короткое it ставят после through: go through it. Слово alone в конце даёт понять, что рядом есть человек, готовый поддержать.",
+      "reg": "нейтральное, сочувственное",
+      "ru": "Тебе не нужно переживать это в одиночку.",
+      "sources": [
+        {
+          "episode": "S03E05 Más",
+          "locator": "Printed p. 18. Marie offers to listen as she and Hank discuss the El Paso assignment.",
+          "short_excerpt": true,
+          "speaker": "Marie Schrader",
+          "title": "Moira Walley-Beckett — Breaking Bad 3.05, Más, as-broadcast teleplay",
+          "url": "https://8flix.com/assets/teleplays/b/tt0903747/Breaking-Bad-305-Mas-script-teleplay-written-by-Moira-Walley-Beckett.pdf#page=21"
+        },
+        {
+          "episode": "S03E05 Más",
+          "locator": "Marie speaks to Hank after he explains his decision about El Paso, before his retort about her work.",
+          "short_excerpt": true,
+          "speaker": "Marie Schrader",
+          "title": "Forever Dreaming — Breaking Bad 3x05, Mas, speaker-labelled transcript",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10069"
+        },
+        {
+          "episode": "S03E05 Más",
+          "locator": "Cue 206, 00:15:10.197–00:15:12.698, after Marie tells Hank he can talk to her.",
+          "short_excerpt": true,
+          "speaker": "Marie Schrader",
+          "title": "Breaking Bad S03E05, Más — English timed subtitles (Scribd)",
+          "url": "https://www.scribd.com/document/461825508/Breaking-Bad-s03e05-Mas1"
+        },
+        {
+          "locator": "Phrasal verb for experiencing a difficult or unpleasant situation.",
+          "title": "Cambridge Learner’s Dictionary — go through sth",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/go-through-sth"
+        }
+      ],
+      "term": "You don't have to go through this alone.",
+      "who": "Мари Шрейдер"
+    }
+  ],
+  "clips": {
+    "i-have-an-easy-fix-for-that-t": {
+      "duration": 1.632,
+      "key": "i-have-an-easy-fix-for-that-t",
+      "location": [
+        6057648,
+        9792,
+        0.048
+      ],
+      "packed_sha256": "be2345924b92209a88f8dc479f81ee038d60fbf40b221501d8b99acf6cbef26d",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "7e72792b79f2452cdf086d326830f99f07c0ee0a61b9c971181b50c5aa78ada0",
+      "text": "I have an easy fix for that.",
+      "text_sha256": "b87a34290423c8191233580cc7a057f388dc602eb8d15e471e2c9e01d421a0b3",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "i-have-an-easy-fix-for-that-x": {
+      "duration": 4.968,
+      "key": "i-have-an-easy-fix-for-that-x",
+      "location": [
+        6067440,
+        29808,
+        0.048
+      ],
+      "packed_sha256": "98842950e425e50b4fcba5fbaca5c458a37474c10f258c191619275f5ae35613",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "1446396aeb54a9d484d60703ac241c16fa0e28124615ed7048e49970cdc4e263",
+      "text": "Your rug keeps slipping? I have an easy fix for that. Put a rubber mat underneath.",
+      "text_sha256": "da58a3979f30db3ef55cc30ae6b19c36baec5f42635f7195788e16d22f574ca5",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-dont-have-to-go-through-this-alone-t": {
+      "duration": 2.064,
+      "key": "you-dont-have-to-go-through-this-alone-t",
+      "location": [
+        6097248,
+        12384,
+        0.048
+      ],
+      "packed_sha256": "57de45b315e21cc1f621bfcb4363a9814d0219c1ae0c34ca342702caadeb6bf1",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9c6207b97c900b9b3cb2d439526488b5e94c353ae348b7a7cb5818cdc5d7185b",
+      "text": "You don't have to go through this alone.",
+      "text_sha256": "5b8a5b3892182680eb0f857deba3c87b08c30bcf3d0ff82ccd93664ccf142b1c",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "you-dont-have-to-go-through-this-alone-x": {
+      "duration": 3.672,
+      "key": "you-dont-have-to-go-through-this-alone-x",
+      "location": [
+        6109632,
+        22032,
+        0.048
+      ],
+      "packed_sha256": "a3858681e6df0d3c8c39b991e5c05b0a8b9b1ce905d273d8f02d569a6b510461",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "4d26f366c9b053ecb44eda0f8a8f1152d58b9aebd04aa9cb6b3806f30869267a",
+      "text": "Losing your job is hard. You don't have to go through it alone.",
+      "text_sha256": "eedf175cbec2a613b7024c5b7cedf9d4b982fe802da3e5adf1f0497f4972f1ce",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-30",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}

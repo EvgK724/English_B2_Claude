@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "1e4303137c271d435c6c452d5e2ad636809cc8ad6089e7f8bfd7caddd7fd3c27",
+  "cards": [
+    {
+      "added": "2026-12-30",
+      "au": 1,
+      "ex": "On flat ground I could keep up with Anna, but on the hills she had to wait for me.",
+      "exru": "На ровной дороге я не отставал от Анны, но на холмах ей приходилось меня ждать.",
+      "id": "keep-up-with",
+      "ipa": "/ˌkiːp ˈʌp wɪð/ · kept up with · kept up with",
+      "note": "Если понятно, за кем нужно успевать, достаточно keep up. Чтобы назвать человека, добавь with даже перед местоимением (keep up with her). Пропускать with перед her в этом значении — ошибка. Catch up with her означает догнать её, когда уже отстал.",
+      "pos": "phrasal verb · без прямого дополнения · неразделяемый · нейтральный",
+      "ru": "не отставать от кого-либо, держать тот же темп",
+      "sources": [
+        {
+          "evidence": "The same-speed sense is labelled B2. The entry gives both past forms and shows with before the person whose pace you match.",
+          "title": "KEEP UP | Cambridge Learner’s Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/keep-up",
+          "verified_on": "2026-12-30"
+        },
+        {
+          "evidence": "The pace sense lists the with-phrase as optional and illustrates keep up on its own.",
+          "title": "keep up phrasal verb | Oxford Advanced Learner’s Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/keep-up",
+          "verified_on": "2026-12-30"
+        },
+        {
+          "evidence": "In the movement sense, catch up with someone means closing a gap to a person already ahead.",
+          "title": "CATCH (SOMEONE) UP | Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/catch-up",
+          "verified_on": "2026-12-30"
+        }
+      ],
+      "term": "keep up with"
+    }
+  ],
+  "clips": {
+    "keep-up-with-t": {
+      "duration": 0.816,
+      "key": "keep-up-with-t",
+      "location": [
+        4791312,
+        4896,
+        0.12
+      ],
+      "packed_sha256": "2838e668454f3b57f6e1699ba4282d0ecd97c317f4d6ca1f9863f1e6ef91bbd7",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "e81a2fa3b0d749f43d97b1132050c1ddd29de5f300d3a9028f8a3c9da7957217",
+      "text": "keep up with",
+      "text_sha256": "07f7fb7e5eb7df7ca517d5f6fa5ee68eb58c61d95058543e8f46e9220084c723",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "keep-up-with-x": {
+      "duration": 4.272,
+      "key": "keep-up-with-x",
+      "location": [
+        4796208,
+        25632,
+        0.168
+      ],
+      "packed_sha256": "405357b4ac1bab001d3f459d0033997e9c8ed582ed7b40fce876d1995bd27a09",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "c3d6cc5602067342b8246bdd27a43d77572a7e714c89a4ddd7afba072f96c2b4",
+      "text": "On flat ground I could keep up with Anna, but on the hills she had to wait for me.",
+      "text_sha256": "c4eb0fefd9d9bd4faee8686d027c4eb89321ca7011703c812e5c85f7cf55b6b6",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-30",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
