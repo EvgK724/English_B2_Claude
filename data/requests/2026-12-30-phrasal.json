@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-30",
+        "au": 1,
+        "ex": "On flat ground I could keep up with Anna, but on the hills she had to wait for me.",
+        "exru": "На ровной дороге я не отставал от Анны, но на холмах ей приходилось меня ждать.",
+        "id": "keep-up-with",
+        "ipa": "/ˌkiːp ˈʌp wɪð/ · kept up with · kept up with",
+        "note": "Если понятно, за кем нужно успевать, достаточно keep up. Чтобы назвать человека, добавь with даже перед местоимением (keep up with her). Пропускать with перед her в этом значении — ошибка. Catch up with her означает догнать её, когда уже отстал.",
+        "pos": "phrasal verb · без прямого дополнения · неразделяемый · нейтральный",
+        "ru": "не отставать от кого-либо, держать тот же темп",
+        "sources": [
+          {
+            "evidence": "The same-speed sense is labelled B2. The entry gives both past forms and shows with before the person whose pace you match.",
+            "title": "KEEP UP | Cambridge Learner’s Dictionary",
+            "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/keep-up",
+            "verified_on": "2026-12-30"
+          },
+          {
+            "evidence": "The pace sense lists the with-phrase as optional and illustrates keep up on its own.",
+            "title": "keep up phrasal verb | Oxford Advanced Learner’s Dictionary",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/keep-up",
+            "verified_on": "2026-12-30"
+          },
+          {
+            "evidence": "In the movement sense, catch up with someone means closing a gap to a person already ahead.",
+            "title": "CATCH (SOMEONE) UP | Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/english/catch-up",
+            "verified_on": "2026-12-30"
+          }
+        ],
+        "term": "keep up with"
+      }
+    ],
+    "date": "2026-12-30"
+  },
+  "batch_sha256": "1e4303137c271d435c6c452d5e2ad636809cc8ad6089e7f8bfd7caddd7fd3c27",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2026-12-30T06:41:08.274708Z"
+}
