@@ -1,0 +1,97 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-30",
+        "au": 1,
+        "ex": "Your rug keeps slipping? I have an easy fix for that. Put a rubber mat underneath.",
+        "exru": "У тебя коврик всё время скользит? Я знаю, как это легко исправить. Подложи под него резиновую подложку.",
+        "id": "i-have-an-easy-fix-for-that",
+        "note": "Сын жалуется, что утром ему не хватило горячей воды. Скайлер предлагает вставать раньше. Здесь fix — существительное со значением «решение». Перед easy fix нужен артикль an, а проблему называют после for.",
+        "reg": "разговорное",
+        "ru": "Я знаю, как это легко исправить.",
+        "sources": [
+          {
+            "episode": "S01E01 Pilot",
+            "locator": "White family kitchen at breakfast, immediately after Walter Jr. complains about the hot water. The draft uses an impersonal opening. The card follows the aired wording.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Vince Gilligan — Breaking Bad, Pilot, 2007 script draft",
+            "url": "https://www.scribd.com/document/251431674/Breaking-Bad-1x01-Pilot-Script-2007-Draft-Dig-m"
+          },
+          {
+            "episode": "S01E01 Pilot",
+            "locator": "Cue 38, 00:05:49.432–00:05:51.309. Skyler answers Walter Jr. before suggesting that he get up earlier.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "8FLiX — Breaking Bad 1.01, Pilot, timed dialogue transcript",
+            "url": "https://www.8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-1-01-Pilot.pdf#page=6"
+          },
+          {
+            "episode": "S01E01 Pilot",
+            "locator": "Breakfast dialogue, between Walter Jr.'s complaint about hot water and his suggestion to buy a water heater.",
+            "short_excerpt": true,
+            "speaker": "Skyler White",
+            "title": "Forever Dreaming — Breaking Bad 1x01, The Pilot, speaker-labelled transcript",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?f=165&t=10044"
+          },
+          {
+            "locator": "Countable informal noun, fix for something, in the sense of a solution to a problem.",
+            "title": "Oxford Advanced Learner’s Dictionary — fix (noun)",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/fix_2"
+          }
+        ],
+        "term": "I have an easy fix for that.",
+        "who": "Скайлер Уайт"
+      },
+      {
+        "added": "2026-12-30",
+        "au": 1,
+        "ex": "Losing your job is hard. You don't have to go through it alone.",
+        "exru": "Потерять работу тяжело. Тебе не нужно переживать это в одиночку.",
+        "id": "you-dont-have-to-go-through-this-alone",
+        "note": "Мари предлагает Хэнку поговорить о том, что его тревожит. Go through something значит «переживать что-то трудное». Даже короткое it ставят после through: go through it. Слово alone в конце даёт понять, что рядом есть человек, готовый поддержать.",
+        "reg": "нейтральное, сочувственное",
+        "ru": "Тебе не нужно переживать это в одиночку.",
+        "sources": [
+          {
+            "episode": "S03E05 Más",
+            "locator": "Printed p. 18. Marie offers to listen as she and Hank discuss the El Paso assignment.",
+            "short_excerpt": true,
+            "speaker": "Marie Schrader",
+            "title": "Moira Walley-Beckett — Breaking Bad 3.05, Más, as-broadcast teleplay",
+            "url": "https://8flix.com/assets/teleplays/b/tt0903747/Breaking-Bad-305-Mas-script-teleplay-written-by-Moira-Walley-Beckett.pdf#page=21"
+          },
+          {
+            "episode": "S03E05 Más",
+            "locator": "Marie speaks to Hank after he explains his decision about El Paso, before his retort about her work.",
+            "short_excerpt": true,
+            "speaker": "Marie Schrader",
+            "title": "Forever Dreaming — Breaking Bad 3x05, Mas, speaker-labelled transcript",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10069"
+          },
+          {
+            "episode": "S03E05 Más",
+            "locator": "Cue 206, 00:15:10.197–00:15:12.698, after Marie tells Hank he can talk to her.",
+            "short_excerpt": true,
+            "speaker": "Marie Schrader",
+            "title": "Breaking Bad S03E05, Más — English timed subtitles (Scribd)",
+            "url": "https://www.scribd.com/document/461825508/Breaking-Bad-s03e05-Mas1"
+          },
+          {
+            "locator": "Phrasal verb for experiencing a difficult or unpleasant situation.",
+            "title": "Cambridge Learner’s Dictionary — go through sth",
+            "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/go-through-sth"
+          }
+        ],
+        "term": "You don't have to go through this alone.",
+        "who": "Мари Шрейдер"
+      }
+    ],
+    "date": "2026-12-30"
+  },
+  "batch_sha256": "f71d2ac70eb7b8c5b5a9d49eb34e5bad42ed203d11e7277159d1fefcdbea3ee9",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-30T03:12:53.300082Z"
+}
