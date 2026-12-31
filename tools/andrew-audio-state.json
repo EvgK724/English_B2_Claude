@@ -618,6 +618,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "come-on-give-me-a-show-of-hands-t": {
+      "duration": 2.352,
+      "edge_tts": "7.3.1",
+      "key": "come-on-give-me-a-show-of-hands-t",
+      "ledger": "data/daily/2026-12-31-bbapp.json",
+      "location": [
+        6131664,
+        14112,
+        0.048
+      ],
+      "packed_sha256": "e28a2f49ab382c92fc248d20c4f6e9ced4c7df400ae5df2848ab301c41160dcb",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "83e23756b96bd5b8b5cb2ef25cc93fd2c4234ff6207d6c543d3cb4d89161e035",
+      "signature": "91a07809b49814fd2297eb14cc991c37221b60897a7a5c23c46ce49c0c5f6acf",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Come on, give me a show of hands.",
+      "text_sha256": "5dca695776a91d24e8aec048c86460924a41ccb6a1a4b597c0cc9def07b88476",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "come-on-give-me-a-show-of-hands-x": {
+      "duration": 3.816,
+      "edge_tts": "7.3.1",
+      "key": "come-on-give-me-a-show-of-hands-x",
+      "ledger": "data/daily/2026-12-31-bbapp.json",
+      "location": [
+        6145776,
+        22896,
+        0.048
+      ],
+      "packed_sha256": "c7e254f29b0f22db054479fc886af212737cd94832db82f0c2306f501614e6eb",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "cb5e119b84b56ac7afd139f89bab8ed4c635c96e90be966b7bd1862b21c73d67",
+      "signature": "e837275d3edb2304d73e0c7a2edaace47d7e1ca1e0e932602bfaf6b3eb9ef1f9",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Who wants to start at nine instead of eight? Give me a show of hands.",
+      "text_sha256": "177fe62ac6289e0acdc6d054256e6cc96d7e525d803911363bfafd055bff7b37",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "come-to-an-end-t": {
       "baseline_parameters_verified": false,
       "location": [
@@ -5959,6 +6001,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "Swapping shifts is a win-win situation. I get Friday off and Sam gets Monday off.",
       "text_sha256": "43f894fe595aa96a6eb91892c152a86b0d4d8f3040691941fee0f9f61684463e",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "this-is-for-the-best-t": {
+      "duration": 1.248,
+      "edge_tts": "7.3.1",
+      "key": "this-is-for-the-best-t",
+      "ledger": "data/daily/2026-12-31-bbapp.json",
+      "location": [
+        6168672,
+        7488,
+        0.048
+      ],
+      "packed_sha256": "025c195d08a5a7a3670f04f7b32ecb68af8dd2748e47f100af0ab053b9a1cefd",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "6741e0222f9f5db2ee8ddbade5cfd48af5bac3725ce4f8a178a7bf3aa63508fa",
+      "signature": "edc09dae6670a3b05762c16b6e5dcac460c2968e64095eb2f57af8506694fcdc",
+      "source": "Microsoft-Edge-TTS",
+      "text": "This is for the best.",
+      "text_sha256": "520b7a8caaf5a63e5cb078aa3c970efe924c2f627e1ebe780d660a08e38fb801",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "this-is-for-the-best-x": {
+      "duration": 5.4,
+      "edge_tts": "7.3.1",
+      "key": "this-is-for-the-best-x",
+      "ledger": "data/daily/2026-12-31-bbapp.json",
+      "location": [
+        6176160,
+        32400,
+        0.048
+      ],
+      "packed_sha256": "0cbc8c6a265b16524e9391306aee5622d3435b7c92e42819e3666b3d4a1c9ea4",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "5c0ab488313df3a7a0c76ec0a496e3cea76e70d4af33726822144614bac33672",
+      "signature": "869ba26034720a322f8b8cbb38ed808b440a526d3f6c5c226728ab5dbf37c080",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I'm disappointed we had to cancel the hike, but with the weather getting worse, I think it's for the best.",
+      "text_sha256": "38db61f6391a1b62e8a292cc1746454b929b897f1aa8eb9311af06cfdde77c8e",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
