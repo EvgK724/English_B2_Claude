@@ -45773,6 +45773,21 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "put-up-t": {
+          "duration": 0.6,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "0e48febf0efadd5bb2893159557f3a276d05ad8124cf8c77507a4ff978bbe7df",
+          "packed_sha256": "c00b0d18bee5a81a260171f5cfd0ab434107429edf5ce81f522c2d72401f329a",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "5d1d636f103e40e600fd76d2c075aa43f2a53736a6cc9e6b28c5be86e4ca5cb9",
+          "signature": "5d80a6b716ade198c12e8219f5c22bdfee50fc5ed902b14723102f0b60494b59",
+          "source": "Microsoft-Edge-TTS",
+          "text": "put up",
+          "text_sha256": "0e48febf0efadd5bb2893159557f3a276d05ad8124cf8c77507a4ff978bbe7df",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "put-up-with-t": {
           "duration": 0.84,
           "edge_tts": "7.3.1",
@@ -45800,6 +45815,21 @@
           "source": "Microsoft-Edge-TTS",
           "text": "I can put up with a bit of noise, but I can't work while people are shouting.",
           "text_sha256": "43cece51d68ea4352b02ee08bb041f45639798084ffc3d92eeb69e59d47383eb",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "put-up-x": {
+          "duration": 3.384,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "33b226fc37b0f5dfc308e5cb50607984343cd91a0d540788aa449b817e04ae18",
+          "packed_sha256": "27d97a7c2724dfb43dd07b026a0d2293df4bf11e479568fff54e2312d673e1a7",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "1c8c421e8eaaac96bf0e34b53e53d30f934431341460120004e55f61cda488ef",
+          "signature": "4e954a8b2de1fa69e5d8468e7741e1b106451a724b90f899d1ab392052f56285",
+          "source": "Microsoft-Edge-TTS",
+          "text": "We missed the last train, so my aunt put us up for the night.",
+          "text_sha256": "33b226fc37b0f5dfc308e5cb50607984343cd91a0d540788aa449b817e04ae18",
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },

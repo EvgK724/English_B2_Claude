@@ -1,0 +1,74 @@
+{
+  "batch_sha256": "c5697cfbac1fb069610678ea9f20ff1f8152705f4023085b49871bef44e77f27",
+  "cards": [
+    {
+      "added": "2026-12-31",
+      "au": 1,
+      "ex": "We missed the last train, so my aunt put us up for the night.",
+      "exru": "Мы опоздали на последний поезд, поэтому моя тётя пустила нас к себе переночевать.",
+      "id": "put-up",
+      "ipa": "/ˌpʊt ˈʌp/ · put up · put up",
+      "note": "Того, кого принимают у себя, можно назвать между put и up (put a friend up). С местоимением этот порядок обязателен. Говори put us up. Форма put up us ошибочна, а put up with us значит «терпеть нас».",
+      "pos": "phrasal verb · переходный · разделяемый · нейтральный",
+      "ru": "пустить кого-то к себе пожить или переночевать",
+      "sources": [
+        {
+          "evidence": "The B2 entry covers temporary accommodation in someone’s home, gives the two past forms and places the guest pronoun between put and up.",
+          "title": "PUT SB UP | Cambridge Learner’s Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/put-sb-up",
+          "verified_on": "2026-12-31"
+        },
+        {
+          "evidence": "With introduces the person or situation that the speaker tolerates.",
+          "title": "PUT UP WITH SOMETHING/SOMEONE | Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/put-up-with",
+          "verified_on": "2026-12-31"
+        }
+      ],
+      "term": "put up"
+    }
+  ],
+  "clips": {
+    "put-up-t": {
+      "duration": 0.6,
+      "key": "put-up-t",
+      "location": [
+        4821840,
+        3600,
+        0.12
+      ],
+      "packed_sha256": "c00b0d18bee5a81a260171f5cfd0ab434107429edf5ce81f522c2d72401f329a",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "5d1d636f103e40e600fd76d2c075aa43f2a53736a6cc9e6b28c5be86e4ca5cb9",
+      "text": "put up",
+      "text_sha256": "0e48febf0efadd5bb2893159557f3a276d05ad8124cf8c77507a4ff978bbe7df",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "put-up-x": {
+      "duration": 3.384,
+      "key": "put-up-x",
+      "location": [
+        4825440,
+        20304,
+        0.12
+      ],
+      "packed_sha256": "27d97a7c2724dfb43dd07b026a0d2293df4bf11e479568fff54e2312d673e1a7",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "1c8c421e8eaaac96bf0e34b53e53d30f934431341460120004e55f61cda488ef",
+      "text": "We missed the last train, so my aunt put us up for the night.",
+      "text_sha256": "33b226fc37b0f5dfc308e5cb50607984343cd91a0d540788aa449b817e04ae18",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2026-12-31",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
