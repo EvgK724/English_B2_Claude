@@ -1,0 +1,89 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2026-12-31",
+        "au": 1,
+        "ex": "Who wants to start at nine instead of eight? Give me a show of hands.",
+        "exru": "Кто хочет начать в девять вместо восьми? Поднимите руки.",
+        "id": "come-on-give-me-a-show-of-hands",
+        "note": "Ведущий спрашивает, кто в группе хочет поработать над собой. A show of hands — способ быстро узнать ответ по поднятым рукам. В этом выражении перед show нужен артикль a, а hands стоит во множественном числе. Come on здесь подбадривает тех, кто медлит.",
+        "reg": "разговорное, при обращении к группе",
+        "ru": "Давайте, поднимите руки.",
+        "sources": [
+          {
+            "episode": "S03E01 No Más",
+            "locator": "Printed p. 17. The group leader polls the rehab group about self-improvement. The draft spells out the spoken reductions as C’mon and gimme.",
+            "short_excerpt": true,
+            "speaker": "Group Leader",
+            "title": "Vince Gilligan — Breaking Bad 3.01, No Más, production draft with white revisions",
+            "url": "https://www.tv-calling.com/scripts/TV_Dramas/Breaking_Bad_3x01.pdf#page=20"
+          },
+          {
+            "episode": "S03E01 No Más",
+            "locator": "Cue 117, 00:13:45.116–00:13:47.826. After the group leader asks who is there for self-improvement. The term follows the subtitle spelling.",
+            "short_excerpt": true,
+            "speaker": "Group Leader",
+            "title": "8FLiX — Breaking Bad 3.01, No Más, timed dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-01-No-Mas.pdf#page=13"
+          },
+          {
+            "locator": "British English entry, asking group members to raise a hand in response.",
+            "title": "Collins English Dictionary — show of hands",
+            "url": "https://www.collinsdictionary.com/dictionary/english/show-of-hands"
+          }
+        ],
+        "term": "Come on, give me a show of hands.",
+        "who": "Ведущий группы поддержки"
+      },
+      {
+        "added": "2026-12-31",
+        "au": 1,
+        "ex": "I'm disappointed we had to cancel the hike, but with the weather getting worse, I think it's for the best.",
+        "exru": "Жаль, что нам пришлось отменить поход, но погода портится, и, думаю, так будет лучше.",
+        "id": "this-is-for-the-best",
+        "note": "Уолтер оправдывает перед Виктором своё решение заменить Гейла. Оборотом be for the best можно объяснить трудное решение, которое со временем принесёт пользу. Если опустить for, смысл изменится. This is the best значит «это лучшее».",
+        "reg": "нейтральное",
+        "ru": "Так будет лучше.",
+        "sources": [
+          {
+            "episode": "S03E08 I See You",
+            "locator": "Printed p. 7. After Gale leaves the lab, Walt speaks to Victor. The draft adds really before is. The aired line omits it.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Gennifer Hutchison — Breaking Bad 3.08, I See You, writer’s draft",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-308-i-see-you-2010.pdf?v=1729114878#page=8"
+          },
+          {
+            "episode": "S03E08 I See You",
+            "locator": "Cue 67, 00:06:38.397–00:06:40.525. Immediately before Victor reminds Walt of the weekly quota.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "8FLiX — Breaking Bad 3.08, I See You, timed dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-08-I-See-You.pdf#page=8"
+          },
+          {
+            "episode": "S03E08 I See You",
+            "locator": "Lab scene with Gale and his replacement. The line is explicitly attributed to Walt just before Victor speaks.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Forever Dreaming — Breaking Bad 3x08, I See You, speaker-labelled transcript",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10072"
+          },
+          {
+            "locator": "Phrase entry about an initially unpleasant action expected to improve a situation.",
+            "title": "Cambridge Dictionary — for the best",
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/for-the-best"
+          }
+        ],
+        "term": "This is for the best.",
+        "who": "Уолтер Уайт"
+      }
+    ],
+    "date": "2026-12-31"
+  },
+  "batch_sha256": "b36a85000ec0d36b65b427d735aa732171a2c8581d4a80d19d4d4afb17539a81",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2026-12-31T03:19:12.857615Z"
+}
