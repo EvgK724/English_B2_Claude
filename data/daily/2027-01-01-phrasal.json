@@ -1,0 +1,74 @@
+{
+  "batch_sha256": "428c6b330b41f512ab1de20215e42cc50ac4932f239b7d495ba37204a405fe0e",
+  "cards": [
+    {
+      "added": "2027-01-01",
+      "au": 1,
+      "ex": "When the clinic needed a new printer, we shopped around and saved fifty pounds.",
+      "exru": "Когда клинике понадобился новый принтер, мы сравнили цены в нескольких магазинах и сэкономили пятьдесят фунтов.",
+      "id": "shop-around",
+      "ipa": "/ˌʃɒp əˈraʊnd/ · shopped around · shopped around",
+      "note": "Если называешь товар, говори shop around for a printer. Пропуск for перед a printer — ошибка. Shop for a printer значит просто «искать принтер для покупки», а shop around подчёркивает сравнение предложений.",
+      "pos": "phrasal verb · непереходный · неразделяемый · разговорный",
+      "ru": "сравнивать цены или качество у разных продавцов перед покупкой",
+      "sources": [
+        {
+          "evidence": "The entry gives the British pronunciation of shop, the past forms and an example with for followed by the item being considered.",
+          "title": "SHOP AROUND | Cambridge Learner’s Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/learner-english/shop-around",
+          "verified_on": "2027-01-01"
+        },
+        {
+          "evidence": "The British entry marks the verb intransitive and informal. The examples illustrate comparing sellers and using the verb with or without a for phrase.",
+          "title": "SHOP AROUND definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/shop-around",
+          "verified_on": "2027-01-01"
+        }
+      ],
+      "term": "shop around"
+    }
+  ],
+  "clips": {
+    "shop-around-t": {
+      "duration": 0.936,
+      "key": "shop-around-t",
+      "location": [
+        4845744,
+        5616,
+        0.12
+      ],
+      "packed_sha256": "de67c448dbfba9d15cf095da62e54306416f937a71bcce06247d8e4a3fca28bd",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "0f3dbd6c1169983623fdb0a905497034a784c5cd921b2c02c9b58b24741af911",
+      "text": "shop around",
+      "text_sha256": "616c20e688d45e68c44045d56e17f99a166d731604f189efeaaaec218aa8ef98",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "shop-around-x": {
+      "duration": 4.488,
+      "key": "shop-around-x",
+      "location": [
+        4851360,
+        26928,
+        0.12
+      ],
+      "packed_sha256": "62521b30aea631fa4b1cde5f826e92862037013dd865e6e748264f3b801cbf1d",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9a3646b560646389b84478f636815c9b868aac0f8cf9302aa39474ede6550aa0",
+      "text": "When the clinic needed a new printer, we shopped around and saved fifty pounds.",
+      "text_sha256": "7ed0f450bfeb5c8801e266fc75a52477ca2f1ad5b3914d2980172cb2b83760c6",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2027-01-01",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
