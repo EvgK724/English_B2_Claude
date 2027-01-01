@@ -1,0 +1,37 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2027-01-01",
+        "au": 1,
+        "ex": "When the clinic needed a new printer, we shopped around and saved fifty pounds.",
+        "exru": "Когда клинике понадобился новый принтер, мы сравнили цены в нескольких магазинах и сэкономили пятьдесят фунтов.",
+        "id": "shop-around",
+        "ipa": "/ˌʃɒp əˈraʊnd/ · shopped around · shopped around",
+        "note": "Если называешь товар, говори shop around for a printer. Пропуск for перед a printer — ошибка. Shop for a printer значит просто «искать принтер для покупки», а shop around подчёркивает сравнение предложений.",
+        "pos": "phrasal verb · непереходный · неразделяемый · разговорный",
+        "ru": "сравнивать цены или качество у разных продавцов перед покупкой",
+        "sources": [
+          {
+            "evidence": "The entry gives the British pronunciation of shop, the past forms and an example with for followed by the item being considered.",
+            "title": "SHOP AROUND | Cambridge Learner’s Dictionary",
+            "url": "https://dictionary.cambridge.org/dictionary/learner-english/shop-around",
+            "verified_on": "2027-01-01"
+          },
+          {
+            "evidence": "The British entry marks the verb intransitive and informal. The examples illustrate comparing sellers and using the verb with or without a for phrase.",
+            "title": "SHOP AROUND definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/shop-around",
+            "verified_on": "2027-01-01"
+          }
+        ],
+        "term": "shop around"
+      }
+    ],
+    "date": "2027-01-01"
+  },
+  "batch_sha256": "428c6b330b41f512ab1de20215e42cc50ac4932f239b7d495ba37204a405fe0e",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2027-01-01T06:45:39.381199Z"
+}
