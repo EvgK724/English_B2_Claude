@@ -1,0 +1,160 @@
+{
+  "batch_sha256": "3c0afe583fe02a3536916d5db97620c59876359e4e3353682cc540808e2d0838",
+  "cards": [
+    {
+      "added": "2027-01-01",
+      "au": 1,
+      "ex": "I held up my end of the bargain and worked every Saturday in June.",
+      "exru": "Я выполнил свою часть уговора и отработал все субботы в июне.",
+      "id": "i-held-up-my-end",
+      "note": "Джесси напоминает Уолтеру, что сам уже сделал то, о чём они договорились. Полная форма — hold up my end of the bargain. Если оба знают, в чём уговор, последние три слова можно опустить. В прошедшем времени hold меняется на held. О другом человеке скажут, например, she held up her end.",
+      "reg": "разговорное",
+      "ru": "Я свою часть уговора выполнил.",
+      "sources": [
+        {
+          "episode": "S01E02 Cat’s in the Bag…",
+          "locator": "Scene 61, printed p. 45. Jesse reminds Walt of their agreement in Jesse’s kitchen. The script ends the sentence with an exclamation mark.",
+          "short_excerpt": true,
+          "speaker": "Jesse Pinkman",
+          "title": "Breaking Bad 1.02, Cat’s in the Bag… — final draft, October 9, 2007",
+          "url": "https://www.scribd.com/document/663729501/Breaking-Bad-1x02-Cats-in-the-Bag"
+        },
+        {
+          "episode": "S01E02 Cat’s in the Bag…",
+          "locator": "Cue 404, 00:44:28.249–00:44:32.753. First sentence of the cue, with the subtitle punctuation.",
+          "short_excerpt": true,
+          "speaker": "Jesse Pinkman",
+          "title": "8FLiX — Breaking Bad 1.02, Cat’s in the Bag…, timed dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-1-02-The-Cats-in-the-Bag.pdf#page=37"
+        },
+        {
+          "episode": "S01E02 Cat’s in the Bag…",
+          "locator": "Kitchen conversation near the end of the episode. Jesse’s labelled turn immediately precedes Walt’s complaint about his own task.",
+          "short_excerpt": true,
+          "speaker": "Jesse Pinkman",
+          "title": "Forever Dreaming — Breaking Bad 1x02, Cat’s in the Bag",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10046"
+        },
+        {
+          "locator": "Entry for fulfilling one’s share of an agreement.",
+          "title": "Phrases.com — hold up one’s end",
+          "url": "https://www.phrases.com/phrase/hold-up-ones-end_4516"
+        }
+      ],
+      "term": "I held up my end.",
+      "who": "Джесси Пинкман"
+    },
+    {
+      "added": "2027-01-01",
+      "au": 1,
+      "ex": "I promised to leave work on time every day, but that's easier said than done.",
+      "exru": "Я пообещал каждый день уходить с работы вовремя, но сказать это легче, чем сделать.",
+      "id": "easier-said-than-done",
+      "note": "Скайлер предлагает найти другого человека для управления автомойкой. Уолтер даёт понять, что на деле это трудно. Можно ответить коротко или начать с That’s. После сравнительной формы easier нужно than. В этой фразе у обоих глаголов третья форма — said и done.",
+      "reg": "разговорное",
+      "ru": "Легче сказать, чем сделать.",
+      "sources": [
+        {
+          "episode": "S03E11 Abiquiu",
+          "locator": "Printed p. 41 (PDF p. 44). The line is marked WALT after Skyler asks about finding another person to run the car wash.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Thomas Schnauz and John Shiban — Breaking Bad 3.11, Abiquiu, as-broadcast script",
+          "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-311-abiquiu-2010.pdf?v=1745342670#page=44"
+        },
+        {
+          "episode": "S03E11 Abiquiu",
+          "locator": "Cue 501, 00:37:13.189–00:37:15.150, between Skyler’s question about the car wash and Walt’s comment about trust.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "8FLiX — Breaking Bad 3.11, Abiquiu, timed dialogue transcript",
+          "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-11-Abiquiu.pdf#page=44"
+        },
+        {
+          "locator": "Explanation and everyday uses of the expression on pp. 1–2.",
+          "title": "BBC Learning English, The English We Speak — Easier said than done",
+          "url": "https://downloads.bbc.co.uk/learningenglish/features/tews/220314_tews_easier_said_than_done.pdf#page=1"
+        }
+      ],
+      "term": "Easier said than done.",
+      "who": "Уолтер Уайт"
+    }
+  ],
+  "clips": {
+    "easier-said-than-done-t": {
+      "duration": 1.416,
+      "key": "easier-said-than-done-t",
+      "location": [
+        6236352,
+        8496,
+        0.048
+      ],
+      "packed_sha256": "e6415972fe8ef520c73be75fad79cf59b958395425d32ae3a99f90a01e7c702e",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "cf0a4ca898f77857f8cdf322b5314580a5ae7c1f51423bb2d4ecc94b5b1603fa",
+      "text": "Easier said than done.",
+      "text_sha256": "555bb3e5d8495ad79e8e976354a85be1229ca14728d8ff14573fad7487530ed8",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "easier-said-than-done-x": {
+      "duration": 4.128,
+      "key": "easier-said-than-done-x",
+      "location": [
+        6244848,
+        24768,
+        0.048
+      ],
+      "packed_sha256": "dcf5963017c23fcca9549070b0bd85df3ad25161f93d9fc0b8555c7ccf7cbe08",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "098b97662127a39f5abd144cb3cf3d11b4e5f6fbb5cd27c1db088d70a9ef8109",
+      "text": "I promised to leave work on time every day, but that's easier said than done.",
+      "text_sha256": "4053101e282a896b7c822d2049a28bf4abb74a6988d143dea649667bcaf58770",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "i-held-up-my-end-t": {
+      "duration": 1.128,
+      "key": "i-held-up-my-end-t",
+      "location": [
+        6208560,
+        6768,
+        0.048
+      ],
+      "packed_sha256": "8f9fbb2f02a82ea3382f1e8d1102c4621423b6b2c2652c451a4627c9fa177d82",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9ff912a0967dad78952bbb908874b33311815bb124438a284f4743b5916c9923",
+      "text": "I held up my end.",
+      "text_sha256": "15a20e5f6f49b8a99b91535e13c05ae1717b32de57a6a152d9a456b775503d12",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "i-held-up-my-end-x": {
+      "duration": 3.504,
+      "key": "i-held-up-my-end-x",
+      "location": [
+        6215328,
+        21024,
+        0.048
+      ],
+      "packed_sha256": "367b0a0c6e41179c914472addfcd762e88a8992b91fbf5e42e1625a61f652913",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "60b9ea2bbc94f47f27c31a46ab29f2695ff2be038b2bd1f24c4d832bde1798d1",
+      "text": "I held up my end of the bargain and worked every Saturday in June.",
+      "text_sha256": "71ca62f1cec2c8c937caa5d33335a5582f2c7e21a38eab9dee517ad0a8e6424b",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2027-01-01",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}

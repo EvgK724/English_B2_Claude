@@ -3,7 +3,7 @@
 // Тренажёры адресуются с ?v=<хэш>: они не меняются, поэтому — сначала кэш; кэшируются заранее при установке.
 // Пакеты звука (packs/) сюда не заходят: их грузит и сохраняет сама оболочка (loadPack в shell.html),
 // чтобы звук не зависел от работы офлайн-кэша.
-const VERSION = "432f6883c23c";
+const VERSION = "049b7a393032";
 const CACHE = "eng-b2";
 const PRECACHE = [
  "manifest.webmanifest",
@@ -75,7 +75,7 @@ const PRECACHE = [
  "apps/incr.html?v=b42de234",
  "apps/phrasal.html?v=535ccfdd",
  "apps/without.html?v=0b792eea",
- "apps/bbapp.html?v=fcb95c82",
+ "apps/bbapp.html?v=7eca2c6c",
  "apps/idm.html?v=8885f190",
  "apps/encour.html?v=a3a7297b",
  "apps/wthr.html?v=ae67e6b4",

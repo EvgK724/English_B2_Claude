@@ -1240,6 +1240,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "easier-said-than-done-t": {
+      "duration": 1.416,
+      "edge_tts": "7.3.1",
+      "key": "easier-said-than-done-t",
+      "ledger": "data/daily/2027-01-01-bbapp.json",
+      "location": [
+        6236352,
+        8496,
+        0.048
+      ],
+      "packed_sha256": "e6415972fe8ef520c73be75fad79cf59b958395425d32ae3a99f90a01e7c702e",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "cf0a4ca898f77857f8cdf322b5314580a5ae7c1f51423bb2d4ecc94b5b1603fa",
+      "signature": "ed70dbb2b0eaadef8237b5ee49baa122ad538b0c631050107a4417c0131a7b93",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Easier said than done.",
+      "text_sha256": "555bb3e5d8495ad79e8e976354a85be1229ca14728d8ff14573fad7487530ed8",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "easier-said-than-done-x": {
+      "duration": 4.128,
+      "edge_tts": "7.3.1",
+      "key": "easier-said-than-done-x",
+      "ledger": "data/daily/2027-01-01-bbapp.json",
+      "location": [
+        6244848,
+        24768,
+        0.048
+      ],
+      "packed_sha256": "dcf5963017c23fcca9549070b0bd85df3ad25161f93d9fc0b8555c7ccf7cbe08",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "098b97662127a39f5abd144cb3cf3d11b4e5f6fbb5cd27c1db088d70a9ef8109",
+      "signature": "1a6d22e3c18619cc910dbe8fb3ab010e1be9149488a11a41caa4d4cbda48f051",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I promised to leave work on time every day, but that's easier said than done.",
+      "text_sha256": "4053101e282a896b7c822d2049a28bf4abb74a6988d143dea649667bcaf58770",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "either-or-t": {
       "baseline_parameters_verified": false,
       "location": [
@@ -2461,6 +2503,48 @@
       "source": "Microsoft-Edge-TTS",
       "text": "Your rug keeps slipping? I have an easy fix for that. Put a rubber mat underneath.",
       "text_sha256": "da58a3979f30db3ef55cc30ae6b19c36baec5f42635f7195788e16d22f574ca5",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "i-held-up-my-end-t": {
+      "duration": 1.128,
+      "edge_tts": "7.3.1",
+      "key": "i-held-up-my-end-t",
+      "ledger": "data/daily/2027-01-01-bbapp.json",
+      "location": [
+        6208560,
+        6768,
+        0.048
+      ],
+      "packed_sha256": "8f9fbb2f02a82ea3382f1e8d1102c4621423b6b2c2652c451a4627c9fa177d82",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "9ff912a0967dad78952bbb908874b33311815bb124438a284f4743b5916c9923",
+      "signature": "93371602193606496a53b08f810f604ad63f94e85ae3d82eec701ce2bde6d09e",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I held up my end.",
+      "text_sha256": "15a20e5f6f49b8a99b91535e13c05ae1717b32de57a6a152d9a456b775503d12",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "i-held-up-my-end-x": {
+      "duration": 3.504,
+      "edge_tts": "7.3.1",
+      "key": "i-held-up-my-end-x",
+      "ledger": "data/daily/2027-01-01-bbapp.json",
+      "location": [
+        6215328,
+        21024,
+        0.048
+      ],
+      "packed_sha256": "367b0a0c6e41179c914472addfcd762e88a8992b91fbf5e42e1625a61f652913",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "60b9ea2bbc94f47f27c31a46ab29f2695ff2be038b2bd1f24c4d832bde1798d1",
+      "signature": "2846f00dfcfbdbdd46a6e43301cfb94224ff352d912abbf8c81b3ac59f97e6c5",
+      "source": "Microsoft-Edge-TTS",
+      "text": "I held up my end of the bargain and worked every Saturday in June.",
+      "text_sha256": "71ca62f1cec2c8c937caa5d33335a5582f2c7e21a38eab9dee517ad0a8e6424b",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
