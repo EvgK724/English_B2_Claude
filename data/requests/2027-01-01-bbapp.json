@@ -1,0 +1,89 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2027-01-01",
+        "au": 1,
+        "ex": "I held up my end of the bargain and worked every Saturday in June.",
+        "exru": "Я выполнил свою часть уговора и отработал все субботы в июне.",
+        "id": "i-held-up-my-end",
+        "note": "Джесси напоминает Уолтеру, что сам уже сделал то, о чём они договорились. Полная форма — hold up my end of the bargain. Если оба знают, в чём уговор, последние три слова можно опустить. В прошедшем времени hold меняется на held. О другом человеке скажут, например, she held up her end.",
+        "reg": "разговорное",
+        "ru": "Я свою часть уговора выполнил.",
+        "sources": [
+          {
+            "episode": "S01E02 Cat’s in the Bag…",
+            "locator": "Scene 61, printed p. 45. Jesse reminds Walt of their agreement in Jesse’s kitchen. The script ends the sentence with an exclamation mark.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman",
+            "title": "Breaking Bad 1.02, Cat’s in the Bag… — final draft, October 9, 2007",
+            "url": "https://www.scribd.com/document/663729501/Breaking-Bad-1x02-Cats-in-the-Bag"
+          },
+          {
+            "episode": "S01E02 Cat’s in the Bag…",
+            "locator": "Cue 404, 00:44:28.249–00:44:32.753. First sentence of the cue, with the subtitle punctuation.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman",
+            "title": "8FLiX — Breaking Bad 1.02, Cat’s in the Bag…, timed dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-1-02-The-Cats-in-the-Bag.pdf#page=37"
+          },
+          {
+            "episode": "S01E02 Cat’s in the Bag…",
+            "locator": "Kitchen conversation near the end of the episode. Jesse’s labelled turn immediately precedes Walt’s complaint about his own task.",
+            "short_excerpt": true,
+            "speaker": "Jesse Pinkman",
+            "title": "Forever Dreaming — Breaking Bad 1x02, Cat’s in the Bag",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10046"
+          },
+          {
+            "locator": "Entry for fulfilling one’s share of an agreement.",
+            "title": "Phrases.com — hold up one’s end",
+            "url": "https://www.phrases.com/phrase/hold-up-ones-end_4516"
+          }
+        ],
+        "term": "I held up my end.",
+        "who": "Джесси Пинкман"
+      },
+      {
+        "added": "2027-01-01",
+        "au": 1,
+        "ex": "I promised to leave work on time every day, but that's easier said than done.",
+        "exru": "Я пообещал каждый день уходить с работы вовремя, но сказать это легче, чем сделать.",
+        "id": "easier-said-than-done",
+        "note": "Скайлер предлагает найти другого человека для управления автомойкой. Уолтер даёт понять, что на деле это трудно. Можно ответить коротко или начать с That’s. После сравнительной формы easier нужно than. В этой фразе у обоих глаголов третья форма — said и done.",
+        "reg": "разговорное",
+        "ru": "Легче сказать, чем сделать.",
+        "sources": [
+          {
+            "episode": "S03E11 Abiquiu",
+            "locator": "Printed p. 41 (PDF p. 44). The line is marked WALT after Skyler asks about finding another person to run the car wash.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Thomas Schnauz and John Shiban — Breaking Bad 3.11, Abiquiu, as-broadcast script",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-311-abiquiu-2010.pdf?v=1745342670#page=44"
+          },
+          {
+            "episode": "S03E11 Abiquiu",
+            "locator": "Cue 501, 00:37:13.189–00:37:15.150, between Skyler’s question about the car wash and Walt’s comment about trust.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "8FLiX — Breaking Bad 3.11, Abiquiu, timed dialogue transcript",
+            "url": "https://8flix.com/assets/transcripts/b/tt0903747/Breaking-Bad-episode-script-transcript-season-3-11-Abiquiu.pdf#page=44"
+          },
+          {
+            "locator": "Explanation and everyday uses of the expression on pp. 1–2.",
+            "title": "BBC Learning English, The English We Speak — Easier said than done",
+            "url": "https://downloads.bbc.co.uk/learningenglish/features/tews/220314_tews_easier_said_than_done.pdf#page=1"
+          }
+        ],
+        "term": "Easier said than done.",
+        "who": "Уолтер Уайт"
+      }
+    ],
+    "date": "2027-01-01"
+  },
+  "batch_sha256": "3c0afe583fe02a3536916d5db97620c59876359e4e3353682cc540808e2d0838",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2027-01-01T03:11:48.394437Z"
+}
