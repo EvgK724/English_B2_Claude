@@ -1,0 +1,173 @@
+{
+  "batch_sha256": "4266432c7b80c8c4304ffdc44a49705c4a8c348e32b69a59b50d1e19f694cf62",
+  "cards": [
+    {
+      "added": "2027-01-02",
+      "au": 1,
+      "ex": "Are you up for walking home, or would you rather take the bus?",
+      "exru": "Хочешь пройтись до дома пешком или лучше поедем на автобусе?",
+      "id": "are-you-up-for-having-a-visitor",
+      "note": "Кармен знает, что Уолтер плохо себя чувствует, и спрашивает, готов ли он принять гостя. Так можно мягко предложить что-то и оставить собеседнику возможность отказаться. После up for ставят существительное (up for a walk) или глагол с окончанием -ing (up for walking).",
+      "reg": "разговорное",
+      "ru": "Ты не против, если к тебе кое-кто зайдёт?",
+      "sources": [
+        {
+          "episode": "S01E06 Crazy Handful of Nothin’",
+          "locator": "Scene 26, Walt’s classroom. Carmen asks Walt the question just before Hank steps into view. The draft uses production number 105.",
+          "short_excerpt": true,
+          "speaker": "Carmen Molina",
+          "title": "George Mastras — Breaking Bad, Crazy Handful of Nothin’, final draft, November 12, 2007",
+          "url": "https://www.scribd.com/document/510484619/1x06-Crazy-Handful-of-Nothin-George-Mastras-11-12-2007"
+        },
+        {
+          "episode": "S01E06 Crazy Handful of Nothin’",
+          "locator": "Cue 213, 00:20:41.407–00:20:43.700, immediately before Hank greets Walt.",
+          "short_excerpt": true,
+          "speaker": "Carmen Molina",
+          "title": "Subtitle Cat — Breaking Bad S01E06, English Blu-ray subtitles",
+          "url": "https://www.subtitlecat.com/subs/140/Breaking.Bad.S01E06.720p.BluRay.x264-REWARD.html"
+        },
+        {
+          "episode": "S01E06 Crazy Handful of Nothin’",
+          "locator": "Scene labelled Walter’s Classroom. The question is attributed to Carmen, between Walt’s reply about how he feels and Hank’s greeting.",
+          "short_excerpt": true,
+          "speaker": "Carmen Molina",
+          "title": "Forever Dreaming — Breaking Bad 1x06, Crazy Handful of Nothin’",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10050"
+        },
+        {
+          "locator": "Informal sense describing willingness and ability to take part in an activity.",
+          "title": "Cambridge Dictionary — up for (doing) something",
+          "url": "https://dictionary.cambridge.org/dictionary/english/up-for"
+        }
+      ],
+      "term": "Are you up for having a visitor?",
+      "who": "Кармен Молина"
+    },
+    {
+      "added": "2027-01-02",
+      "au": 1,
+      "ex": "You get a certificate just for showing up? Talk about setting the bar low!",
+      "exru": "Сертификат дают просто за то, что ты пришёл? Ну и низкая же планка!",
+      "id": "talk-about-setting-the-bar-low",
+      "note": "Уолтер язвит, услышав, какая оценка качества устроила Гуса. Set the bar low значит предъявлять скромные требования. Восклицанием Talk about… подчёркивают яркий пример чего-либо. Здесь уместно русское «ну и…». Если после about идёт глагол, нужна форма с -ing.",
+      "reg": "разговорное, ироничное",
+      "ru": "Ну и низкая же планка!",
+      "sources": [
+        {
+          "episode": "S03E05 Más",
+          "locator": "Act Two, printed p. 22 (PDF p. 25). Walt reacts to Gus’s assessment of Jesse’s work. The expression follows a false start.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Moira Walley-Beckett — Breaking Bad, Más, script as broadcast",
+          "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-305-mas-2010.pdf#page=25"
+        },
+        {
+          "episode": "S03E05 Más",
+          "locator": "Gus and Walt discuss the quality of Jesse’s work. The subtitle gives the phrase as a new sentence after Walt breaks off mid-thought.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Subtitle Cat — Breaking Bad S03E05, English Blu-ray subtitles",
+          "url": "https://www.subtitlecat.com/subs/3/Breaking.Bad.S03E05.720p.BluRay.X264-REWARD.html"
+        },
+        {
+          "episode": "S03E05 Más",
+          "locator": "Walt’s turn in the scene labelled Chicken Farm, as he challenges Gus’s assessment and before he asks what conclusion he should draw.",
+          "short_excerpt": true,
+          "speaker": "Walter White",
+          "title": "Forever Dreaming — Breaking Bad 3x05, Mas",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10069"
+        },
+        {
+          "locator": "Idiom for setting a standard.",
+          "title": "Cambridge Dictionary — set the bar high/low",
+          "url": "https://dictionary.cambridge.org/dictionary/english/set-the-bar-high-low"
+        },
+        {
+          "locator": "Exclamatory use for emphasis.",
+          "title": "Cambridge Dictionary — talk about …",
+          "url": "https://dictionary.cambridge.org/dictionary/english/talk-about"
+        }
+      ],
+      "term": "Talk about setting the bar low.",
+      "who": "Уолтер Уайт"
+    }
+  ],
+  "clips": {
+    "are-you-up-for-having-a-visitor-t": {
+      "duration": 1.488,
+      "key": "are-you-up-for-having-a-visitor-t",
+      "location": [
+        6269616,
+        8928,
+        0.048
+      ],
+      "packed_sha256": "592d4ff554a6c37aa6ca74f5e3fb96099f36d28f89bf7f24529d67fb2623b5c1",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "c09e71d69aa1c47920763afa03cdf6d5a641557aaf1fc44bd9029046d95cd5a8",
+      "text": "Are you up for having a visitor?",
+      "text_sha256": "eb796bf4df697be9b0821dd56992a037f5b89bc7133460ad9d004963c60241d4",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "are-you-up-for-having-a-visitor-x": {
+      "duration": 3.168,
+      "key": "are-you-up-for-having-a-visitor-x",
+      "location": [
+        6278544,
+        19008,
+        0.048
+      ],
+      "packed_sha256": "030521cf32472faaade937c265764ad285ea655d77cd7f7b85a481cdeaa59e5f",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "008e4b660af654f8530aba25b6fa71862ca866e1c23d13d6778889c3ed0576e7",
+      "text": "Are you up for walking home, or would you rather take the bus?",
+      "text_sha256": "b3f1e10a07848260d6a947eff68c6e73b849e4be130b2469fa6a03963b3d0686",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "talk-about-setting-the-bar-low-t": {
+      "duration": 1.752,
+      "key": "talk-about-setting-the-bar-low-t",
+      "location": [
+        6297552,
+        10512,
+        0.048
+      ],
+      "packed_sha256": "760c43fd5105aeef2d31173bcd078d51faa70492c09c9330ebb2b8451308faf7",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "106ec23d15bb5abcccffd72b0912c3333d5a0c839a18ffd8c0db233ad8c281bf",
+      "text": "Talk about setting the bar low.",
+      "text_sha256": "d39d349754a6040a66b3717fc6a7795f76b554fcc9218498fb70642d10b5d89c",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "talk-about-setting-the-bar-low-x": {
+      "duration": 3.84,
+      "key": "talk-about-setting-the-bar-low-x",
+      "location": [
+        6308064,
+        23040,
+        0.048
+      ],
+      "packed_sha256": "2847f29ef8e2833f7dbe11ac060b5c5b1f945bc12c26095719a35e96219b36b4",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "8f94412282a0f10a79717ab6636219df82d05c472cafd2a7751f9721ec5110cd",
+      "text": "You get a certificate just for showing up? Talk about setting the bar low!",
+      "text_sha256": "e4b028e79937d09eaadcb5332fe8fe6aae95109f0eccaf320c4b78e3ce6f20b3",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2027-01-02",
+  "deck": "bbapp",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-US-AndrewNeural"
+}

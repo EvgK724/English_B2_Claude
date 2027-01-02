@@ -264,6 +264,48 @@
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
+    "are-you-up-for-having-a-visitor-t": {
+      "duration": 1.488,
+      "edge_tts": "7.3.1",
+      "key": "are-you-up-for-having-a-visitor-t",
+      "ledger": "data/daily/2027-01-02-bbapp.json",
+      "location": [
+        6269616,
+        8928,
+        0.048
+      ],
+      "packed_sha256": "592d4ff554a6c37aa6ca74f5e3fb96099f36d28f89bf7f24529d67fb2623b5c1",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "c09e71d69aa1c47920763afa03cdf6d5a641557aaf1fc44bd9029046d95cd5a8",
+      "signature": "c4800653ff1f5ed442642a28a7e4b8aafc37eaf5a77556dc4710d21935ef53ab",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Are you up for having a visitor?",
+      "text_sha256": "eb796bf4df697be9b0821dd56992a037f5b89bc7133460ad9d004963c60241d4",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "are-you-up-for-having-a-visitor-x": {
+      "duration": 3.168,
+      "edge_tts": "7.3.1",
+      "key": "are-you-up-for-having-a-visitor-x",
+      "ledger": "data/daily/2027-01-02-bbapp.json",
+      "location": [
+        6278544,
+        19008,
+        0.048
+      ],
+      "packed_sha256": "030521cf32472faaade937c265764ad285ea655d77cd7f7b85a481cdeaa59e5f",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "008e4b660af654f8530aba25b6fa71862ca866e1c23d13d6778889c3ed0576e7",
+      "signature": "2c46963e8768e0069d7c6affabb7273e198623578e4682031620dac951ae2ba2",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Are you up for walking home, or would you rather take the bus?",
+      "text_sha256": "b3f1e10a07848260d6a947eff68c6e73b849e4be130b2469fa6a03963b3d0686",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
     "at-this-rate-t": {
       "duration": 3.552,
       "edge_tts": "7.3.1",
@@ -5597,6 +5639,48 @@
       "source": "reviewed-existing-Andrew-baseline",
       "text": "She won't take no for an answer, so bring the referral letter with you.",
       "text_sha256": "1e397a0112dbb4d7b7354fb7792e8a7f57b6aba3b16d15883e7ecf8275c89b85",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "talk-about-setting-the-bar-low-t": {
+      "duration": 1.752,
+      "edge_tts": "7.3.1",
+      "key": "talk-about-setting-the-bar-low-t",
+      "ledger": "data/daily/2027-01-02-bbapp.json",
+      "location": [
+        6297552,
+        10512,
+        0.048
+      ],
+      "packed_sha256": "760c43fd5105aeef2d31173bcd078d51faa70492c09c9330ebb2b8451308faf7",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "106ec23d15bb5abcccffd72b0912c3333d5a0c839a18ffd8c0db233ad8c281bf",
+      "signature": "969f8d951bac889c3cc900dc82c257190ed4ada5f46347824f21c228a8025c62",
+      "source": "Microsoft-Edge-TTS",
+      "text": "Talk about setting the bar low.",
+      "text_sha256": "d39d349754a6040a66b3717fc6a7795f76b554fcc9218498fb70642d10b5d89c",
+      "voice": "en-US-AndrewNeural",
+      "volume": "+0%"
+    },
+    "talk-about-setting-the-bar-low-x": {
+      "duration": 3.84,
+      "edge_tts": "7.3.1",
+      "key": "talk-about-setting-the-bar-low-x",
+      "ledger": "data/daily/2027-01-02-bbapp.json",
+      "location": [
+        6308064,
+        23040,
+        0.048
+      ],
+      "packed_sha256": "2847f29ef8e2833f7dbe11ac060b5c5b1f945bc12c26095719a35e96219b36b4",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "8f94412282a0f10a79717ab6636219df82d05c472cafd2a7751f9721ec5110cd",
+      "signature": "89f1fd2115d2940dea343e228735bde5a9d7ed07ce891ce976619045a20eadd6",
+      "source": "Microsoft-Edge-TTS",
+      "text": "You get a certificate just for showing up? Talk about setting the bar low!",
+      "text_sha256": "e4b028e79937d09eaadcb5332fe8fe6aae95109f0eccaf320c4b78e3ce6f20b3",
       "voice": "en-US-AndrewNeural",
       "volume": "+0%"
     },
