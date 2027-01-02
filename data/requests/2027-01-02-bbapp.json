@@ -1,0 +1,102 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2027-01-02",
+        "au": 1,
+        "ex": "Are you up for walking home, or would you rather take the bus?",
+        "exru": "Хочешь пройтись до дома пешком или лучше поедем на автобусе?",
+        "id": "are-you-up-for-having-a-visitor",
+        "note": "Кармен знает, что Уолтер плохо себя чувствует, и спрашивает, готов ли он принять гостя. Так можно мягко предложить что-то и оставить собеседнику возможность отказаться. После up for ставят существительное (up for a walk) или глагол с окончанием -ing (up for walking).",
+        "reg": "разговорное",
+        "ru": "Ты не против, если к тебе кое-кто зайдёт?",
+        "sources": [
+          {
+            "episode": "S01E06 Crazy Handful of Nothin’",
+            "locator": "Scene 26, Walt’s classroom. Carmen asks Walt the question just before Hank steps into view. The draft uses production number 105.",
+            "short_excerpt": true,
+            "speaker": "Carmen Molina",
+            "title": "George Mastras — Breaking Bad, Crazy Handful of Nothin’, final draft, November 12, 2007",
+            "url": "https://www.scribd.com/document/510484619/1x06-Crazy-Handful-of-Nothin-George-Mastras-11-12-2007"
+          },
+          {
+            "episode": "S01E06 Crazy Handful of Nothin’",
+            "locator": "Cue 213, 00:20:41.407–00:20:43.700, immediately before Hank greets Walt.",
+            "short_excerpt": true,
+            "speaker": "Carmen Molina",
+            "title": "Subtitle Cat — Breaking Bad S01E06, English Blu-ray subtitles",
+            "url": "https://www.subtitlecat.com/subs/140/Breaking.Bad.S01E06.720p.BluRay.x264-REWARD.html"
+          },
+          {
+            "episode": "S01E06 Crazy Handful of Nothin’",
+            "locator": "Scene labelled Walter’s Classroom. The question is attributed to Carmen, between Walt’s reply about how he feels and Hank’s greeting.",
+            "short_excerpt": true,
+            "speaker": "Carmen Molina",
+            "title": "Forever Dreaming — Breaking Bad 1x06, Crazy Handful of Nothin’",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10050"
+          },
+          {
+            "locator": "Informal sense describing willingness and ability to take part in an activity.",
+            "title": "Cambridge Dictionary — up for (doing) something",
+            "url": "https://dictionary.cambridge.org/dictionary/english/up-for"
+          }
+        ],
+        "term": "Are you up for having a visitor?",
+        "who": "Кармен Молина"
+      },
+      {
+        "added": "2027-01-02",
+        "au": 1,
+        "ex": "You get a certificate just for showing up? Talk about setting the bar low!",
+        "exru": "Сертификат дают просто за то, что ты пришёл? Ну и низкая же планка!",
+        "id": "talk-about-setting-the-bar-low",
+        "note": "Уолтер язвит, услышав, какая оценка качества устроила Гуса. Set the bar low значит предъявлять скромные требования. Восклицанием Talk about… подчёркивают яркий пример чего-либо. Здесь уместно русское «ну и…». Если после about идёт глагол, нужна форма с -ing.",
+        "reg": "разговорное, ироничное",
+        "ru": "Ну и низкая же планка!",
+        "sources": [
+          {
+            "episode": "S03E05 Más",
+            "locator": "Act Two, printed p. 22 (PDF p. 25). Walt reacts to Gus’s assessment of Jesse’s work. The expression follows a false start.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Moira Walley-Beckett — Breaking Bad, Más, script as broadcast",
+            "url": "https://assets.scriptslug.com/live/pdf/scripts/breaking-bad-305-mas-2010.pdf#page=25"
+          },
+          {
+            "episode": "S03E05 Más",
+            "locator": "Gus and Walt discuss the quality of Jesse’s work. The subtitle gives the phrase as a new sentence after Walt breaks off mid-thought.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Subtitle Cat — Breaking Bad S03E05, English Blu-ray subtitles",
+            "url": "https://www.subtitlecat.com/subs/3/Breaking.Bad.S03E05.720p.BluRay.X264-REWARD.html"
+          },
+          {
+            "episode": "S03E05 Más",
+            "locator": "Walt’s turn in the scene labelled Chicken Farm, as he challenges Gus’s assessment and before he asks what conclusion he should draw.",
+            "short_excerpt": true,
+            "speaker": "Walter White",
+            "title": "Forever Dreaming — Breaking Bad 3x05, Mas",
+            "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=10069"
+          },
+          {
+            "locator": "Idiom for setting a standard.",
+            "title": "Cambridge Dictionary — set the bar high/low",
+            "url": "https://dictionary.cambridge.org/dictionary/english/set-the-bar-high-low"
+          },
+          {
+            "locator": "Exclamatory use for emphasis.",
+            "title": "Cambridge Dictionary — talk about …",
+            "url": "https://dictionary.cambridge.org/dictionary/english/talk-about"
+          }
+        ],
+        "term": "Talk about setting the bar low.",
+        "who": "Уолтер Уайт"
+      }
+    ],
+    "date": "2027-01-02"
+  },
+  "batch_sha256": "4266432c7b80c8c4304ffdc44a49705c4a8c348e32b69a59b50d1e19f694cf62",
+  "deck": "bbapp",
+  "schema": 1,
+  "submitted_at": "2027-01-02T03:51:58.486983Z"
+}
