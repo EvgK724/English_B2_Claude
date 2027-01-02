@@ -46525,6 +46525,36 @@
           "voice": "en-GB-RyanNeural",
           "volume": "+0%"
         },
+        "turn-away-t": {
+          "duration": 0.84,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "2c55477d5b8e669ba6d2e1ab6a7c54bbed08396610b472e717ea69420658e8ab",
+          "packed_sha256": "05e17f6f8586be5784a64844bbc5f9025d31e669ee060c0f8c3d189f0dadfe81",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "addb3e442558ef391f3f0125ff5a24a57990eeca86401dcb278c13f377734f34",
+          "signature": "961334d2b528778ced69dc3c31d7dc87dc093356bf6f20d237213941223b5e62",
+          "source": "Microsoft-Edge-TTS",
+          "text": "turn away",
+          "text_sha256": "2c55477d5b8e669ba6d2e1ab6a7c54bbed08396610b472e717ea69420658e8ab",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
+        "turn-away-x": {
+          "duration": 4.512,
+          "edge_tts": "7.3.1",
+          "normalized_text_sha256": "a220601069d58c111eddb51153973c5fba1e2c43eae89a1a3af7cc752bf190f3",
+          "packed_sha256": "27cc80e615a0f5da46f26343622fe90ffea28f13514e74bcab5ce09dc9fc57ef",
+          "pitch": "+0Hz",
+          "rate": "-5%",
+          "raw_sha256": "12ab7de7c6efd4e212080f4f98c38e9bf5f647c9ac8f95edcd4eeb8282c122a2",
+          "signature": "0338bb60971997d45acec0050a0ba85778a0d110abbd1f51df624572ed3b67c0",
+          "source": "Microsoft-Edge-TTS",
+          "text": "Ben left his pass at home, so the guard turned him away at the hospital entrance.",
+          "text_sha256": "a220601069d58c111eddb51153973c5fba1e2c43eae89a1a3af7cc752bf190f3",
+          "voice": "en-GB-RyanNeural",
+          "volume": "+0%"
+        },
         "turn-down-t": {
           "duration": 1.008,
           "edge_tts": "7.3.1",

@@ -1,0 +1,80 @@
+{
+  "batch_sha256": "2414640329af5a2a68d62642a8c2f60a2bef934813376c9fad8e0486ae2eb61a",
+  "cards": [
+    {
+      "added": "2027-01-02",
+      "au": 1,
+      "ex": "Ben left his pass at home, so the guard turned him away at the hospital entrance.",
+      "exru": "Бен оставил пропуск дома, поэтому охранник на входе не пустил его в больницу.",
+      "id": "turn-away",
+      "ipa": "/ˌtɜːn əˈweɪ/ · turned away · turned away",
+      "note": "Можно сказать turn visitors away и turn away visitors. С местоимением говори turn them away. Порядок turn away them ошибочен. А turn away from someone значит «отвернуться от кого-то».",
+      "pos": "phrasal verb · переходный · разделяемый · нейтральный",
+      "ru": "не пустить кого-либо, отказать во входе",
+      "sources": [
+        {
+          "evidence": "The entry marks the refusal-of-entry sense as B2 and transitive and illustrates both noun positions.",
+          "title": "TURN AWAY definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/turn-away",
+          "verified_on": "2027-01-02"
+        },
+        {
+          "evidence": "The entry gives the pronunciation of the base verb and lists turned as both the past tense and the past participle.",
+          "title": "TURN definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/turn",
+          "verified_on": "2027-01-02"
+        },
+        {
+          "evidence": "The pronunciation and the sense of physically turning away from a person or thing support the pronunciation and contrast on the card.",
+          "title": "AWAY definition and meaning | Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/away",
+          "verified_on": "2027-01-02"
+        }
+      ],
+      "term": "turn away"
+    }
+  ],
+  "clips": {
+    "turn-away-t": {
+      "duration": 0.84,
+      "key": "turn-away-t",
+      "location": [
+        4878288,
+        5040,
+        0.096
+      ],
+      "packed_sha256": "05e17f6f8586be5784a64844bbc5f9025d31e669ee060c0f8c3d189f0dadfe81",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "addb3e442558ef391f3f0125ff5a24a57990eeca86401dcb278c13f377734f34",
+      "text": "turn away",
+      "text_sha256": "2c55477d5b8e669ba6d2e1ab6a7c54bbed08396610b472e717ea69420658e8ab",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    },
+    "turn-away-x": {
+      "duration": 4.512,
+      "key": "turn-away-x",
+      "location": [
+        4883328,
+        27072,
+        0.096
+      ],
+      "packed_sha256": "27cc80e615a0f5da46f26343622fe90ffea28f13514e74bcab5ce09dc9fc57ef",
+      "pitch": "+0Hz",
+      "rate": "-5%",
+      "raw_sha256": "12ab7de7c6efd4e212080f4f98c38e9bf5f647c9ac8f95edcd4eeb8282c122a2",
+      "text": "Ben left his pass at home, so the guard turned him away at the hospital entrance.",
+      "text_sha256": "a220601069d58c111eddb51153973c5fba1e2c43eae89a1a3af7cc752bf190f3",
+      "voice": "en-GB-RyanNeural",
+      "volume": "+0%"
+    }
+  },
+  "date": "2027-01-02",
+  "deck": "phrasal",
+  "edge_tts": "7.3.1",
+  "rate": "-5%",
+  "schema": 1,
+  "timezone": "Asia/Yekaterinburg",
+  "voice": "en-GB-RyanNeural"
+}
