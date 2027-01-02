@@ -1,0 +1,43 @@
+{
+  "batch": {
+    "cards": [
+      {
+        "added": "2027-01-02",
+        "au": 1,
+        "ex": "Ben left his pass at home, so the guard turned him away at the hospital entrance.",
+        "exru": "Бен оставил пропуск дома, поэтому охранник на входе не пустил его в больницу.",
+        "id": "turn-away",
+        "ipa": "/ˌtɜːn əˈweɪ/ · turned away · turned away",
+        "note": "Можно сказать turn visitors away и turn away visitors. С местоимением говори turn them away. Порядок turn away them ошибочен. А turn away from someone значит «отвернуться от кого-то».",
+        "pos": "phrasal verb · переходный · разделяемый · нейтральный",
+        "ru": "не пустить кого-либо, отказать во входе",
+        "sources": [
+          {
+            "evidence": "The entry marks the refusal-of-entry sense as B2 and transitive and illustrates both noun positions.",
+            "title": "TURN AWAY definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/turn-away",
+            "verified_on": "2027-01-02"
+          },
+          {
+            "evidence": "The entry gives the pronunciation of the base verb and lists turned as both the past tense and the past participle.",
+            "title": "TURN definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/turn",
+            "verified_on": "2027-01-02"
+          },
+          {
+            "evidence": "The pronunciation and the sense of physically turning away from a person or thing support the pronunciation and contrast on the card.",
+            "title": "AWAY definition and meaning | Collins English Dictionary",
+            "url": "https://www.collinsdictionary.com/dictionary/english/away",
+            "verified_on": "2027-01-02"
+          }
+        ],
+        "term": "turn away"
+      }
+    ],
+    "date": "2027-01-02"
+  },
+  "batch_sha256": "2414640329af5a2a68d62642a8c2f60a2bef934813376c9fad8e0486ae2eb61a",
+  "deck": "phrasal",
+  "schema": 1,
+  "submitted_at": "2027-01-02T06:12:52.933561Z"
+}
